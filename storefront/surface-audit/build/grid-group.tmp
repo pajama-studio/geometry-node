@@ -1,0 +1,39 @@
+ # Adjacent triangles along any common edge may form one projected quad, even on a slope.
+ # Only group faces with one shared, oppositely traversed edge. New points interpolate original corner data.
+ eligible=np.flatnonzero(ok)
+ first,second,third=ix[eligible,0],ix[eligible,1],ix[eligible,2]
+ segments=np.column_stack((first,second,third)).astype('u8')
+ sig=(np.minimum(segments,np.roll(segments,-1,axis=1))<<32)+np.maximum(segments,np.roll(segments,-1,axis=1))
+ lookup=np.argsort(sig.ravel());keys=sig.ravel()[lookup]
+ def adjacent(i):
+  a,b,c=map(int,ix[i])
+  sub=[(min(u,w)<<32)+max(u,w)for u,w in ((a,b),(b,c),(c,a))]
+  mates=[]
+  for e in sub:
+   f,g=keys.searchsorted(e),keys.searchsorted(e,side='right')
+   for cell in lookup[f:g]:mates.append(int(eligible[cell//3]))
+  return sorted(set(mates)-{i},key=lambda j:(abs(i-j),j))
+ cells={}
+ def cell(i):
+  if i in cells:return cells[i]
+  group=[i]
+  axis=int(planes[i]);U=(axis+1)%3;V=(axis+2)%3
+  def area(m,n,t):return int(p[n,U]-p[m,U])*int(p[t,V]-p[m,V])-int(p[n,V]-p[m,V])*int(p[t,U]-p[m,U])
+  opts=[]
+  for j in adjacent(i):
+   if j in cells or planes[j]!=axis:continue
+   common=set(ix[i])&set(ix[j])
+   if len(common)!=2:continue
+   a,b=common
+   c=next(iter(set(ix[i])-common));e=next(iter(set(ix[j])-common))
+   if area(a,b,c)*area(a,b,e)>=0 or area(c,e,a)*area(c,e,b)>=0:continue
+   if np.ptp(v[[a,b,c,e],15])>0 or np.max(np.ptp(v[[a,b,c,e],8:11],0))>12:continue
+   # Prefer central diagonals and original edge pairing over a neighbouring strip.
+   flags=(v[[a,b,c,e],7]==v[a,7]).all()
+   if not flags:continue
+   diff=(p[a]+p[b]-p[c]-p[e]).astype('f8')
+   opts.append([diff@diff,abs(i-j),j])
+  if opts:group.append(min(opts)[2])
+  u=Cell(i,group,axis,ix,p)
+  for j in group:cells[j]=u
+  return u

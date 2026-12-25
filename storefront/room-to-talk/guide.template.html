@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Room to Talk • Field guide</title>
+<link rel="stylesheet" href="Guide/guide.css">
+<script src="Guide/guide.js" defer></script>
+</head>
+<body id="top">
+<header>
+ <div class="wrap">
+ <a class="brand" href="#top"><svg$logo</svg><span>Room to Talk<small>PAJAMA MINIATURES</small></span></a>
+ <nav aria-label="Guide"><a href="#rooms">Rooms</a><a href="#scenes">Scenes</a><a href="#build">Assembly</a><a href="#blender">Blender</a><a href="#parts">Parts</a><a href="#files">Files</a></nav>
+ <a class="button" href="Builder/index.html">Open Studio ↗</a>
+ </div>
+</header>
+<main>
+<section class="hero wrap">
+ <div class="intro"><small>COUNSELING SPACES &nbsp; / &nbsp; 1.0.0</small>
+ <h1>Room <br>to Talk</h1>
+ <p>Set two chairs across a low table. Add a pencil, a notebook and someone ready to listen.</p>
+ <div class="actions"><a class="button" href="Builder/index.html#room=Individual">Explore in 3D ↗</a><a href="#parts">Find a part ↓</a></div></div>
+ <img src="Guide/Photos/Listening.jpg" alt="Alma with a notebook, listening to Ben across a small table">
+</section>
+<div class="facts"><div class="wrap">
+ <div><b>400</b> distinct models</div><div><b>24</b> posed people</div><div><b>8</b> furnished rooms</div><div><b>2</b> full practices</div>
+</div></div>
+<section class="wrap block" id="start">
+ <small>GET STARTED</small><h2>Choose a starting point</h2>
+ <p class="lead">Extract the entire ZIP before opening this guide. Keep the folders together. You can use any one of these routes on its own.</p>
+ <div class="startgrid">
+ <article><strong>01</strong><h3>Open a scene</h3><p>In Blender, choose <b>File → Open</b> and select <code>Practice/First-Visit.blend</code>. Save a working copy. Press <kbd>F12</kbd> for the lighted render.</p><a href="Practice/First-Visit.blend" download>First Visit · Blender ↓</a></article>
+ <article><strong>02</strong><h3>Build offline</h3><p>Choose a room or a whole practice in Studio. Change the layout, lift the roof and export the result. Runs locally in a modern desktop browser.</p><a href="Builder/index.html#practice=Willow-House">Open Willow House ↗</a></article>
+ <article><strong>03</strong><h3>Take one model</h3><p>Find a part by name or category. Use its <b>GLB</b> link or import it from <code>Sets/…/Parts</code> in your 3D app. In Blender, use <b>File → Import → glTF 2.0</b>.</p><a href="#parts">Search 400 parts ↓</a></article>
+ </div>
+ <p class="thin">Local links may open a preview or save a copy. If a browser blocks a file, open its path directly from your extracted folder. <a href="#files">See the file table</a>.</p>
+</section>
+<section class="wrap block" id="rooms">
+ <small>01 &nbsp; / &nbsp; THE ROOMS</small>
+ <h2>Eight ways to meet</h2>
+ <p class="lead">Each set collects 40 different models, including three figures. A room scene may repeat a piece or leave a figure on the shelf. Select any picture to open its cutaway in Studio.</p>
+ <div class="roomgrid">$rooms</div>
+ <details class="closeups"><summary>Look closer at four scenes</summary>
+ <div class="strip">
+ <figure><a href="Guide/Photos/Blocks.jpg"><img loading="lazy" src="Guide/Photos/Blocks.jpg" alt="Reading tent, wooden toys and three figures"></a><figcaption>The Play Loft</figcaption></figure>
+ <figure><a href="Guide/Photos/Palette.jpg"><img loading="lazy" src="Guide/Photos/Palette.jpg" alt="Loose tubes, brush jar and paint palette"></a><figcaption>Art Studio</figcaption></figure>
+ <figure><a href="Guide/Photos/Signal.jpg"><img loading="lazy" src="Guide/Photos/Signal.jpg" alt="Video call screen at the desk"></a><figcaption>Video Office</figcaption></figure>
+ <figure><a href="Guide/Photos/GardenEntry.jpg"><img loading="lazy" src="Guide/Photos/GardenEntry.jpg" alt="Garden entry arch and a parked bicycle"></a><figcaption>Garden Practice</figcaption></figure>
+ </div></details>
+</section>
+<section class="wrap block" id="scenes">
+ <small>02 &nbsp; / &nbsp; PREPARED SCENES</small>
+ <h2>From two rooms to eight</h2>
+ <p class="lead">First Visit and Open Day are the smaller arrangements. The two full practices each contain all eight furnished interiors. Site measurements include the ramps.</p>
+ <div class="twogrid">$examples</div>
+ <div class="plans"><figure><img loading="lazy" src="Guide/Photos/Willow-House@Top.jpg" alt="Willow House floor plan"><figcaption>Willow House · 24 × 15 m main building</figcaption></figure><figure><img loading="lazy" src="Guide/Photos/Garden-Practice@Top.jpg" alt="Garden Practice from above"><figcaption>Garden Practice · four pairs of rooms</figcaption></figure></div>
+ <p>These overhead renders hide roofs and rear sunshades. The gallery runs east to west at Willow House. At Garden Practice, arrive through the south arch and leave along the north path.</p>
+</section>
+<section class="wrap block" id="build">
+ <small>03 &nbsp; / &nbsp; THE OFFLINE STUDIO</small>
+ <h2>Make a different practice</h2>
+ <div class="split"><figure><a href="Builder/index.html"><img loading="lazy" src="Guide/Photos/Studio.jpg" alt="Studio, with the room list and enclosure controls"></a><figcaption>Drag to orbit. Shift-drag to pan. Scroll to zoom. Fit returns to the starting camera.</figcaption></figure>
+ <div><h3>Try a four-room gallery</h3>
+ <ol><li>Open <a href="Builder/index.html#practice=Row2">Gallery · 4 rooms</a>. Choose <b>Plan</b> to match the numbers to the room selectors. Amber marks show entrances.</li>
+ <li>Pick <b>Welcome Lounge</b>, <b>The Listening Room</b>, <b>Art Studio</b> and <b>Video Office</b> for positions 1–4.</li>
+ <li>Return to <b>3D</b>. Select <b>Roof off</b> and <b>Top</b> to inspect the view. Switch off <b>People</b> to keep the furniture.</li>
+ <li>Choose <b>Export GLB</b> and <b>Save CSV</b>. The GLB contains the visible models. The CSV rebuilds the same arrangement in the <a href="#addon">Blender panel</a>.</li></ol></div></div>
+ <div class="strip">
+ <figure><img loading="lazy" src="Guide/Photos/Individual@Cut.jpg" alt="Two-wall cutaway"><figcaption>Cutaway · two walls</figcaption></figure>
+ <figure><img loading="lazy" src="Guide/Photos/Individual@Open.jpg" alt="Enclosed floor"><figcaption>Roof off · four walls</figcaption></figure>
+ <figure><img loading="lazy" src="Guide/Photos/Individual@Lift.jpg" alt="Lifted roof"><figcaption>Lift roof · +1.60 m</figcaption></figure>
+ <figure><img loading="lazy" src="Guide/Photos/Individual@Front.jpg" alt="Completed room"><figcaption>Whole · roof in place</figcaption></figure>
+ </div>
+ <details><summary>What changes in the exported file?</summary>
+ <p><b>Turn 90°</b> rotates geometry. Camera controls and the schematic plan affect the preview only. Plan uses approximate footprints, omits some walls and roof pieces and shows metre or millimetre bounds. Colors and transparency may vary by viewer.</p>
+ <p><b>Room furniture</b> removes indoor objects and occupants together, leaving outside furniture and passersby. <b>People</b> removes figures throughout. <b>Shelf &amp; screen details</b> hides selected books, cart supplies, graphics and paintings. Enclosure settings affect all room bays. <b>Close room doors</b> adds static door leaves where front panels are present. Keep this off for clear openings.</p>
+ <p>The gallery presets use two, four, six or eight rooms. Repeated room choices reuse meshes. The numbered room selectors assign whole furnished sets. For individual moves, wall edits or a change to a sign, open the exported plan in Blender. Save before closing Studio. Changes are held only in the current tab.</p>
+ <img loading="lazy" src="Guide/Photos/Plan.jpg" alt="A plan showing numbered rooms connected by an aisle">
+ </details>
+ <h3 class="sub">Join the pieces by hand</h3>
+ <div class="split">
+ <figure><img loading="lazy" src="Guide/Photos/Individual@Parts.jpg" alt="Roof lifted and two walls moved apart"><figcaption>Exploded view. The front and east wall move outward here for clarity.</figcaption></figure>
+ <div><p>Use metres and Z up in Blender. Each room occupies a <b>6 × 6 m</b> bay. Place its origin at the finished floor center. The entrance faces −Y. The window faces +Y.</p>
+ <ol><li>Place <b>Elm-Box</b> at (0, 0, 0). The base reaches down to Z −0.22 m. West and north walls are included.</li>
+ <li>Add <b>East-Closure</b> and <b>Elm-Front</b> at that same origin. Their geometry carries the offset to the wall line.</li>
+ <li>Place <b>Elm-Skylight</b> at (0, 0, 3.08). To close the entry, put <b>Quiet-Door</b> at (1.817, −2.910, 0).</li>
+ <li>Group the entire bay. For its neighbor, move a copy 6 m along X. Use only one room box per bay. Leave a 3 m path outside occupied fronts.</li></ol></div></div>
+ <div class="table"><table><caption>Matching shell pieces and rear window centers in local metres</caption><thead><tr><th>Room</th><th>Room box</th><th>Front wall</th><th>Roof</th><th>Window X</th></tr></thead><tbody>$shells</tbody></table></div>
+ <div class="split smallsplit">
+ <div><h3>Make a passage</h3><p>Place <b>Willow-Gallery</b> at (0, 0, 0) with <b>Gallery-Lantern</b> at Z 3.08. Put a room at (0, 4.5, 0) and a second at (0, −4.5, 0). Turn the second room 180° around Z. Repeat all four pieces every 6 m along X. The passage is 3 m wide before adding furniture. Use 3 × 3 m ground tiles outside. Keep adjacent tile edges flush.</p>
+ <h3>Dress the back</h3><p>Use the X value from the table. Both pieces face outward after a 180° turn around Z. Place <b>Window-Box</b> at (X, 3, 0.128) and <b>Sun-Louvres</b> at (X, 3, 2.647). Keep about 0.62 m clear behind the wall.</p></div>
+ <figure><img loading="lazy" src="Guide/Photos/Individual@Case.jpg" alt="Window, canopy and planted box on the rear wall"><figcaption>Back of the Listening Room with its canopy.</figcaption></figure>
+ </div>
+</section>
+
+<section class="wrap block" id="blender">
+ <small>04 &nbsp; / &nbsp; BLENDER</small><h2>Work with the original meshes</h2>
+ <p class="lead">The 13 native scenes work without an add-on. They include a camera, a studio floor and lighting. Start with the supplied scenes for the closest match to the product renders.</p>
+ <div class="twogrid">
+ <article class="note"><h3>Move rooms and props</h3>
+ <p>In a scene, choose a <b>Room | …</b> parent in the Outliner to move a complete room. Pick the named module parent to move one item with its child meshes. Use <b>G</b> to move and <b>R</b>, then <b>Z</b> to turn. Floor tiles and outdoor pieces may have their own parents.</p>
+ <p>In a full practice, toggle <b>90 | Roofs</b> in the Outliner. Use the filter menu to show the monitor and camera columns. Enable both to show Willow House roofs in the viewport and render. Hide <b>80 | Enclosures</b> to remove front and east walls. Individual room files start as two-wall cutaways.</p></article>
+ <article class="note"><h3>Browse the native library</h3>
+ <p>In <b>Preferences → File Paths → Asset Libraries</b>, add the extracted <code>Library</code> folder. Switch an editor to <b>Asset Browser</b> and choose this library. Search by name or browse nine catalogs. Drag a collection into the viewport.</p>
+ <p>For an editable local copy, use <b>File → Append</b>, open <code>Library/Catalogue.blend</code>, choose <b>Collection</b> and pick a name beginning with <code>RT |</code>. Turn off collection instancing in the append options for direct access to the meshes. In a fresh file, add your own lighting.</p></article>
+ </div>
+ <div id="addon" class="split">
+ <div><small>OPTIONAL PANEL</small><h3>Rebuild a Studio layout</h3>
+ <ol><li>In Blender 5.0.1 open <b>Preferences → Add-ons</b>. Choose <b>Install from Disk</b> from the menu and select <a href="Add-on/room_to_talk.py" download>Add-on/room_to_talk.py</a>. Enable <b>Room to Talk</b>.</li>
+ <li>In Object Mode press <kbd>N</kbd> in the 3D Viewport. Open <b>Room to Talk</b>. Pick <code>Library/Catalogue.blend</code> if the panel cannot locate it.</li>
+ <li>Set the 3D cursor. Try <b>Search 400 parts</b>, choose one of the 12 presets or select your saved layout under <b>Placement table</b> and click <b>Insert CSV at cursor</b>.</li>
+ <li>For an exact Studio placement, keep the cursor at (0, 0, 0), Turn at 0° and Snap off. The panel reads the saved rows, including positions, turns and visible detail layers. You can save the resulting .blend and disable the add-on.</li></ol></div>
+ <figure><img loading="lazy" src="Guide/Photos/Gallery.jpg" alt="The gallery serves the welcome and listening rooms"><figcaption>Open front doors face the gallery. A roof and the opposite wall are hidden for this picture.</figcaption></figure>
+ </div>
+ <details><summary>Shared meshes, paint and lighting</summary><p>Each insertion creates a new assembly at the cursor. The preset switches affect future preset insertions. CSV imports use the rows in your selection. <b>Snap X and Y to 3 m</b> leaves the cursor height alone. Use a placement CSV from Studio or a scene. <code>Library/Index.csv</code> lists dimensions and is for reference.</p>
+ <p>By default, repeated modules share mesh data. Enable <b>Independent meshes</b> before inserting to separate them. Materials can remain shared. Make a material single-user before changing one copy. For a global paint change, edit the color inputs of the chosen <b>RT |</b> material. In Cycles, inspect glass in Rendered mode.</p>
+ <p><b>Local lamp lights</b> adds points at selected practical fixtures. The panel leaves your camera, world and studio lighting alone. Use the prepared native scenes for the full light setup.</p></details>
+ <div class="split smallsplit">
+ <div class="twopics"><img loading="lazy" src="Guide/Photos/Palm.jpg" alt="Alma holding her writing pad"><img loading="lazy" src="Guide/Photos/Hand.jpg" alt="Fingers around the pencil and under the pad"></div>
+ <div><h3>Keep a seated pose aligned</h3>
+ <p>In the Listening Room, <b>Myrtle-Chair</b> and <b>Alma-Counselor</b> share (−1.21, 0.286, 0.016) and 65° yaw. The 16 mm rise matches the rug. Pair <b>Butternut-Chair</b> and <b>Ben-Reflecting</b> at (1.223, 0.286, 0.016) and −65°. Remove the rise on a bare floor.</p>
+ <p>Seat centers project down to floor height. The seated figures use a nominal 455 mm seat. Start with their original chairs and check arms and cushions when swapping. Each hand has a separate mesh with named vertex groups for five fingers, the palm, forearm and nails. Carried items belong to the corresponding pose. The figures have no animation rig.</p></div>
+ </div>
+</section>
+<section class="wrap block" id="parts">
+ <small>05 &nbsp; / &nbsp; PARTS LIBRARY</small><h2>Find a particular piece</h2>
+ <p class="lead">Search the 400 models. Use <b>Inspect</b> to see one in 3D, or select pictures to make a tray. Studio arranges a group at its original scale. A single part keeps its own origin.</p>
+ <p class="thin">Thumbnails are scaled individually. Each card lists local width × depth × height. Expand the triangle count for the origin and description. <a href="Library/Index.csv" download>Get the measured index ↓</a></p>
+ <div class="quick" aria-label="Sample selections"><button data-bundle="Myrtle-Chair,Alma-Counselor,Button-Table,Linen-Tissues,Butternut-Chair,Ben-Reflecting">Conversation</button><button data-bundle="Gallery-Easel,Half-Pans,Jar-of-Brushes,Palette-and-Brush,Wash-Bowl,Paint-Cart">Painting table</button><button data-bundle="Call-Screen,Webcam,Key-Deck,Mouse-and-Pad,Desk-Mic,Ring-Light">Video setup</button><button data-bundle="Reading-Tent,Pocket-Rabbit,Loco,Truck-of-Blocks,Red-Roof-Bridge,Counting-Frame">Play corner</button></div>
+ <div id="tools">
+ <div class="filter">
+ <input type="search" id="query" placeholder="Search names, descriptions or categories" aria-label="Search parts">
+ <select id="set" aria-label="Filter by set"><option value="">All nine sets</option>$sets</select>
+ <select id="category" aria-label="Filter by category"><option value="">All categories</option>$categories</select>
+ <select id="sort" aria-label="Sort results"><option value="natural">By collection</option><option value="abc">Name A–Z</option><option value="low">Fewest triangles</option><option value="high">Most triangles</option></select>
+ </div>
+ <div class="traybar"><span id="matches" role="status">400 models</span><button id="resetFilters">Reset filters</button><button id="select">Add results</button><button id="clear" disabled>Clear tray</button><a id="open" href="Builder/index.html" class="button" hidden>Open tray ↗</a></div>
+ </div>
+ <noscript>Enable JavaScript for search, trays and Studio. The links to individual models and native scenes work without it.</noscript>
+ <p id="none" hidden>No matches. Clear a filter or try a shorter search.</p>
+ <div class="parts" id="grid">$cards</div>
+ <div class="paging"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button><a href="#parts">Back to filters ↑</a></div>
+</section>
+<section class="wrap block" id="files">
+ <small>06 &nbsp; / &nbsp; INVENTORY</small><h2>What’s in the download</h2>
+ <p class="lead">13 native Blender files and 413 binary glTF models. Each scene below comes with a matching GLB and CSV. Find another 400 individual GLBs in the nine <code>Parts</code> folders under <code>Sets</code>.</p>
+ <p><a href="FILES.txt">Complete file list</a> &nbsp; / &nbsp; <a href="SHA256SUMS.txt">SHA-256 checksums</a> &nbsp; / &nbsp; <a href="Library/blender_assets.cats.txt">Blender catalog definitions</a></p>
+ <p>The 400 count includes all 24 figures, eight room shells and the shared House Kit. Scene assemblies, duplicate placements, alternate camera views, software and file formats add nothing to the count.</p>
+ <div class="table"><table><caption>Click a size for that file. Paths are relative to the extracted folder.</caption>
+ <thead><tr><th>File stem</th><th>Placed</th><th>Drawn tris</th><th>Stored tris</th><th>.blend</th><th>.glb</th><th>Layout</th></tr></thead><tbody>$files</tbody></table></div>
+ <p class="thin">Drawn counts include repeated placements and complete roof geometry, even where hidden on opening. Stored counts measure each shared mesh once. They exclude studio lights, the camera and the studio floor.</p>
+ <details open><summary>Compatibility and limits</summary>
+ <p>Tested in Blender 5.0.1 and desktop Chromium 153. Use a current desktop browser with JavaScript for Studio. The 3D preview needs WebGL 2. If the preview is unavailable, use Plan and export the GLB. If the automatic library load is blocked, select the original <code>Library/Catalogue.glb</code> when prompted. Files stay on your device.</p>
+ <p>Binary glTF 2.0 uses Y up. A Blender point (X, Y, Z) maps to (X, Z, −Y) in the GLB. Importers normally handle this rotation. Each model has material colors, roughness and normals. Transparent panes use alpha blending. Results depend on the importer. GLBs omit procedural paint, studio cameras, light objects, Blender vertex groups and the presentation backdrop. Some screens and shelf contents have their own child meshes.</p>
+ <p>These are static, single-storey miniature scenes. They have furnished interiors and removable panels. Doors are optional static objects. No rigging, interaction logic, collision meshes, animation, authored UV layouts, texture maps, LODs or engine projects are included. Use the parts individually for smaller projects. Full practices draw roughly 1.4 million triangles each.</p>
+ <p>Images show the included geometry. Some close-ups hide facing walls or props and place an included tree outside the window. The project depicts fictional settings for creative work. It contains no client records or counseling instructions.</p></details>
+ <details open id="licence"><summary>Use and licensing</summary>
+ <p>You can edit the art and use it in finished personal and commercial projects, including games, films and renders. Standalone resale and sharing of source assets are prohibited. Read the <a href="ART-LICENCE.txt">art licence</a> for details.</p>
+ <p>The <a href="Add-on/GPL-3.0-or-later.txt">optional Blender panel</a>, <a href="Builder/GPL-3.0-or-later.txt">Studio software</a> and <a href="Guide/guide.js">guide controls</a> are licensed separately under GPL-3.0-or-later. Source is included. Model data in <code>Builder/Models</code> and art exported with the software remain under the art licence.</p></details>
+</section>
+</main>
+<footer><div class="wrap"><span>Room to Talk &nbsp; / &nbsp; Pajama Miniatures &nbsp; / &nbsp; 1.0.0</span><a href="#top">Back to the start ↑</a></div></footer>
+</body>
+</html>
+

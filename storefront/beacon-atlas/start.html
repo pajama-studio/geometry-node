@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Beacon Atlas · 100 miniature lighthouses</title>
+<link rel="stylesheet" href="Guide/atlas.css">
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+ <symbol id="beacon" viewBox="0 0 51 58">
+  <path d="M8 46 14 19h22l6 27-8-3-8 3-8-3z" fill="#fbedd1"/>
+  <path d="M15 19h21l1.7 7-25.5 8 1.2-7 20-6H15zM10 41l29-9 1 6-19 6-5-1-7 3z" fill="#cb4c37"/>
+  <path d="M9 46 15 19h21l6 27M11 19h29M16 17V8h18v9M15 8l10-6 11 6z" fill="none" stroke="currentColor" stroke-width="2.55" stroke-linejoin="round"/>
+  <rect x="20" y="10" width="10" height="7" fill="#e7ad46"/><path d="M4 47c7 6 11-6 18 0 7 6 11-6 18 0 3 2 5 1 7 0M4 54c7 6 11-6 18 0 7 6 11-6 18 0 3 2 5 1 7 0" stroke="currentColor" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+ </symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5m0 8v5h-5m-8 0H3v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m7 1-2 2m5 5h-2m-1 7-2-2m-5 5v-2m-7-1 2-2m-5-5h2m1-7 2 2"/></symbol>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9.1 9.1 0 1 0 11 12Z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 4.5-7 11-7 11s-7-6.5-7-11a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 5-4 12 4-3 4 3z"/></symbol>
+ </defs>
+</svg>
+<header class="masthead">
+ <a href="#explore" class="brand" aria-label="Beacon Atlas home"><svg width="37" height="44"><use href="#beacon"/></svg><div>Beacon Atlas<small>Pajama Miniatures</small></div></a>
+ <nav aria-label="Main"><a href="#explore" id="nav-explore">Explore</a><a href="#catalogue" id="nav-catalogue">Catalogue</a><a href="#guide" id="nav-guide">Guide</a></nav>
+ <a class="button mainlink" download href="Beacon-Hill.glb"><svg class="icon"><use href="#down"/></svg><span>Entire island</span><b>GLB</b></a>
+</header>
+<main id="explore">
+ <div class="stage">
+  <div class="backdrop"></div>
+  <canvas width="1152" height="806" id="model" tabindex="0" aria-label="Interactive island. Drag to turn, shift-drag to pan, scroll to zoom. Click a lighthouse to visit it."></canvas>
+  <div id="mapPins" hidden aria-label="Numbered lights"></div>
+  <div class="waypoint" hidden><span></span></div>
+  <div class="heading">
+   <span class="micro" id="caption">A town of 100 lighthouses</span>
+   <h1 id="place">Beacon Hill</h1>
+   <p id="where">10 districts · 15 boats · Two ridgelines</p>
+  </div>
+  <div class="weather pill">
+   <button type="button" id="day" aria-label="Daylight" title="Daylight" aria-pressed="true"><svg class="icon"><use href="#sun"/></svg></button>
+   <button type="button" id="night" aria-label="Blue hour" title="Blue hour" aria-pressed="false"><svg class="icon"><use href="#moon"/></svg></button>
+  </div>
+  <div class="tools pill">
+   <button type="button" id="fit" title="Refit view" aria-label="Refit view"><svg class="icon"><use href="#reset"/></svg></button>
+   <button type="button" id="zoomIn" title="Zoom in" aria-label="Zoom in"><svg class="icon"><use href="#plus"/></svg></button>
+   <button type="button" id="zoomOut" title="Zoom out" aria-label="Zoom out"><svg class="icon"><use href="#minus"/></svg></button>
+  </div>
+  <div class="notice" id="notice" role="status">Unfolding the island…</div>
+  <div class="deck">
+   <div id="anglemenu" class="pill">
+    <button id="overview" aria-pressed="true">Island</button>
+    <button id="mapmode" aria-pressed="false"><svg class="icon"><use href="#compass"/></svg>Map</button>
+    <button id="solo" aria-pressed="false" hidden>Solo</button>
+   </div>
+   <p class="hint" id="hint">Drag to turn · Scroll to zoom · Click a light</p>
+   <div id="choice" hidden>
+    <button id="previous" aria-label="Previous result"><svg class="icon back"><use href="#arrow"/></svg></button>
+    <button id="next" aria-label="Next result"><svg class="icon"><use href="#arrow"/></svg></button>
+    <button id="exit" aria-label="Return to entire island"><svg class="icon"><use href="#close"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <aside id="shelf">
+  <section id="details" hidden></section>
+  <div class="find">
+   <div class="switch"><button class="group" data-group="towers">Lighthouses <span>100</span></button><button class="group" data-group="extras">Harbour <span>50</span></button></div>
+   <label class="search"><svg class="icon"><use href="#search"/></svg><input id="quick" type="search" autocomplete="off" placeholder="Name, place or number" aria-label="Search models"></label>
+   <div class="filters"><select id="family" aria-label="Filter by family"></select><select id="district" aria-label="Filter by district"></select><button id="clear">Reset</button></div>
+  </div>
+  <div id="results" aria-label="Search results"></div>
+  <div id="tally" aria-live="polite"></div>
+ </aside>
+</main>
+<main id="catalogue" hidden>
+ <div class="intro">
+  <div><span class="micro">A coastal field guide</span><h1>Pick a model</h1></div>
+  <p>Find a station by its daymark or real-world reference. Each miniature has its own file and can be inspected from any side.</p>
+ </div>
+ <div class="find wide">
+  <div class="switch"><button class="group" data-group="towers">Lighthouses <span>100</span></button><button class="group" data-group="extras">Harbour <span>50</span></button></div>
+  <label class="search"><svg class="icon"><use href="#search"/></svg><input id="searchAll" type="search" autocomplete="off" placeholder="Name, place or number" aria-label="Search catalogue"></label>
+  <div class="filters"><select id="kinds" aria-label="Filter catalogue by family"></select><select id="hoods" aria-label="Filter catalogue by district"></select><button id="clearAll">Reset</button></div>
+  <span id="found" aria-live="polite"></span>
+ </div>
+ <div id="cards"></div>
+</main>
+<main id="guide" hidden>
+ <!--GUIDE-->
+</main>
+<noscript><article>The interactive atlas needs JavaScript. Open <a href="Guide/Instructions.html">the illustrated guide</a> or <a href="Guide/Gallery.html">the still gallery</a> and <a href="Models.csv">the file index</a> instead.</article></noscript>
+<script src="Guide/index.js"></script>
+<script src="Guide/viewer.js"></script>
+<script src="Guide/app.js"></script>
+</body>
+</html>

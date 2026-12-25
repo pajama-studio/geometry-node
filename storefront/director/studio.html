@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="light">
+<title>Town at Work · Studio · Pajama Miniatures</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<a href="#watch" class="skip">Skip to the films</a>
+<header id="top">
+<a href="#top" class="brand" aria-label="Pajama Miniatures home">
+<svg aria-hidden="true" viewBox="0 0 50 50" width="38" height="38">
+<rect width="50" height="50" rx="14" fill="#19473f"/>
+<path d="M5 34 15 19l6 7 10-16 14 24Z" fill="#e9bb6b"/><path d="M8 37c5 1 9-2 13-1s8 3 12 2 6-2 10-1" fill="none" stroke="#fff7df" stroke-width="2.4"/><circle cx="14" cy="12" r="4" fill="#fff7df"/>
+</svg>Pajama Miniatures</a>
+<nav aria-label="Sections"><a href="#watch">Films</a><a href="#cast">Cast</a><a href="#pairs">Duets</a><a href="#files">Files</a></nav>
+</header>
+<noscript>Enable JavaScript to change films and browse the cast. You can also use the <a href="OPEN-ME.txt">text guide</a> or go to <a href="#files">the files</a>.</noscript>
+<main>
+<section id="watch" aria-label="Films">
+<div class="intro">
+<p class="label">The character studio <b>·</b> 100 roles</p>
+<h1>Town at Work</h1>
+<p class="lead">A kitten spins a paddle wheel. A firefighter lifts one boot. Watch who copies whom.</p>
+<p>Meet 100 rigged characters. Pick a performance, cast a partner and set the rhythm of a scene.</p>
+<div class="buttons"><a class="button solid" href="#cast">Choose a character <span>↓</span></a><a href="Duets/START.html" class="button" id="stage">Open the 3D stage</a></div>
+<a class="text" href="Town-at-Work/Builder/index.html" id="fit">Try the fitting room ↗</a>
+</div>
+<div class="cinema">
+<div class="reel">
+<video controls preload="metadata" playsinline id="projector" poster="Media/On-the-landing.jpg" src="One-More-Turn/Film/One-More-Turn.mp4" aria-label="One More Turn" aria-describedby="noteFilm"></video>
+
+<p id="filmError" hidden>Open the MP4 directly in a player with H.264 support.</p>
+</div>
+<div class="filmTools" id="filmTools" hidden>
+<button class="solid" id="startMovie" aria-label="Play One More Turn">Play</button><button id="toggleMovie" hidden>Pause</button>
+<input type="range" id="filmRange" aria-label="Position in the film" min="0" max="9" value="0" step="0.04166666666666667"><output id="filmTime">0:00</output><button id="muteMovie">Mute</button>
+</div>
+<div class="films" role="group" aria-label="Select a film">
+<button data-film="0" aria-pressed="true"><span>One More Turn</span><small>9 sec · sound</small></button>
+<button data-film="1" aria-pressed="false"><span>Duck Crossing</span><small>8 sec · silent</small></button>
+<button data-film="2" aria-pressed="false"><span>All 100</span><small>80 sec · silent</small></button>
+<button data-film="3" aria-pressed="false"><span>16 duets</span><small>64 sec · sound</small></button>
+</div>
+<div class="filmrow"><a id="filmPage" href="One-More-Turn/START.html">Switch camera angles ↗</a><a id="directFilm" href="One-More-Turn/Film/One-More-Turn.mp4">Open MP4</a></div>
+<p class="off" id="noteFilm" aria-live="polite">A kitten turns the wheel twice. A firefighter imitates the cat. A teacher balances a tray of blocks. This film has sound effects and no dialogue.</p>
+</div>
+</section>
+<section id="cast" aria-labelledby="castTitle">
+<div class="chapter"><div><p class="label">01 <span></span> 100 individual takes</p><h2 id="castTitle">Find a moment</h2></div><a id="search" class="text" href="In-Motion/Index.html#directory">Search all performances ↗</a></div>
+<div class="casts">
+<div class="portrait">
+<div class="window" id="screen" aria-busy="false">
+<img id="face" width="414" height="657" src="Town-at-Work/Portraits/001-Counselor.jpg" alt="Iona holding a journal">
+<video hidden id="take" loop playsinline muted preload="none" aria-label="Iona's take"></video>
+</div>
+<div class="transport"><button id="play">Play take</button><button id="cue">Cue · 46</button></div>
+<p id="clipStatus" role="status"></p>
+</div>
+<div class="detail">
+<div class="chooser">
+<button id="back" aria-label="Previous character">←</button>
+<select id="actor" aria-label="Choose one of 100 characters"></select>
+<button id="next" aria-label="Next character">→</button>
+</div>
+<div aria-live="polite">
+<p class="tag" id="number">001 · Iona / Counselor</p>
+<h3 id="moment">Leave a beat</h3>
+<p id="story">The journal drops out of the way to give someone space to finish a thought.</p>
+<p class="item" id="kit">Listening journal</p>
+</div>
+<div class="buttons"><a class="button solid" id="solo" href="In-Motion/Index.html?actor=1">Inspect the take ↗</a><a class="button" id="partner" href="Duets/START.html?scene=6">Play with Tao ↗</a></div>
+<p id="casting" class="item">06 · A beat of silence</p>
+<div class="links" aria-label="Files for this role">
+<a download id="actorFile" href="Town-at-Work/Characters/001-Counselor.glb">Character GLB</a>
+<a download id="propFile" href="Town-at-Work/Equipment/001-Counselor.glb">Prop GLB</a>
+<a id="teamFile" href="Town-at-Work/Teams/01-Health-Care.blend">Team .blend</a>
+<a id="actionFile" href="Town-at-Work/Motions/01-Health-Care.blend">Motion .blend</a>
+</div>
+</div>
+<aside aria-label="Performances to try"><p class="label">Small surprises</p><div id="ideas"></div></aside>
+</div>
+</section>
+<section id="pairs" aria-labelledby="pairTitle">
+<div class="chapter"><div><p class="label">02 <span></span> 16 short films · 50 playable duets</p><h2 id="pairTitle">Give someone the next beat</h2></div><a class="text" href="Duets/START.html#scenes">Browse all 50 duets ↗</a></div>
+<div class="duo">
+<div class="pairScreen">
+<div class="pairTake">
+<img src="Duets/Stills/Duet-01.jpg" id="shot" alt="Luc conducting with a wooden spoon while Ana lifts one heel" width="1280" height="896">
+<video id="sceneFilm" hidden preload="none" playsinline controls aria-label="The last bar" aria-describedby="dialogue"></video>
+
+</div>
+<div class="sceneBar"><div class="ruler" id="dial"><span id="tickA"></span><span id="tickB"></span><i id="tickNow"></i><input type="range" min="1" max="96" step="1" value="1" id="frame" aria-label="Duet frame"></div>
+<div class="readout"><button type="button" id="startScene" class="solid" aria-label="Play The last bar">Play</button><button hidden id="sceneToggle">Pause</button>
+<span id="time">01 / 96</span><button id="pointA" aria-label="Go to the first performer's cue">A · 56</button><button id="pointB" aria-label="Go to the second performer's cue">B · 67</button><button id="again" aria-label="Replay from the start">Replay</button><button id="muteScene">Mute</button><select id="tempo" aria-label="Duet playback speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></div>
+<p id="sceneMessage" role="status"></p></div>
+</div>
+<div>
+<div class="chooser"><button id="before" aria-label="Previous duet">←</button><select id="duet" aria-label="Choose a duet"></select><button id="after" aria-label="Next duet">→</button></div>
+<div aria-live="polite"><p id="partners" class="tag">013 · Luc + 045 · Ana</p><h3 id="name">The last bar</h3>
+<p id="dialogue">The spoon gives the downbeat. The dancer tries it with one heel, slippers still in hand.</p>
+<p class="beats" id="times">Spoon on 56 · Heel on 67</p></div>
+<div class="buttons"><a class="button solid" id="rehearse" href="Duets/START.html?scene=1">Rehearse this pair ↗</a><a id="pairFile" href="Duets/Duet-013-045-late32-24deg-980mm.glb" class="button" download>Paired GLB ↓</a></div>
+<div class="strip"><label for="code">Timing code</label><input readonly id="code" value="013/045/+32/24/0" spellcheck="false" aria-describedby="help"><button type="button" id="copy">Copy</button></div>
+<small id="copied" role="status"></small>
+<div class="links"><a id="movieFile" href="In-Motion/Scenes/Scene-01.mp4">Film · MP4</a><a id="audioFile" href="In-Motion/Sound/Scene-01.wav">Sound · WAV</a><a id="shotLink" href="Duets/Stills/Duet-01.jpg">Studio still</a><a href="In-Motion/Cues.csv">Cue sheet</a></div>
+</div>
+</div>
+<div class="fullCast">
+<div><p class="tag">The full cast in pairs</p><p>All 100 people get a scene partner. The first 16 include a film and a sound mix. Try the other 34 in 3D or open the Blender projects and choose a scene by number.</p></div>
+<div class="links">
+<a href="Duets/Duets.blend">01–16 · Blender</a>
+<a href="Duets/Rehearsals.blend">17–50 · Blender</a>
+<a href="Duets/Stories.csv">All 50 codes · CSV</a>
+<a href="Duets/START.html?scene=28">A spare wheel ↗</a></div>
+</div>
+<details id="help"><summary>Use this timing in Blender</summary>
+<ol>
+<li>In Blender 5.0.1, use <b>Preferences → Add-ons → Install from Disk</b>. Select <code>Director/town_duets.py</code> in the extracted folder and enable the add-on. In Object Mode, press <kbd>N</kbd> and open <b>Town</b>.</li>
+<li>In <b>Duet director</b>, select <b>Choose Catalogue.json</b>. Locate <code>Town-at-Work/Catalogue.json</code> in this folder.</li>
+<li>Paste the timing code into the panel and press <b>Apply</b>. Enable <b>Set range and 24 fps</b> and <b>Add cue markers</b> in a new scene. Press <b>Stage at 3D cursor</b>, then <kbd>Space</kbd>. Each rig keeps its own editable keys.</li>
+</ol>
+<p class="helpSound">To hear the saved take, add its matching WAV to a new sound channel in Blender’s Video Sequencer at the same start frame. Each mix runs for 96 frames at 24 fps. The A and B marks identify expressive poses. The footsteps follow the soles. Sound is separate from the model files, so retime it after editing a pose. <a href="In-Motion/Performance-notes.txt">Read the sound and staging notes ↗</a></p>
+<p>Choose two different characters. Positive offsets delay B. The code stores the cast, the offset in frames, each turn in degrees and the added gap in centimetres. Check the hands and feet after any edits. <a href="Director/Guide.txt">Read the director guide ↗</a> &nbsp; <a href="Director/town_duets.py" id="viewAddon">View add-on source</a></p>
+</details>
+</section>
+<section id="files" aria-labelledby="fileTitle">
+<div class="chapter"><div><p class="label">03 <span></span> 26 Blender files · 256 GLBs</p><h2 id="fileTitle">Open the source</h2></div><a class="text" href="OPEN-ME.txt">Plain text guide ↗</a></div>
+<div class="shelf">
+<article><img loading="lazy" src="Town-at-Work/Guide/Fingers.jpg" alt="A close-up of the paramedic's open hand">
+<h3>Pose a hand</h3>
+<p>Each character has 57 deform joints, including 30 finger joints. The Blender rig adds 11 controls. Try a slight bend in just one finger.</p>
+<div class="links"><a id="first" href="Town-at-Work/First-Shift.blend">First Shift</a><a href="Town-at-Work/START.html#pose">Rig guide</a><a href="Town-at-Work/START.html#cast">Cast list</a></div></article>
+<article><img loading="lazy" src="Town-at-Work/Guide/Vignette.jpg" alt="Four people make room for a family of ducks">
+<h3>Cross the street</h3><p>Play four reactions to a family of ducks or pick one of the 100 walk cycles. The 32-frame walks run in place. Studio refines foot contact between frames in Blender.</p>
+<div class="links"><a href="Town-at-Work/Duck-Crossing.blend">Duck Crossing</a><a href="Town-at-Work/Walk-Cycles.blend">Walks</a><a href="Town-at-Work/START.html#move">Timing</a></div></article>
+<article><img loading="lazy" src="Media/On-the-landing.jpg" alt="Biscuit, Sam and Mabel on a landing">
+<h3>Follow the paw</h3><p>Watch the same moment in a wide shot and a five-camera edit. Check the wheel at frames 40 and 122. The kitten has a seated rig.</p>
+<div class="links"><a href="One-More-Turn/One-More-Turn.blend">Blender</a><a href="One-More-Turn/GLB/One-More-Turn.glb" download>GLB</a><a href="One-More-Turn/START.html#sound">Sound</a></div></article>
+</div>
+<p class="fine">Blender 5.0.1 · Desktop Chromium · H.264 playback · WebGL 2 for 3D. The two add-ons are optional. The duets reuse the original performances. Human expressions stay fixed. GLBs carry baked motion where animated. Native controls and studio lighting stay in Blender. <a href="Town-at-Work/START.html">Full character guide ↗</a></p>
+</section>
+</main>
+<footer><span>Pajama Miniatures <b>·</b> Town at Work</span><a href="LICENCE.txt">Art &amp; software licences</a><a href="#top">Back to top ↑</a></footer>
+<script>__SCRIPT__</script>
+</body>
+</html>

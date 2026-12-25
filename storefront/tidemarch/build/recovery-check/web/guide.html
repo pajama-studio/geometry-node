@@ -1,0 +1,112 @@
+<div class="guide-lead">
+ <div>
+  <div class="eyebrow">Pajama Miniatures · 1.0.0</div>
+  <h1>A town <br>above the tide<i>.</i></h1>
+  <p>Below the bakery, a pair of wheels turns under the promenade. Above it, a gull has found a place on the awning. Follow the brass pipes down to the feet or take the little harbour apart.</p>
+  <p class="links"><a href="#worktable" class="primary">Open the worktable</a><a href="#parts">Browse 100 parts →</a></p>
+ </div>
+ <figure><img src="Guide/full.webp" alt="A cream and terracotta town on six articulated legs with four lighthouses on its deck."></figure>
+</div>
+<div class="quick">
+ <div><div class="eyebrow">01 / First look</div><h2>Play the walking city</h2><p>Unzip the whole folder before opening <strong>START.html</strong>. Choose <strong>Walking city</strong>, then <strong>Tread</strong>. Use the play button or Space. Pause and scrub to the end to see the last key. Try <strong>Watch</strong> to park the feet and turn the beacon.</p></div>
+ <div><div class="eyebrow">02 / Make a variant</div><h2>Clear a deck</h2><p>Pick a paint pair and switch off <strong>Shop row</strong>. The six shops, attached blinds, flower boxes, signs and rooftop gulls leave together. The small kiosk stays. The other groups control garden pieces, signals and freight. Use the curved arrow to undo a change.</p></div>
+ <div><div class="eyebrow">03 / Take it with you</div><h2>Save your own GLB</h2><p><strong>Save GLB</strong> writes the current paint and assembly to a new file. All of its motion clips stay intact. Camera, time and preview speed stay on the worktable. Changing model starts fresh. To use the originals, open the GLB folder or save a part from its tile.</p></div>
+</div>
+<div class="guide-pair"><figure><img loading="lazy" src="Guide/shop0.webp" alt="A gull on the striped bakery awning above glazed bread shelves."><figcaption>041 / Sunrise bakery · 048 / Striped blind · 096 / Lookout gull</figcaption></figure><figure><img loading="lazy" src="Guide/night.webp" alt="The main beacon and warm shop windows glowing against a blue studio background."><figcaption>Night-Watch.blend · Camera and glow belong to the native scene.</figcaption></figure></div>
+<details class="album">
+ <summary>Open the photo album <span class="mono">8 views</span></summary>
+ <div class="guide-pair">
+  <figure><img src="Guide/lantern.webp" loading="lazy" alt="Crown of the main light"><figcaption>Crown of the main light</figcaption></figure>
+  <figure><img src="Guide/beacon.webp" loading="lazy" alt="Evening on the gallery"><figcaption>Evening on the gallery</figcaption></figure>
+  <figure><img src="Guide/entry.webp" loading="lazy" alt="The keeper’s stair"><figcaption>The keeper’s stair</figcaption></figure>
+  <figure><img src="Guide/shop2.webp" loading="lazy" alt="A model yacht in the pilot office"><figcaption>A model yacht in the pilot office</figcaption></figure>
+  <figure><img src="Guide/tender.webp" loading="lazy" alt="The tender on cradles"><figcaption>The tender on cradles</figcaption></figure>
+  <figure><img src="Guide/tea.webp" loading="lazy" alt="The tea terrace"><figcaption>The tea terrace</figcaption></figure>
+  <figure><img src="Guide/rear.webp" loading="lazy" alt="The service side of the town"><figcaption>The service side of the town</figcaption></figure>
+  <figure><img src="Guide/legs.webp" loading="lazy" alt="Hydraulic sleeve and planted toe"><figcaption>Hydraulic sleeve and planted toe</figcaption></figure>
+ </div>
+</details>
+<section class="manual">
+ <div class="eyebrow">01 / A first build</div><h2>Three assemblies to try</h2>
+ <p>Use <strong>Fitted</strong> to place the parts. Choose <strong>Separated</strong> to see how they meet. You can save either arrangement. The separated positions are diagrams. Switch back to Fitted before using a model in a scene.</p>
+ <p>The same examples are in <a href="Blender/Assembly-Studies.blend" download>Assembly-Studies.blend</a>. Pick <strong>Gear train</strong>, <strong>Tower stack</strong> or <strong>Pier steps</strong> in the scene menu at the top of Blender. Frame 1 shows the fit. Frame 2 separates the parts. Coordinates below use <strong>Blender XYZ in metres</strong> with Z up.</p>
+ <div class="studies">
+  <article>
+   <img loading="lazy" src="Guide/tower.webp" alt="Assembled lantern and its separated tower, gallery, glass room, lens, roof and vane.">
+   <h3>Stack a lighthouse</h3>
+   <p>Place 001 at the origin. Keep X and Y at zero. Put each part at the listed Z height, measured from the foot of 001. The lens sits inside the lantern.</p>
+   <dl><dt>002 · Gallery</dt><dd>13.52413</dd><dt>003 · Lantern</dt><dd>14.35413</dd><dt>004 · Lens</dt><dd>15.37413</dd><dt>005 · Copper roof</dt><dd>19.45413</dd><dt>006 · Vane</dt><dd>22.82413</dd></dl>
+   <a class="sample" href="#worktable" data-load="Great-Light">Try Tower stack →</a>
+  </article>
+  <article>
+   <img loading="lazy" src="Guide/drive.webp" alt="A large brass wheel meshes with a smaller copper pinion on the side of the walking town.">
+   <h3>Mesh two gears</h3>
+   <p>Start at the drive spindle on 040. Place the large wheel at that pivot. Put the pinion on the second shaft and offset it by half a tooth.</p>
+   <dl><dt>031 · X</dt><dd>0.00 m</dd><dt>032 · X</dt><dd>2.88 m</dd><dt>032 · Initial Z turn</dt><dd>22.5°</dd><dt>031 · One cycle</dt><dd>+360°</dd><dt>032 · One cycle</dt><dd>−720°</dd></dl>
+   <p>To rest this frame on its back, lift all three pivots together by 3.34419 m. Use <strong>Turn</strong> in the GLB to see the ratio.</p>
+   <a class="sample" href="#worktable" data-load="Tide-Drive">Try Gear train →</a>
+  </article>
+  <article>
+   <img loading="lazy" src="Guide/wharf.webp" alt="A waterfront workshop with a staircase leading to modular planks and a lamp shop.">
+   <h3>Start a pier</h3>
+   <p>Keep X at zero. Place a 3 m square landing beside a 3 × 1.5 m walkway. Support the walkway on two trestles. Add the stair with its high end facing +Y.</p>
+   <dl><dt>Part</dt><dd>Y, Z</dd><dt>052 · Landing</dt><dd>0, 1.2</dd><dt>051 · Walkway</dt><dd>−2.25, 1.2</dd><dt>060 · Trestles</dt><dd>−1.625, 0</dd><dt>060 · Second</dt><dd>−2.875, 0</dd><dt>055 · Steps</dt><dd>−2.997, 0</dd></dl>
+   <p>Repeat 052 at 3 m centres. Place 053 along the free edge, inset 0.145 m. The board seams leave a narrow gap.</p>
+   <a class="sample" href="#worktable" data-load="Short-Pier">Try Pier steps →</a>
+  </article>
+ </div>
+</section>
+<section class="manual">
+ <div class="eyebrow">02 / Motion</div><h2>Keep the feet planted</h2>
+ <div class="guide-pair">
+  <figure><img loading="lazy" src="Guide/walker.webp" alt="One walking leg with joint covers, a hydraulic ram and two red toe cleats."><figcaption>Walker.glb · Parts 021–030, including the paired pistons</figcaption></figure>
+  <div>
+   <p><strong>Tread</strong> runs in place for four seconds. Move an outer parent 6.4 m for every complete cycle. At normal playback, move 1.6 m each second along <strong>−Y in Blender or +Z in glTF</strong>. Match the speed multiplier. At half speed, travel 0.8 m per second. Set the ground plane to zero.</p>
+   <p>The motion repeats over frames 1–96 at 24 fps in Blender. Frame 97 closes the loop. To move the native city, select the <strong>Tidemarch</strong> empty in the Outliner, key its Y at 0 on frame 1 and −6.4 on frame 97, then set those location keys to linear interpolation. Keep the camera and studio floor separate.</p>
+   <p>Six legs work in two sets of three. Each <strong>Shoe</strong> turns under its ankle, keeping both toe cleats steady in stance. The <strong>Hull</strong> bobs. Move the outer parent and keep these keyed transforms intact.</p>
+   <p>For a stop, restore the rest pose before playing <strong>Watch</strong>. Only the main optic turns in that clip. <strong>Still</strong> shows the original rest pose. Play one action at a time.</p>
+  </div>
+ </div>
+</section>
+<section class="manual">
+ <div class="eyebrow">03 / Assembly and materials</div><h2>Move a part into another project</h2>
+ <div class="guide-pair">
+  <div>
+   <p>In Blender 5.0.1, open <strong>Tidemarch-Parts.blend</strong> and change an editor to <strong>Asset Browser</strong>. Choose <strong>Current File</strong> to see the ten catalogues. For use in another file, add this package’s <strong>Blender</strong> folder in Preferences → File Paths → Asset Libraries. Select the new library and drag a thumbnail into the scene.</p>
+   <p>Each of the 100 marked assets is a collection. With collection instancing enabled, the placement point follows its pivot. Keep <strong>blender_assets.cats.txt</strong> beside the library. For local mesh editing, append the collection or make an instance real. Use a single-user copy before editing just one shared mesh.</p>
+   <p>The full city places parts under named empties such as <strong>Unit_041_032</strong>. Select the empty to move the entire shop. The awning, roof sign and window boxes are independent items. Move them with the host. Parts in the open library use real scale. Part tiles in this guide fit their individual frames.</p>
+  </div>
+  <figure><img loading="lazy" src="Guide/plan.webp" alt="Top view of the promenade with three pairs of legs, side piers and the central lighthouse cluster."><figcaption>Resting city · 70.39 m wide × 67.43 m deep × 45.06 m high</figcaption></figure>
+ </div>
+ <div class="quick">
+  <div><h3>Coordinates</h3><p>One unit is one metre. In Blender, the main deck lies at Z 14.04884 and the central tower stands at Z 20.15526 in the rest pose. For a glTF vector, convert Blender (x, y, z) to (x, z, −y). The pivot names and box dimensions in this guide are in Blender space.</p></div>
+  <div><h3>Colour and glass</h3><p>Keep the GLB colour attribute <strong>COLOR_0</strong>, normals, emissive values and alpha blending. Use a lit material preview. Glass uses blended transparency. The native scenes include procedural paint, lamps and a paper stage. A GLB carries simplified material values without the photo stage, UV artwork or texture files.</p></div>
+  <div><h3>What opens</h3><p>All six shop exteriors have recessed, furnished displays behind the glass. The main lighthouse has a removable roof, enclosed optic and gallery. The buildings have no walkable rooms. There are no characters, gameplay, collision shapes, IK controls, terrain tracking, steering or water simulation.</p></div>
+ </div>
+</section>
+<section class="manual">
+ <div class="eyebrow">04 / Files and support</div><h2>Choose a starting file</h2>
+ <p>Six Blender files and 108 GLBs are included. The eight ready-made GLBs reuse the same 100 parts. The two city editions share their moving nodes. The Travel edition groups meshes and simplifies details, paint and window contents.</p>
+ <div class="filelist">
+ <div><a href="GLB/Tidemarch.glb" download>Tidemarch.glb</a><span>Full city · 161,056 triangles · Tread and Watch · 419 visible mesh primitives</span></div>
+ <div><a href="GLB/Tidemarch-Travel.glb" download>Tidemarch-Travel.glb</a><span>Grouped city · 103,116 triangles · Tread and Watch · 55 visible mesh primitives</span></div>
+ <div><a href="GLB/Tidemarch-Parked.glb" download>Tidemarch-Parked.glb</a><span>A static version of the full city with one mesh and multiple material groups.</span></div>
+ <div><a href="GLB/Walker.glb" download>Walker.glb</a><span>One leg on a test pivot below the hip · Tread</span></div>
+ <div><a href="GLB/Low-Water-Wharf.glb" download>Low-Water-Wharf.glb</a><span>A separate harbour with 67 placements of 32 distinct parts. Try the stairs and the foundry.</span></div>
+ <div><span><a href="GLB/Great-Light.glb" download>Great-Light</a> · <a href="GLB/Tide-Drive.glb" download>Tide-Drive</a> · <a href="GLB/Short-Pier.glb" download>Short-Pier</a></span><span>Tower with Watch · Gears with Turn · Static pier</span></div>
+ <div><a href="#parts">GLB / Parts</a><span>100 original, individual GLBs. Select a card to inspect the part or its arrow to download.</span></div>
+ <div><a href="Blender/Tidemarch.blend" download>Tidemarch.blend</a><span>The full daylight scene and the keyed walk.</span></div>
+ <div><a href="Blender/Night-Watch.blend" download>Night-Watch.blend</a><span>Evening lamps, native compositing and a revolving beacon.</span></div>
+ <div><a href="Blender/Walker.blend" download>Walker.blend</a><span>One full-size animated mechanism.</span></div>
+ <div><a href="Blender/Low-Water-Wharf.blend" download>Low-Water-Wharf.blend</a><span>Editable workshop, landings, tender fittings and stairs.</span></div>
+ <div><a href="Blender/Assembly-Studies.blend" download>Assembly-Studies.blend</a><span>Three scenes with fitted and separated arrangements.</span></div>
+ <div><a href="Blender/Tidemarch-Parts.blend" download>Tidemarch-Parts.blend</a><span>Collection assets with stored thumbnails and placement offsets.</span></div>
+ <div><span><a href="Parts.csv" download>Parts.csv</a> · <a href="Parts.json" download>Parts.json</a></span><span>Part numbers, names, dimensions, pivots, triangle counts and paths.</span></div>
+ <div><a href="Placement.json" download>Placement.json</a><span>Part IDs, parent names, local coordinates and WXYZ quaternions for the original assemblies and examples.</span></div>
+ <div><a href="Files.sha256" download>Files.sha256</a><span>SHA-256 checksums for the files in this download, excluding the checksum list itself.</span></div>
+ </div>
+ <p><strong>Tested with Blender 5.0.1 and Three.js r180.</strong> The viewer uses WebGL 2 and DecompressionStream. Open this file locally in a current desktop Chromium browser with JavaScript enabled. Keep the Guide folder next to START.html. The viewer needs no network, plug-ins or account. For a smaller preview use Travel city. On touch screens, drag to orbit and pinch to zoom. F returns to the default view.</p>
+ <p>Use the standard GLB files directly if the worktable is unavailable. A runtime must support rigid node animation for movement. Your renderer, lighting and transparency settings affect the result. The listed primitive counts are for one visible model before shadows or extra render passes.</p>
+</section>
+<footer><div><strong>Personal and commercial finished projects</strong><p>Credit is optional. Keep the source assets and edits out of standalone distributions and shared libraries.</p></div>
+<div><a href="ART-LICENCE.txt" target="_blank">Art licence ↗</a><a href="SOFTWARE-LICENCE.txt" target="_blank">Software ↗</a><a href="Guide/FONT-LICENCES.txt" target="_blank">Fonts ↗</a></div></footer>

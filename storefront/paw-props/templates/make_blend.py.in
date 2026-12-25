@@ -1,0 +1,12 @@
+"""Use the background Blender command in README.md. This modifies the process scene."""
+from pathlib import Path
+import bpy,sys
+if not bpy.app.background or '--' not in sys.argv:
+ raise SystemExit('Run in background mode with -- followed by model IDs.')
+sys.dont_write_bytecode=True
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from make_props import KITS,DEST,selection,timing
+from native import *
+# BUILD
+if __name__=='__main__':
+ for entry in selection(sys.argv[sys.argv.index('--')+1:],('source',)):make_source(entry)

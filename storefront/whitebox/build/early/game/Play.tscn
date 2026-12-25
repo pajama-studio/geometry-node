@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://play.gd" id="1_lab"]
+[ext_resource type="PackedScene" path="res://Runner.tscn" id="2_runner"]
+[ext_resource type="PackedScene" path="res://Courses/01-Fork.tscn" id="3_fork"]
+[ext_resource type="Script" path="res://hud.gd" id="4_ui"]
+
+[sub_resource type="Environment" id="World"]
+background_mode = 1
+background_color = Color(0.24, 0.33, 0.39, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.88, 0.93, 1, 1)
+ambient_light_energy = 0.36
+reflected_light_source = 1
+
+[node name="FirstPlay" type="Node3D"]
+script = ExtResource("1_lab")
+
+[node name="World" type="WorldEnvironment" parent="."]
+environment = SubResource("World")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-51, -37, 0)
+light_color = Color(1, 0.962, 0.892, 1)
+light_energy = 0.16
+shadow_enabled = true
+directional_shadow_max_distance = 44.0
+shadow_bias = 0.036
+shadow_normal_bias = 1.25
+shadow_blur = 1.0
+
+[node name="Bounce" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-27, 157, 0)
+light_color = Color(0.68, 0.85, 1, 1)
+light_energy = 0.052
+
+[node name="Current" parent="." instance=ExtResource("3_fork")]
+
+[node name="Runner" parent="." instance=ExtResource("2_runner")]
+position = Vector3(0, 0.002, -1.55)
+
+[node name="Overlay" type="CanvasLayer" parent="."]
+
+[node name="HUD" type="Control" parent="Overlay"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_ui")

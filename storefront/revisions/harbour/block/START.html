@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quayside · The Boat Works and the Block</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding:1.2rem;background:#f7f4eb;color:#243d36;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{margin:0}
+main,nav,footer{max-width:1170px;margin:auto;padding:0 4.7%}nav,footer{display:flex;gap:1em;flex-wrap:wrap;align-items:center;padding-block:1.35rem;color:#735339;font-size:14px;font-weight:600}nav strong,footer strong{margin-right:auto;text-transform:uppercase;letter-spacing:.14em}
+a{color:#195647;text-underline-offset:.21em}a:hover{color:#963d22}header{background:#183f37;color:#fff8e8}header article{display:grid;grid-template-columns:4fr 6fr;max-width:1630px;margin:auto;align-items:center}
+header div{padding:8% 9%}header img{min-height:100%;object-fit:contain;background:#97a29c}header p{max-width:26rem}header a{color:#ffdfad}header a:hover{color:white}h1,h2,h3{font:normal clamp(2rem,4.1vw,3.15rem)/1.05 Georgia,serif;letter-spacing:-.034em;margin:.28em 0 .51em}h1{font-size:clamp(2.6rem,4.2vw,4.46rem)}h3{font-size:1.6rem;letter-spacing:-.01em;margin-top:1em}h4,.small{color:#96452d;font-size:13px;letter-spacing:.155em;text-transform:uppercase;margin:0;font-weight:700}header .small{color:#ffcc93}
+section{padding:3rem 0;border-bottom:1px solid #c7c6b4}figure{margin:1.5rem 0 0}img{width:100%;display:block}figcaption,.note{color:#516159;font-size:.9rem;padding:.6em 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}.pair>*{min-width:0}.rules{border-left:3px solid #b75533;background:#eeeadd;padding:.85em 1.05em;margin:1.15em 0}
+ol,ul{padding-left:1.4rem}li{margin-bottom:.58em}li::marker{color:#a44426;font-weight:bold}code,kbd{background:#e8e5d9;font: .88em/1.5 ui-monospace,Menlo,monospace;border-radius:3px;padding:.1em .28em;overflow-wrap:anywhere}.scroll{max-width:100%;overflow:auto}table{width:100%;border-collapse:collapse;font-size:.91em}th,td{text-align:left;border-bottom:1px solid #cdcec5;padding:.6em .6em .6em 0;vertical-align:top}thead{color:#934327}p{margin:.85em 0}
+@media(max-width:820px){header article,.pair{grid-template-columns:1fr}header div{padding:2rem 5%}header p{max-width:100%}nav strong{width:100%}html{font-size:16px}section{padding:2rem 0}.pair{gap:.2em}td,th{min-width:7rem}table{font-size:.85em}}
+@media print{section,figure,table{break-inside:avoid}header,header a,header .small{color:black}nav{display:none}html{font-size:11pt}}
+</style>
+</head>
+<body id="top">
+<nav><strong>Quayside · 2.0</strong><a href="#open">Open</a><a href="#build">Build</a><a href="#houses">Houses</a><a href="#workroom">Workroom</a><a href="#inside">Rooms</a><a href="#kit">Kit</a><a href="#files">Formats</a></nav>
+<header><article><div><p class="small">Model Boat Works · Field guide</p><h1>From the quay<br>to the courtyard</h1>
+<p>Look for a brass sail above the terracotta roof. A cutter sits in one window. Across the threshold, the next hull is still on its jig.</p>
+<p><a href="Scenes/Block-A.blend">Open Block A</a> &nbsp; / &nbsp; <a href="Scenes/Modules.blend">Browse the kit</a></p></div>
+<img src="Guide/Block.jpg" alt="The complete block with four corner crossings, twelve buildings and a central fountain"></article></header>
+<main>
+<section id="open"><h4>01 &nbsp; Getting started</h4><h2>Choose a starting point</h2>
+<p>Extract the entire ZIP. In Blender 5.0.1, use <b>File › Open</b> and select a file below. Your browser may download a second copy if you click a model link. All scenes work offline with the add-on disabled.</p>
+<div class="pair"><div><ol>
+<li><a href="Scenes/Block-A.blend"><b>Block A</b></a> opens with the Boat Works in the southwest. Press <kbd>F12</kbd> for the lit Cycles view. Save As before editing.</li>
+<li><a href="Scenes/Block-B.blend"><b>Block B</b></a> moves the shop to the northeast and changes all twelve house assignments. The roads and lot plan stay in place.</li>
+<li><a href="Scenes/Modules.blend"><b>Modules</b></a> lays out all 24 building, surface, street and figure modules. For just the shop, open <a href="Houses/01-Model-Boat-Works.blend">01-Model-Boat-Works</a>.</li>
+</ol></div><figure><img src="Guide/Boat.jpg" alt="Jules carries a tender at the doorway while Nell looks at the sailboat"><figcaption>Jules and Nell are separate from the shop. Both are in the street scenes and the module library.</figcaption></figure></div>
+<p class="rules"><b>Move the whole building.</b> In the Outliner, expand Buildings and the numbered collection. Select the parent Empty with the axes icon, then press <kbd>G</kbd> to move it or <kbd>R</kbd> <kbd>Z</kbd> <kbd>90</kbd> <kbd>Enter</kbd> to turn it a quarter turn. The roof, glazing and shop lights follow. The pavement and people stay where you left them.</p>
+</section>
+<section id="build"><h4>02 &nbsp; The 3 m grid</h4><h2>Build a street in three moves</h2>
+<p>One Blender unit is one metre. Work in top view with +X east, +Y north and +Z up. Use the root location and Z rotation. Snap to multiples of 3 m. Set Z to zero for houses, surface tiles and props.</p>
+<figure><img src="Guide/Plans.jpg" alt="Two plans on the same grid, north up, each showing all four entrances"></figure>
+<ol>
+<li><b>Lay the ground.</b> Put four <code>Yard-3x3</code> tiles at (0, 0), (3, 0), (0, 3) and (3, 3). Place <code>Pavement-3x3</code> at (0, -3) and (3, -3). Add <code>Road-3x6</code> at (0, -9) and (3, -9). Use zero rotation throughout.</li>
+<li><b>Set the house.</b> Use <b>File › Append</b>, open a house file, enter <b>Collection</b> and choose the numbered collection. Place the root at (0, 0, 0). The front faces south. The Boat Works also needs space on the west for its open awning. For the next lot, repeat the strip 6 m east and append a different house.</li>
+<li><b>Make room for an entrance.</b> Leave a 3 m gap at X = 12 to 15. Continue the yard tiles through it. Put the next house at (15, 0, 0). For the other streets use the table below. Each row starts at its corner. The following row supplies the fourth house seen from the street.</li>
+</ol>
+<div class="scroll"><table><thead><tr><th>Street</th><th>Root rotation</th><th>Three lot origins in metres</th><th>Corner of pavement</th></tr></thead><tbody>
+<tr><td>South</td><td>0°</td><td>(0, 0) · (6, 0) · (15, 0)</td><td>(-3, -3)</td></tr>
+<tr><td>East</td><td>90°</td><td>(27, 0) · (27, 6) · (27, 15)</td><td>(30, -3)</td></tr>
+<tr><td>North</td><td>180°</td><td>(27, 27) · (21, 27) · (12, 27)</td><td>(30, 30)</td></tr>
+<tr><td>West</td><td>270°</td><td>(0, 27) · (0, 21) · (0, 12)</td><td>(-3, 30)</td></tr>
+</tbody></table></div>
+<p>The yard is 9 × 9 tiles with a 15 × 15 m open court. Surround it with 36 pavement tiles and four <code>Kerb-corner-3x3</code> tiles. Each street takes eleven road lengths and one 6 × 6 m crossroads. Overall bounds run from -9 to 36 m on both axes. See <a href="Plans/Block-A.csv">Block A placements</a> or <a href="Plans/Block-B.csv">Block B placements</a> for every origin, including props and rotations.</p>
+<div class="pair"><figure><img src="Guide/Court.jpg" alt="Open paved garden court with trees, benches, washing and fountain"></figure><div><h3>Extend a corner</h3>
+<p>From the northeast crossing at (30, 30), add two road modules at (36, 30) and (39, 30) with 0° rotation. To extend north, turn two more to 90° and set their origins to (36, 36) and (36, 39). This adds 6 m in each direction.</p><p>For an adjacent block, repeat the grid 39 m along X or Y. Keep one copy of the shared road and crossings. Recheck trees, signs and projecting details on a new layout.</p></div></div>
+<figure><img src="Guide/Streets.jpg" alt="South, east, north and west elevations of Block A"></figure>
+</section>
+<figure><img src="Guide/Join.jpg" alt="Two sample blocks placed side by side along a common street"><figcaption>Assembly exercise using A and B. The second block moves 39 m east. Leave out its eleven western road sections and its two western crossings. The combined view is an example you can build from the two separate scenes.</figcaption></figure>
+<section id="houses"><h4>03 &nbsp; The eight houses</h4><h2>Take one building with you</h2>
+<p>Each house has a 6 × 6 m planning lot with the pivot at its southwest corner. The main walls span 5.32 m, leaving breathing room for trim and eaves. The Boat Works has a cut corner. Its projecting awning reaches about 1 m west of the lot. Give the Sail Loft hoist 1.02 m over the street. Check <a href="Plans/Bounds.csv">local bounds</a> before rotating a building into a tight space.</p>
+<figure><img src="Guide/Houses.jpg" alt="Eight different houses with tiled, metal, pitched and lantern roofs"><figcaption>Back row from left · Clock House, Blue Rowhouse, Ferry Inn and Garden Villa. Front row · Bakehouse, Potter's Cottage, Model Boat Works and Sail Loft.</figcaption></figure>
+<div class="scroll"><table><thead><tr><th>Source file</th><th>Top above grade</th><th>What to look for</th><th>Portable file</th></tr></thead><tbody>
+@@HOUSES@@
+</tbody></table></div>
+<p><b>Swap example.</b> In Block A, select the Blue Rowhouse at (6, 0) and the Sail Loft at (15, 0) in turn. Exchange the X locations of the two parents without changing rotation. To replace a building completely, move the outgoing collection aside, append a numbered collection, copy the original root transform, then remove the old collection after checking the result.</p>
+<p>To duplicate a building with its children, right-click the root in the Outliner and choose <b>Select Hierarchy</b>. With the pointer over the 3D view, press <kbd>Shift D</kbd>, then <kbd>X</kbd> <kbd>6</kbd> <kbd>Enter</kbd> for a neighbouring lot. Repeated assets in the example scenes share mesh data. Use <b>Object › Relations › Make Single User</b> for independent geometry or materials. Changes in Edit Mode affect shared copies.</p>
+</section>
+<section id="workroom"><h4>04 &nbsp; A closer look</h4><h2>Lift off the roof</h2>
+<figure><img src="Guide/Boat-Works.jpg" alt="The Boat Works from the street, the rear, the east and above"></figure>
+<p>Open <a href="Houses/01-Model-Boat-Works.blend">01-Model-Boat-Works</a>. Expand the numbered collection and the parent Empty. Use the Outliner eye to hide objects in the viewport. For a final render, enable the camera column under Outliner filters and switch off the matching camera icons too.</p>
+<ol><li>Hide <b>Roof</b> and <b>Lantern glass</b> to see the plank floor and workshop from above. The pendant and rafters lift with the roof.</li>
+<li>For the cutaway below, also hide <b>Entrance</b>, <b>Cutter display</b>, <b>Frames display</b> and <b>Glass</b>. The side windows use <b>Studio glass</b>. The table, half-built hull, stool and storage share <b>Interior fittings</b>.</li>
+<li>Restore visibility to put the shop back together. The four point lights follow the shop parent. Hide the separate Studio collection to remove the presentation floor, camera and exterior lighting before reusing the model.</li></ol>
+<figure><img src="Guide/Studio.jpg" alt="Roof removed followed by a cutaway showing the workbench and stocked shelves"></figure>
+<div class="pair"><figure><img src="Guide/Bench.jpg" alt="Hull frames, paint shelf, plank stock and workbench"></figure><figure><img src="Guide/Flashing.jpg" alt="Copper boots and continuous flashing at the terracotta roof hips"></figure></div>
+<h3>Glass and light</h3><p>Use a Cycles render to see the thin, reflective panes. Glass objects display as wire in Solid view so the joinery and displays remain visible. <b>Quay / Pane</b> is clearer for merchandise. <b>Quay / Crown</b> reflects more light over the lined window recesses. Their shader mixes straight-through light with a polished reflection that strengthens at grazing angles. Adjust the Mix Shader weight inputs on a copy of the material to tune the balance. Room windows have modelled openings. Through the three upper balcony windows of the Blue Rowhouse you can see the lamp, books and plant. Roof lanterns and some small transoms use lit backings.</p>
+<figure><img src="Guide/Panes.jpg" alt="Workshop glazing, rowhouse curtains, a ship model in its case and the sail loft roof lantern"></figure>
+</section>
+<section id="inside"><h4>Inside the other seven buildings</h4><h2>Look past the curtains</h2>
+<p>Open <a href="Houses/06-Blue-Rowhouse.blend">Blue Rowhouse</a>. Hide <b>Roof</b> to see the bedroom. Also hide <b>Frontage</b>, <b>Street wall</b> and <b>Glass</b> for a two-storey cutaway. The narrow trim courses remain in place. To look down on the ground floor, hide <b>Upper room</b>. This layer includes its floorboards and furniture. The stairs belong to <b>Ground room</b>. Toggle the upper point lights separately if needed.</p>
+<figure><img src="Guide/Behind-the-curtains.jpg" alt="The same occupied room through three windows and with its roof and front lifted"></figure>
+<p>Each building has an open-plan miniature interior. The seven supporting buildings have a separate Ground room mesh with furniture. Four include stairs and a second furnished level. The Sail Loft has one tall work floor. When lifting its roof, hide <b>Lantern glass</b> too. The clock tower and chimneys are roof details.</p>
+<figure><img src="Guide/Interiors.jpg" alt="A furnished ground level inside every one of the eight buildings"></figure>
+<figure><img src="Guide/Upstairs.jpg" alt="The upstairs study, guest room, bedroom and dining room"></figure>
+<p>Interior furniture is grouped with its level. To take out a connected piece, first make the data single-user, enter Edit Mode, deselect, hover a part and press <kbd>L</kbd>. Repeat for its other connected pieces. Use <kbd>P</kbd> › Selection to separate them. For the original loose shop props use the Original folder.</p>
+</section>
+<section id="kit"><h4>05 &nbsp; Reusable pieces</h4><h2>Grid pieces and loose props</h2>
+<figure><img src="Guide/Modules.jpg" alt="The arranged module library with houses, tiles, street furniture and figures"></figure>
+<p>Use <b>File › Append</b> on <a href="Scenes/Modules.blend">Modules.blend</a>, enter <b>Collection</b> and pick a named piece. The catalogue is arranged for viewing. After appending, select the parent and use <kbd>Alt G</kbd> and <kbd>Alt R</kbd> to clear the catalogue transform. Enter the placement from your plan. Individual GLBs already start at the origin.</p>
+<figure><img src="Guide/Pieces.jpg" alt="Road, crossing, paving and yard tiles behind a separate row of furniture and figures"></figure>
+<div class="pair"><div><h3>Five surface tiles</h3><p>The southwest pivot is at grade. The road is about 13 cm lower than the pavement. Keep its pivot at Z = 0. Road lengths run along X. The kerb faces south on the straight tile and south and west on the corner tile.</p><ul>@@TILES@@</ul></div>
+<div><h3>Nine props and two people</h3><p>These use local ground anchors. Trees, seats and people can sit between grid lines. The fountain is 5.76 m across. Put its centre at (13.5, 13.5) to match the supplied court.</p><p>@@LOOSE@@</p></div></div>
+</section>
+<section id="files"><h4>06 &nbsp; Technical notes</h4><h2>Choose the right file</h2>
+<p><b>Blender.</b> New scenes were built, saved and reopened with Blender 5.0.1. Use this version for the closest match. Each block has 246 parent assemblies and @@TRIS@@ displayed triangles. For lighter work, open individual houses or hide the Trees and Garden collections. The files use procedural surface detail and include their own lights. No external images are needed.</p>
+<p><b>GLB.</b> Downloaded files include <a href="GLB/Block-A.glb">Block A</a>, <a href="GLB/Block-B.glb">Block B</a>, <a href="GLB/Modules.glb">Modules</a> and all individual pieces. Import as glTF 2.0. The files are Y-up. Blender converts them back to Z-up automatically. In Blender, turn imported roots with <kbd>R</kbd> <kbd>Z</kbd>. To enter Euler angles numerically, choose XYZ Euler first. Glass uses alpha blending. Keep transparency enabled. The portable files carry geometry and simplified material colours without studio lights, cameras, textures or custom shader nodes.</p>
+<figure><img src="Guide/Formats.jpg" alt="Lit Blender scene compared with a reimported GLB of the same shop"></figure>
+<p class="rules"><b>Scope.</b> Static miniatures for illustration, rendering and scene assembly. The people have fixed poses. Rooms are staged for window views and cutaways. They use open layouts with grouped fixtures and static doors. These are miniature sets without full residential floor plans, enclosed bathrooms, functioning machinery or architectural clearance guarantees. Game logic, collision shapes, navigation, character rigs, lightmap UVs, print preparation and performance tuning for a particular engine are outside the kit.</p>
+<h3>The original storefront is included</h3>
+<p>Open <a href="Original/START.html">the original guide</a> for the optional <a href="Original/Add-on/quayside.py">storefront add-on</a>, separate figures and boat props, and two earlier street examples. That tool adjusts a shallow display frontage, including its width, window panes, awnings and palette. The full-depth buildings and district scenes above are editable mesh assemblies. Use their parent transforms to build the block. The earlier street has its own end joints and cannot replace a complete 6 m lot directly.</p>
+<p>See <a href="FILES.txt">the inventory</a> for the full file list and <a href="Original/Add-on/GPL-3.0-or-later.txt">the software licence</a> for the optional add-on.</p>
+</section></main><footer><strong>Quayside · 2.0.2</strong><a href="#top">Back to the start</a></footer></body></html>

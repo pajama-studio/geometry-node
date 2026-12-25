@@ -1,0 +1,20 @@
+from leaflet import *
+def guide(m):
+ intro,text=timing(m,
+  'Start with the bowl in front of you. Lift five loops of noodles past the egg, turn the last of the skewers or slide a parcel through the night hatch. There are 25 moving pieces, four example scenes and a counter for your own combinations.',
+  'Pick <b>001 Extra noodles</b>. Set <b>Loop length</b> to 8 seconds and <b>First pose</b> to 20, then press <b>Play</b>. The chopsticks start high and lower the noodles back into the broth.',
+  [('Ramen','Eight pieces on a 3.612 m counter. The roller and the strainer sit up on a shelf at Y 1.321 m. The bell and the dumplings share the lower counter with the ramen.'),
+   ('Grill','Start with eight pieces on a 3.714 m counter. A paper fan cools the embers while the fritters turn in sequence. The top shelf sits at Y 1.261 m.'),
+   ('Express','A 4.025 m counter with seven pieces. Follow the lift, the shutters and the sushi tram. The upper worktop is at Y 1.232 m.'),
+   ('Cafe','Six Mid pieces on a 2.472 m counter with the back shelf at Y 1.36 m. This scene uses the same stand as the counter builder, with its own scales and timing.')],
+  """<p><b>On the worktop.</b> Set the root on a flat surface. In each example the front counter is at Y 0.94 m. The widths above describe the worktop before trim. To place 001 as in Last train ramen, use X 0.315, Y 0.94, Z 0.404, turn −6° about +Y, scale to 1.316 and start one key into the cycle. Sizes suit a display counter. The lift and the hatch are small tabletop mechanisms.</p>
+  <p><b>Keep the drives together.</b> The lift in 024 pairs <code>ServiceLift</code> with <code>ReturnMass</code>, <code>ChainWheel</code> and the two <code>LiftRope</code> tracks. Keep the load eye parented to its tray. On 025, the <code>Panel</code> tracks clear the front of the parcel before <code>SupperSlide</code> moves. Play those keys in order or reverse the entire action.</p>
+  <p><b>Materials and motion.</b> Light the GLBs in your own project. Enable alpha blending for glass. Liquids and noodles use moving and stretching meshes. Wheels and hinges use animated transforms. There is no fluid simulation, automatic cooking, sound, collision setup or live physics. A small amount of contact is intentional where the press meets the dough or a rod enters its guide.</p>"""+pic('Delivery','025 Good night. The shutters clear the tray before the parcel comes out.')+pic('Detail','010 Six at a time. Near and Mid, seen from the same camera.'),
+  pic('Pinch','001 Extra noodles. Three moments in the same action.')+
+  """<h2 id="counter">Build a counter</h2>
+  <ol><li>Choose <b>Build a counter</b> and open a starting arrangement. Last train ramen, Night market, Three teas and Order up each fill six places. The top row is the high shelf. The bottom row is nearest to the viewer. Use <b>Save counter</b> before changing patterns.</li>
+  <li>Click the position or the prop itself. Choose a replacement from the library. Try 022 in the front middle place. <b>Direction</b> turns it around its own base. Drag <b>Size</b> from 40% to 100% of its fitted size. Each place allows a horizontal radius of 0.331 m. Uniform scale tops out at 1.4. Wide props, including the tram, shrink to fit. Use the unscaled files for individual work.</li>
+  <li>Offset <b>First pose</b> or choose <b>Reverse action</b> for one position. <b>All loops</b> and <b>Detail</b> apply to every visible piece. Remove up to five props. Pick <b>Put back</b> to restore a hidden piece.</li>
+  <li>Use <b>Export counter GLB</b> for the assembled model, the stand and the combined clip. <b>Original GLB</b> downloads the selected prop on its own. <b>Load counter</b> restores a JSON saved by this tool. A saved arrangement stores the controls only.</li></ol>"""+pic('Counter','Two worktops. Centres at X −0.797, 0 and 0.797 m. Front row Z 0.391, Y 0.94 m. Back row Z −0.391, Y 1.36 m.'))
+ return intro,text.replace('The timing editor accepts its own single-model recipes.','The editor accepts timing and counter recipes saved by the tool. The examples use a separate placement format.')
+

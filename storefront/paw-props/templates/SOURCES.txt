@@ -1,0 +1,14 @@
+Paw Island · Animated Cat Props
+Pajama Miniatures · Local review edition 1.0.0
+
+The 100 assembled props, motion maps, control curves, moving parts, material patterns and instructional copy belong to this production. The meshes were constructed from original profiles, curves, surfaces and joinery. They share the studio's miniature materials and construction library. The timber and woven surface maps are generated locally from the included math.
+
+The model renders in Preview come from the detailed GLBs. Reverse views come from the matching reduced files at an alternate moment. The print sheets use those same previews. Staging lights, backdrop and camera are for the photographs. They are separate from the model data.
+
+The editable geometry and rebuild code use the same workshop as the collection. Production used AI assistance for design, modelling code, motion design, documentation and checks. No outside model pack, game source, reference character mesh, music, recorded audio or stock illustration is bundled.
+
+The optional rebuild scripts use Python with NumPy or the Python environment of Blender 5.0.1. These are separate dependencies. The reference players used for testing are Blender and Three.js r185 with GLTFLoader and AnimationMixer. No runtime library or solver is included. The catalogue consists of local HTML, CSS and JavaScript, without analytics or remote requests.
+
+The catalogue uses the Latin subsets of Nunito Variable and JetBrains Mono Variable. Their SIL Open Font License notices are included in Guide/FONT-LICENCES.txt. Font rights apply only to the fonts.
+
+This review archive does not set end-user redistribution or commercial terms for the artwork or generator. Those terms remain for the owner to choose before distribution.

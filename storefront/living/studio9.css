@@ -1,0 +1,16 @@
+#repairTools{gap:9px}
+#repairTools>.hint{margin:0}
+#jumps button{font-size:13px;padding:4px 5px;min-height:32px}
+#repairTools .extract{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px}
+#repairTools select{min-width:0;width:100%;height:34px;min-height:32px;font-size:13px;padding:5px 6px}
+#repairTools .small,#repairTools .link{font-size:12px}
+#repairTools a{color:var(--brand-purple-deep)}
+#repairTools button.mini{padding:6px 7px}
+#jumps button[aria-pressed=true]{background:var(--brand-purple-deep);color:var(--bg-200)}
+#fileHint{display:none}
+#extra{gap:7px}
+#extra .hint{display:none}
+@media(max-width:1159px) and (min-width:641px){#jumps button{font-size:12px;padding:4px 2px}}
+@media(min-width:941px){.side{gap:11px}.side #directions{font-size:12px;line-height:1.42}}
+@media(max-height:870px) and (min-width:941px){.side{gap:7px}.side #directions{display:none}#repairTools{gap:6px}.side .mini{font-size:13px}}
+

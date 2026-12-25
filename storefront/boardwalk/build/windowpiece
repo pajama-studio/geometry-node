@@ -1,0 +1,20 @@
+def lakebox(h):
+ # A thin scenic insert behind the glazed opening, as in a miniature theatre.
+ # Front is the +X side. Each relief layer is closed and glued to the backing.
+ P.update(SkyTile='BBDBD9',HighHill='91B4AB',NearHill='5E9181',LakeTile='6EB3BC',GoldTile='FFD688',CloudTile='FFEDD2')
+ with h.at(axes=XAXES,layer='Lake and frosted glass'):
+  h.box((-65,1541,-1934),(1564,1340,16),'SkyTile',2)
+  h.cyl((365,1907,-1921),178,11,'GoldTile',48,b=2,smooth=True)
+  for y0,z0,size in [(-421,1990,131),(-225,2032,67),(-7,1810,126),(494,2108,83)]:
+   h.box((y0,z0,-1916),(size*2.23,size*.183,24),'CloudTile',8)
+  for relief,colour,zmin in [( [(-837,1435),(-680,1582),(-552,1539),(-323,1769),(-208,1710),(-32,1435),(53,1462),(312,1762),(426,1666),(556,1736),(708,1641)],'HighHill',-1910),
+  ([(-837,1317),(-623,1418),(-494,1364),(-274,1331),(-194,1381),(-77,1375),(81,1299),(272,1454),(418,1398),(586,1574),(708,1621)],'NearHill',-1903)]:
+   h.poly([(-837,1002),(708,1002)]+relief[::-1],-1927,zmin+1927,colour)
+  h.box((-66,1102,-1911),(1544,419,33),'LakeTile',2)
+  for i in range(7):
+   h.box((362+(-1)**i*64,1276-i*39,-1894),(281-i*17,13,11),'CloudTile',3)
+  for i in range(7):
+   u=-561+i*164;ht=93+i%3*41
+   h.poly([(u-48,1311),(u+48,1311),(u,1311+ht)],-1928,28,'Pine')
+  h.box((-65,1543,-1873),(1521,1316,6),'PaneDay',1.7)
+

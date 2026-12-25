@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Longwind · Depth and detail review</title>
+<link rel="icon" href="../Longwind/Guide/mark.svg">
+<link rel="stylesheet" href="../Longwind/Guide/Pajama.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 24px 52px;max-width:1476px;background:var(--bg-100);color:var(--ink);font:600 16px/1.38 var(--font-sans)}
+header,.controls,.toolbar,.summary,nav,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header{justify-content:space-between;padding:21px 0 19px;border-bottom:2px solid}
+header strong{font-size:32px;font-weight:950;letter-spacing:-.04em;line-height:1}
+header span{color:var(--brand-purple-deep)}
+a{color:var(--brand-purple-deep);font-weight:850;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+button,select{font:800 15px/1.15 var(--font-sans);color:var(--ink);cursor:pointer;border-radius:8px;border:1.3px solid currentColor;background:var(--bg-200);padding:9px 13px;min-height:42px}
+button[aria-pressed=true]{background:var(--brand-purple-deep);color:white;border-color:var(--brand-purple-deep)}
+button:hover,select:hover{box-shadow:0 2px 0 var(--ink)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--brand-purple-deep);outline-offset:3px}
+#main{display:inline-flex;color:var(--ink);background:var(--brand-lime);padding:10px 17px;border-radius:9px;box-shadow:0 2px var(--ink);border:1.5px solid;text-decoration:none;font-weight:920}
+h1,h2,h3,p{margin:0}
+h1{font-weight:950;font-size:clamp(29px,3.2vw,49px);letter-spacing:-.036em;line-height:1.15}
+.h1line{flex:1 1 330px}
+h2{font-size:23px;font-weight:920;letter-spacing:-.02em}
+small,.mono,.meta{font:730 13px/1.45 var(--font-mono);letter-spacing:.012em}
+small{display:block;color:var(--brand-purple-deep);letter-spacing:.045em;margin-bottom:6px}
+.controls{margin:22px 0 19px}
+.controls select{width:320px;max-width:100%;font-size:17px;min-height:50px}
+.toolbar{justify-content:space-between;align-items:center}
+nav,.summary{gap:7px}
+.fields{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));margin:15px 0}
+article{overflow:hidden;background:var(--bg-200);border:1.5px solid;border-radius:13px}
+.bar{justify-content:space-between;padding:12px 16px;gap:3px}
+.bar h2{font-size:24px}
+.plane{position:relative;aspect-ratio:1;background:var(--bg-100);overflow:hidden;border-block:1px solid var(--border-200)}
+.plane img{position:absolute;width:600%;height:300%;max-width:none;pointer-events:none}
+.plane svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stats{line-height:1.65;font-size:15px;min-height:75px;padding:11px 16px}
+.stats strong{font-size:17px;font-weight:950}
+.meta{font-size:12px;color:#514d59}
+.summary{font-size:15px}
+.summary button{min-width:120px}
+.chip{display:inline-block;width:12px;height:12px;background:transparent;border-radius:50%;border:2px solid var(--brand-purple-deep);margin-right:5px;vertical-align:-.5px}
+footer{border-top:2px solid;margin-top:23px;padding-top:16px}
+aside{padding:19px 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+aside p{margin-top:5px;max-width:69ch;font-size:15px;line-height:1.47}
+#status{font-weight:800}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:860px){
+body{padding-inline:16px}.fields{gap:10px}.meta{font-size:11px}.stats,.bar{padding:10px}.bar h2{font-size:21px}.bar{align-items:baseline}
+}
+@media(max-width:675px){
+body{max-width:537px}header{padding-top:17px}.fields,aside{grid-template-columns:1fr}
+.fields{gap:17px}aside{gap:16px}.controls select{width:100%}.links{gap:10px 18px}.toolbar{gap:9px}
+.bar,.stats{padding:10px 14px}.stats{min-height:0}nav{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+button{font-size:14px;padding:8px 6px}.summary{display:grid;grid-template-columns:1fr 1fr;width:100%}.summary button{min-width:0}.controls{margin-top:18px}
+header strong{font-size:27px}small,.mono{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header><strong>Longwind<span>.</span></strong><div class="links"><a href="Report.md">Report</a><a href="Visual-review/Mixed-rail.jpg">Rail joint</a><a id="main" href="../Longwind/START.html">Open in 3D ↗</a></div></header>
+<main>
+ <div class="controls">
+  <div class="h1line"><small id="series">STUDIO REVIEW</small><h1 id="heading"></h1></div>
+  <select id="pick" aria-label="Choose a scene, building or postal car"></select>
+ </div>
+ <div class="toolbar">
+  <nav id="views" aria-label="Camera angle"></nav>
+  <div class="summary"><button id="dots" aria-pressed="false">Show marks</button><button id="tight" aria-pressed="false">Tight range</button></div>
+ </div>
+ <section class="fields" id="grid" aria-label="Three levels of detail"></section>
+ <p id="status" aria-live="polite"></p>
+ <aside>
+ <div><h2>What the marks show</h2><p><i class="chip"></i>Each ring marks a pixel that changed by more than 2/255 in any colour channel after reversing the order of opaque meshes and triangles. The ring is enlarged for visibility. Glass kept its usual draw order. Measurements use the original PNGs. The background image uses the standard camera crop in both modes.</p></div>
+ <div><h2>How to read the test</h2><p>Inspect all three levels from the same angle. Try a tight camera depth range to see the effect of changing depth precision. Pixel changes can come from fine edges or contacts. The separate geometry check found no fully duplicated triangles in the supplied files. For the assembly test, compare the <a href="Visual-review/Mixed-rail.jpg">nine wheel and track combinations</a>.</p></div>
+ </aside>
+</main>
+<footer class="links"><a id="full" href="Visual-review/D1-views.jpg">All 18 views</a><a href="Engineering/Mixed-detail.json">Placement data</a><a href="Engineering/Depth-order.json">All 315 variants</a><a href="../Longwind/Guide/Guide.html">Field guide</a></footer>
+<script>
+const catalog=__REVIEW_DATA__
+const $=key=>document.getElementById(key),labels=['Front','Reverse','Roof','Roof off','Side','Underside']
+const on=(node,state)=>node.setAttribute('aria-pressed',String(state))
+let id,angle,dots,tight
+for(const q of catalog)$('pick').add(new Option(q.id+'   ·   '+q.name,q.id))
+labels.forEach((name,k)=>{
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>{angle=k;show()};$('views').appendChild(b)
+})
+$('pick').onchange=e=>{id=e.target.value;show()}
+$('dots').onclick=()=>{dots=!dots;show()}
+$('tight').onclick=()=>{tight=!tight;show()}
+function show(){
+ const record=catalog.find(q=>q.id===id)
+ $('pick').value=id;$('series').textContent='STUDIO REVIEW   /   '+id+'   /   '+record.kind
+ $('heading').textContent=record.name
+ $('main').href='../Longwind/START.html#'+id
+ $('full').href='Visual-review/'+id+'-views.jpg'
+ ;[...$('views').children].forEach((el,k)=>on(el,angle===k))
+ on($('dots'),dots);on($('tight'),tight)
+ $('dots').textContent=dots?'Hide marks':'Show marks'
+ $('tight').textContent=tight?'Range · tight':'Range · standard'
+ $('grid').replaceChildren()
+ let sum=0,pixels=0
+ for(const [l,q]of record.lods.entries()){
+  const f=q.frames[angle][+tight],w=f.size
+  const name=['Near','Mid','Far'][l]
+  sum+=f.marks.length;pixels+=w*w
+  const circles=dots?f.marks.map(([x,y])=>'<circle cx="'+(x+.5)+'" cy="'+(y+.5)+'" r="5"/>').join(''):''
+  const card=document.createElement('article')
+  card.innerHTML='<div class="bar"><h2>'+name+'</h2><span class="mono">'+q.triangles.toLocaleString('en-US')+' triangles</span></div>'+
+   '<div class="plane"><img src="'+$('full').getAttribute('href')+'" style="left:-'+100*angle+'%;top:-'+100*l+'%" alt="'+record.name+', '+name+', '+labels[angle]+'">'+
+   '<svg aria-hidden="true" viewBox="0 0 '+w+' '+w+'" fill="none"><g stroke="white" stroke-width="3.5">'+circles+'</g><g stroke="#6f3db4" stroke-width="2">'+circles+'</g></svg></div>'+
+   '<div class="stats"><div class="bar" style="padding:0"><span><strong>'+f.marks.length+'</strong> above 2/255</span><a download href="../Longwind/'+q.file+'">Save '+name+' GLB ↓</a></div>'+
+   '<p class="meta">'+f.strong+' above 16/255   ·   Peak '+f.peak+'/255</p></div>'
+  $('grid').appendChild(card)
+ }
+ $('status').textContent=labels[angle]+'  ·  '+sum.toLocaleString('en-US')+' of '+pixels.toLocaleString('en-US')+' pixels changed above 2/255 across the three comparisons.'
+ const hash='#'+[id,angle,+dots,+tight].join('-')
+ if(location.hash!==hash)location.hash=hash
+}
+function hash(){
+ const [s,a,m,t]=location.hash.slice(1).split('-')
+ id=catalog.some(q=>q.id===s)?s:'D1';angle=/^[0-5]$/.test(a)?+a:0;dots=m==='1';tight=t==='1';show()
+}
+window.addEventListener('hashchange',hash);hash()
+</script>
+</body>
+</html>

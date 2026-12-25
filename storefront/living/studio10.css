@@ -1,0 +1,27 @@
+#places{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:4px}
+#places button{display:grid;justify-items:center;gap:2px;min-width:0;padding:3px;font:750 10.5px var(--font-mono);white-space:normal;line-height:1.36;border-radius:6px}
+#places img{display:block;width:100%;max-width:54px;height:auto;aspect-ratio:1;border-radius:4px;object-fit:cover}
+#places button[aria-pressed=true]{background:#6f3db4;border-color:#6f3db4;color:#fffef8}
+#less,#more{padding:0;width:32px;min-height:27px;font-size:18px}
+#starting{min-width:0;width:100%;font-size:13px}
+#weather,#stock{gap:9px}
+#gainInfo{margin-block:1px}
+#air button{font-size:13px}
+#rowSpacing{gap:6px}
+#rowSpacing output{letter-spacing:0}
+#stock p{margin:0}
+#story{line-height:1.4}
+.side>div,.tools,.field,.line,.side select{min-width:0}
+#directions{margin:0}
+.side hr{margin:2px 0}
+#extra p,#extra a{margin:0}
+.shell .canvas{background:#f4f3ed}
+#gain:disabled{opacity:.35}
+#stage canvas{touch-action:none}
+#runname{font-size:12px;color:var(--text-muted);font-weight:700}
+#weather .field label,#headingControls label{font-size:14px}
+@media (min-width:941px){.side{gap:9px}.side .hint{line-height:1.36}.side .tools{gap:6px}.side .field{gap:4px}.side:has(#stock:not([hidden])) #directions{display:none}}
+@media(max-width:1240px){.controls button{font-size:12px;padding-inline:8px}}
+@media(max-width:680px){.controls{padding:7px;gap:7px}.controls button,.controls .segment button{padding:4px 8px;font-size:12px}.controls .row{gap:5px}#places{gap:6px}#places img{max-width:66px}#gainInfo{font-size:12px}.caption #story{font-size:14px}}
+@media(max-width:448px){.controls{justify-content:space-between}.controls button,.controls .segment button{padding:4px 7px}.controls .segment{gap:3px}#rig,#fit{font-size:11px}}
+

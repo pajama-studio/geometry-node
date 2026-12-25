@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data: blob:; img-src 'self' file: data: blob:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; connect-src 'self' file: data: blob:; object-src 'none'; base-uri 'none'">
+<title>Boardwalk • 100 miniature skateboards</title>
+<link rel="stylesheet" href="Guide/Pajama.css">
+<link rel="stylesheet" href="Guide/Boardwalk.css">
+</head>
+<body>
+<header class="mast">
+ <button id="home" class="signature" aria-label="Boardwalk workshop"><svg width="41" height="34" viewBox="0 0 46 38" aria-hidden="true" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"><path d="M3 11q3 1 9 1h23l7-4 2 4-8 6H9L2 15z" fill="var(--brand-purple)"/><path d="m13 18 1 6m16-6 2 6"/><circle cx="13" cy="25" r="5.7" fill="var(--brand-lime)"/><circle cx="33" cy="25" r="5.7" fill="var(--brand-lime)"/></svg>Boardwalk</button>
+ <nav><button id="tabShop" aria-pressed="true">Workshop</button><button id="tabIndex">All boards</button><button id="tabCompare" aria-pressed="false">Compare</button><a href="Guide/Guide.html">Field guide ↗</a></nav>
+ <span class="edition"><span>Pajama Miniatures</span><em>Vol. 01</em></span>
+</header>
+<noscript><p class="message">Open the <a href="Guide/Guide.html">illustrated field guide</a> or the Boards folder. The live editor uses JavaScript.</p></noscript>
+<main id="shell">
+ <aside id="library">
+  <div class="finder">
+   <label class="search"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="10" cy="10" r="6.7"/><path d="M15 15l6 6"/></svg><input id="query" type="search" aria-label="Find boards" placeholder="Find a board…" autocomplete="off"></label>
+   <div class="filter"><select id="family" aria-label="Filter by family"><option value="">All families</option></select><button id="saved" title="Show favourites" aria-label="Show favourites" aria-pressed="false">☆</button></div>
+   <div class="section-bar"><span id="matchCount"></span><button id="clear" class="quiet">Clear filters</button></div>
+  </div>
+  <div id="choices" role="list" aria-label="Skateboards"></div>
+ </aside>
+ <section id="studio" aria-labelledby="title">
+   <div class="name"><div>
+    <div class="overline" id="type"></div>
+    <h1 id="title">Boardwalk</h1>
+    <p id="series"></p></div>
+    <button id="pin" title="Save as favourite" aria-label="Save as favourite" aria-pressed="false">☆</button>
+   </div>
+   <div id="viewport">
+    <img id="still" alt="Original skateboard studio view" hidden>
+    <div id="rendering" role="status">Opening a local model…</div>
+   </div>
+   <div class="canvas-ui">
+    <span id="orbitHint">Drag to turn · Scroll to zoom</span>
+    <div class="zoom"><button id="less" aria-label="Zoom out">−</button><button id="frameView" aria-label="Reset camera" title="Reset camera"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 7V2h5M11 2h5v5M16 11v5h-5M7 16H2v-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button id="more" aria-label="Zoom in">+</button></div>
+   </div>
+   <div class="modes" role="group" aria-label="Camera views">
+    <button data-view="print" aria-pressed="true">Print</button><button data-view="grip">Grip</button><button data-view="edge">Profile</button><button data-view="detail">Truck</button><button data-view="parts">Explode</button><button id="spin" aria-pressed="false">▷ Wheels</button>
+   </div>
+   <div class="pager"><button id="prev" aria-label="Previous board">←</button><span id="counter"></span><button id="next" aria-label="Next board">→</button></div>
+ </section>
+ <aside id="edit">
+  <section>
+   <div class="section-bar"><h2>Build sheet</h2><a id="file" href="#" download>Original GLB ↗</a></div>
+   <p id="form"></p>
+   <dl id="spec"></dl>
+  </section>
+  <section>
+    <div class="section-bar"><h2>Finish</h2><div class="row"><button class="quiet" id="undo">Undo</button><button class="quiet" id="reset">Reset</button></div></div>
+    <div id="colours"></div>
+    <label class="sub" for="plate">Underside print</label>
+    <select id="plate"></select>
+    <div class="imgIn">
+     <label class="upload">Add artwork<input type="file" id="local" accept="image/png,image/jpeg,image/webp"></label>
+     <a id="template" download>UV guide ↓</a><a id="vector" download>Stock SVG ↓</a>
+    </div>
+    <p id="custom" class="caption" aria-live="polite">Your changes stay on this device.</p>
+  </section>
+  <section class="export">
+   <label class="sub" for="scope">Export selection</label>
+   <select id="scope">
+    <option value="all">Complete skateboard</option><option value="deck">Deck only</option>
+    <option value="front">Front assembly</option><option value="rear">Rear assembly</option>
+    <option value="wheel">One centred wheel</option><option value="equipment">Accessories only</option>
+   </select>
+   <label class="check"><input type="checkbox" id="travel">Add a 1 m roll · 2 seconds</label>
+   <button id="download">Save GLB <span>↓</span></button>
+   <div id="report" role="status" aria-live="polite"></div>
+  </section>
+ </aside>
+</main>
+<section id="pairing" hidden aria-label="Compare board dimensions">
+ <div class="compare-head"><div><span class="overline">Factory builds &nbsp; / &nbsp; Millimetres</span><h1>Side by side</h1></div>
+ <div><button id="pinCompare">★ Use favourites</button><button id="resetCompare">Examples</button></div></div>
+ <div class="scale-wrap">
+  <div class="scale-inside"><div id="rule" aria-hidden="true"></div><div id="compareGrid"></div></div>
+ </div>
+ <p>Each column uses the same scale. Select a name to switch boards or click a board to edit it. The ruler starts at the nominal tail. Wheel overhangs can extend past the deck.</p>
+</section>
+<footer><span>Boardwalk &nbsp; / &nbsp; 100 miniature skateboards</span><span><a href="Board-index.csv" id="csv" download="Board-index.csv">Dimensions CSV</a> · <a href="ART-LICENCE.txt">Art licence</a> · <a href="SOFTWARE-LICENCE.txt">Software</a></span></footer>
+<script src="Guide/Catalog.js"></script><script src="Guide/Stencils.js"></script><script src="Guide/Bench.js"></script>
+</body></html>

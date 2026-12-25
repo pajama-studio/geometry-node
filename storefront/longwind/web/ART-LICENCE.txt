@@ -1,0 +1,10 @@
+LONGWIND | ART ASSET LICENCE
+Pajama Miniatures • Edition 1.0.0
+
+A purchase gives you a non-exclusive licence to use and modify this collection in your personal and commercial finished projects. You may use the art in games, films, rendered illustrations and other finished works. You may sell those finished works. Credit is appreciated and optional.
+
+Do not sell, publish, sublicense or share the source artwork as standalone assets, individually or in a collection. This restriction includes modified versions, editable scenes, templates for extracting models, the preview mesh data and other redistributable asset libraries. Include only the assets needed for your finished project in its distributed build. A project whose main purpose is to give people reusable source models is outside this licence.
+
+This licence covers the models, animation, scene layouts, paint schemes, placement records, images and related artwork in this download. The route viewer is licensed separately under SOFTWARE-LICENCE.txt.
+
+Where the marketplace requires its own standard licence, that licence applies to the purchase as required by the marketplace.

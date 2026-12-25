@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Market Day. A field guide to a modular miniature town, its people and its stalls.">
+<title>Market Day · A builder’s field guide</title>
+<style>
+:root{--paper:#faf6ec;--card:#fffdf8;--ink:#213934;--pine:#153f39;--green:#286655;--line:#d6d8c8;--gold:#e8b353;--moss:#e8efe6;--red:#9f3d26;--muted:#49625a;--face:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+[hidden],.js .fallback,html:not(.js) .enhanced{display:none!important}
+html{scroll-padding-top:84px}
+body{margin:0;font:16px/1.57 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.wrap{width:min(1280px,91%);margin:auto}
+a{color:var(--green);font-weight:600;text-decoration-thickness:1px;text-underline-offset:.21em}
+a:hover{color:var(--red)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d87244;outline-offset:3px}
+img{width:100%;height:auto;display:block}
+button,input,select{font:inherit;color:inherit;min-width:0;max-width:100%;border:1px solid #b5c4b8;border-radius:7px;padding:.59rem .86rem;background:var(--card)}
+button,select,summary{cursor:pointer}
+button:hover{background:var(--moss);border-color:var(--green)}
+button:disabled{opacity:.6}
+button,.button{font-weight:650}
+p,figure{margin:0}
+p+p,ol+img,p+ul,p+ol,ol+p{margin-top:.9rem}
+ol,ul{padding-left:1.32rem;margin:0}
+li+li{margin-top:.61rem}
+li::marker{color:var(--red);font-weight:700}
+h1,h2,h3,h4{font-family:var(--face);color:var(--pine);line-height:1.08;letter-spacing:-.024em;margin:0;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(3.6rem,6.55vw,6.2rem);letter-spacing:-.063em}
+h2{font-size:clamp(2.2rem,3.65vw,3.54rem)}
+h3{font-size:clamp(1.57rem,2.17vw,2.1rem)}
+h4{font-size:1.34rem}
+h2+p,h3+p,h3+ol,h3+ul,h3+div,h3+table,h3+figure{margin-top:1rem}
+strong,b{color:var(--pine)}
+small,.hint,figcaption{display:block;color:var(--muted);font-size:.86rem;line-height:1.53}
+figcaption{padding-top:.55rem}
+code,.number,kbd{font:500 .915em/1.43 ui-monospace,'SF Mono',Menlo,Consolas,monospace;overflow-wrap:anywhere;color:var(--red)}
+kbd{padding:.06em .31em;background:var(--card);border:1px solid #cbcabe;border-bottom-width:2px;border-radius:4px;font-size:.82em}
+.eyebrow,.chapter,.brand,.tag{font-size:.69rem;font-weight:740;line-height:1.45;text-transform:uppercase;letter-spacing:.14em;color:var(--red)}
+.top{position:sticky;top:0;z-index:10;background:var(--pine);box-shadow:0 1px 0 #0c2922}
+.top .wrap,.brand,nav,.actions,.load,.flex,.filters{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.top .wrap{min-height:63px;justify-content:space-between;flex-wrap:nowrap;gap:2rem}
+.brand{color:#fff5d9;font-size:.75rem;letter-spacing:.16em;gap:.75rem;flex-shrink:0;text-decoration:none}
+.brand:hover,nav a:hover{color:var(--gold)}
+.mark{display:block;width:32px;height:25px;border:2px solid #f8e8be;border-top:none;position:relative;border-radius:3px 3px 0 0;background:linear-gradient(to top,#f8e8be 3px,transparent 3px)}
+.mark:before{content:'';display:block;height:12px;margin:0 -5px;background:repeating-linear-gradient(90deg,#e4885d 0 5px,#f8e8be 5px 10px);border-radius:4px}
+nav{flex-wrap:nowrap;overflow:auto;gap:1.58rem;white-space:nowrap;scrollbar-width:thin}
+nav a{color:#f9f6e9;text-decoration:none;font-size:.87rem;font-weight:550;padding:.95rem 0}
+.hero{display:grid;grid-template-columns:.87fr 1.13fr;align-items:center;gap:5.2%;padding:3.2rem 0 2.75rem}
+.hero .eyebrow{margin-bottom:1.65rem}
+.lead{font-size:clamp(1.06rem,1.45vw,1.33rem);line-height:1.52;color:var(--muted)}
+.hero .lead{margin-top:1.34rem;max-width:31em}
+.hero .hint{margin-top:.9rem;max-width:38em}
+.hero img,.round{border-radius:15px}
+.hero .actions{margin-top:1.86rem}
+.actions{gap:.65rem}
+.button,.load a,.primary{display:inline-flex;justify-content:center;align-items:center;padding:.7rem 1rem;border:1px solid var(--pine);color:var(--pine);border-radius:7px;line-height:1.35;text-decoration:none;font-size:.94rem}
+.primary,.load a:first-child{background:var(--pine);color:#fff9e9}
+.primary:hover,.button:hover,.load a:hover{background:#346c59;border-color:#346c59;color:#fff}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);padding:1.28rem .5rem;border-block:1px solid var(--line)}
+.bar div{padding:0 1.75rem;display:flex;align-items:center;gap:.9rem}
+.bar div+div{border-left:1px solid var(--line)}
+.bar b{font:400 2rem/1 var(--face);white-space:nowrap}
+.bar span{color:var(--green);font-size:.9rem}
+.unit{padding:4.8rem 0}
+.unit+.unit{border-top:1px solid var(--line)}
+.chapter{display:block;margin-bottom:.89rem}
+.intro{max-width:780px;margin-bottom:2rem}
+.intro p{color:var(--muted);font-size:1.075rem}
+.two,.three,.assets,.swatches,.catalogue,.hands,.how,.planbox{display:grid;gap:1.42rem}
+.two,.how,.hands{grid-template-columns:repeat(2,minmax(0,1fr))}
+.split{grid-template-columns:.93fr 1.07fr;gap:2.4rem;align-items:center}
+.three,.catalogue{grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel,.scene,.room,.asset{background:var(--card);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.panel{padding:clamp(1.25rem,2.38vw,2rem)}
+.panel p,.panel li{font-size:.977rem}
+.notice{padding:1.25rem 1.45rem;border-left:4px solid var(--gold);background:#f2ecda;border-radius:0 7px 7px 0}
+.soft{background:var(--moss)}
+.stack>*+*{margin-top:1.2rem}
+.actions+small,.intro+.notice{margin-top:1.1rem}
+.up{margin-top:2rem}
+.more{margin-top:3.2rem}
+.narrow{max-width:73ch}
+.scene,.room,.asset{display:flex;flex-direction:column}
+.scene img{aspect-ratio:1.41;object-fit:contain;background:#daddd4}
+.base{display:flex;flex-direction:column;align-items:flex-start;flex-grow:1;gap:.73rem;padding:1.23rem}
+.base h3,.base h4{font-size:1.62rem}
+.base h3+p,.base h3+div{margin:0}
+.base p{font-size:.936rem;color:var(--muted);line-height:1.51;margin-bottom:auto}
+.load{gap:.4rem;padding-top:.38rem;width:100%}
+.load a{font-size:.85rem;padding:.49rem .69rem}
+.load+small{font-size:.75rem;font-variant-numeric:tabular-nums}
+.base h3 a{font:inherit;color:var(--pine);text-decoration-color:#95b3a3}
+.photo{display:block;overflow:hidden}
+.photo img,.icon img{transition:filter .18s ease}
+.photo:hover img,.icon:hover img{filter:brightness(1.04)}
+.table{border:1px solid var(--line);border-radius:8px;overflow:auto;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{padding:.68rem .95rem;text-align:left}
+th{font-weight:600}
+tr:not(:last-child),thead tr{border-bottom:1px solid var(--line)}
+thead{background:var(--moss)}
+.cost td,.cost thead th:not(:first-child){text-align:right}
+.planbox{grid-template-columns:1.15fr 1fr;gap:2vw;padding:1.4rem;background:var(--card);border:1px solid var(--line);border-radius:14px;align-items:center}
+.board{position:relative;aspect-ratio:1;isolation:isolate;border-radius:8px;overflow:hidden;background:#e2d6bd}
+.tile{position:absolute;width:53.571429%;height:53.571429%;overflow:hidden}
+.n{top:0}.e{right:0}.s{bottom:0}.w{left:0}
+.tile img{transform:rotate(var(--angle,0deg)) scale(1.04547);height:100%}
+.tile b{position:absolute;border:1px solid #fff9e7;background:var(--pine);font:650 .75rem/1 -apple-system,Arial,sans-serif;color:#fff9e7;letter-spacing:.08em;padding:.53rem;border-radius:4px}
+.n b{top:7px}.e b{right:7px}.s b{bottom:7px}.w b{left:7px}
+.map-controls{min-width:0;padding:1rem}.board{min-width:0}
+#places{display:grid;gap:.63rem}
+.slot{display:grid;grid-template-columns:2rem 1fr 5.87rem;align-items:center;gap:.65rem}
+.slot label{font-weight:760;font-size:.79rem;color:var(--red)}
+.slot button,.slot select,.recipes button{font-size:.92rem}
+.recipes button{font-size:.81rem;padding:.51rem .66rem}
+.recipes{gap:.42rem}.recipes button[aria-pressed="true"]{background:var(--green);color:white}
+.codebox{display:flex;gap:.65rem}
+.codebox input{flex:1;font:650 1.27rem/1 ui-monospace,Menlo,monospace;letter-spacing:.03em;background:var(--moss)}
+#copied{min-height:1.3rem}
+.spec{padding:.8rem;background:#e3eadd;border-radius:7px;color:var(--pine)}
+.swatches{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.22rem}
+.swatches a,.swatches img,.hands img,.grids img{border-radius:9px}
+.swatches a{display:block}
+.swatches a[aria-current=true]{outline:3px solid var(--green);outline-offset:3px}
+.swatches b,.hands b{display:block;font-size:1.03rem}
+.hands figcaption{padding:.8rem 0 0}
+.hands img{height:clamp(147px,16vw,227px);object-fit:contain;background:#e5dece}
+#view{background:#bbc1b4}
+.filters{gap:.9rem;align-items:end;padding:1rem 1.2rem;background:#e7eee5;border:1px solid var(--line);border-radius:10px}
+.filters label{display:flex;flex-direction:column;gap:.28rem;color:var(--muted);font-size:.84rem;font-weight:620}
+.filters input,.filters select{font-size:1rem;font-weight:430;width:100%}
+.filters label:first-child{flex:2;min-width:180px}
+.filters label:nth-child(2){flex:1;min-width:172px}
+#count{font-feature-settings:'tnum';padding:.43rem 0;font-size:.96rem;min-width:7rem}
+.family h3{display:flex;align-items:center;gap:.94rem;margin-top:2.35rem;margin-bottom:1rem}
+.family h3 span{color:var(--red);font:600 1rem/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.02em}
+.assets{grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.asset .base{padding:1rem;gap:.46rem}
+.asset .eyebrow{font-size:.62rem;letter-spacing:.093em}
+.asset h4{font-size:1.35rem}
+.asset p{font-size:.868rem;line-height:1.42;padding-bottom:.5rem}
+.asset small,.asset summary{font-size:.76rem;line-height:1.5;color:var(--muted)}
+.asset .take{font-size:.8rem;margin-top:.2rem;overflow-wrap:anywhere}
+.asset details{width:100%}
+.asset details[open] small{margin-top:.28rem}
+.slide{overflow:auto}
+footer{background:var(--pine);padding:2.3rem 0;color:var(--paper)}
+footer .wrap{display:flex;justify-content:space-between;gap:1.4rem;flex-wrap:wrap}
+footer a{color:#f7d183}
+footer a:hover{color:#fff}
+@media(max-width:1150px){
+ .assets{grid-template-columns:repeat(4,minmax(0,1fr))}.bar div{padding:0 1rem}
+ .hero{gap:3%}.map-controls{padding:.35rem}.planbox{padding:1rem}
+}
+@media(max-width:910px){
+ .wrap{width:92%}.hero{grid-template-columns:1fr;gap:2rem;padding:2.65rem 0 2rem}.hero .lead{max-width:52ch}
+ .top .wrap{gap:1.5rem}.brand span:last-child{display:none}
+ .hero .eyebrow{margin-bottom:.9rem}.hero img{max-height:27rem;object-fit:contain;background:#dedac8}
+ .bar{grid-template-columns:repeat(2,1fr);row-gap:1.23rem}.bar div:nth-child(3){border-left:none}
+ .catalogue,.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .assets{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .split,.planbox{grid-template-columns:1fr}.planbox{gap:1rem}
+ .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .unit{padding:3.2rem 0}.map-controls{padding:.75rem}.slot{gap:.8rem}
+}
+@media(max-width:630px){
+ .hero .lead{font-size:1.06rem}.hero .actions{margin-top:1.35rem}
+ .top .wrap{min-height:51px;gap:1rem}nav{gap:1.18rem}nav a{font-size:.825rem}
+ .two,.three,.how,.catalogue{grid-template-columns:1fr;gap:1rem}
+ .assets,.swatches{grid-template-columns:repeat(2,minmax(0,1fr));gap:.73rem}
+ .bar div{padding:0 .59rem;gap:.56rem;align-items:flex-start;flex-direction:column}.bar div+div{border:none}
+ .bar b{font-size:1.77rem}.bar span{font-size:.8rem}
+ .planbox{padding:.6rem}.map-controls{padding:.24rem}.slot{grid-template-columns:1.58rem 1fr 4.72rem;gap:.38rem}
+ .slot button,.slot select{padding:.51rem .48rem;font-size:.87rem}
+ .assets .base{padding:.77rem}.asset h4,.base .take{overflow-wrap:anywhere}.asset h4{font-size:1.18rem}
+ .asset .eyebrow{font-size:.57rem;letter-spacing:.065em}.hands{gap:.7rem}
+ .filters label{flex:1 1 100%!important}.filters{gap:.55rem}
+ .codebox input{font-size:1.06rem}.codebox .button{font-size:.84rem;padding:.61rem}
+ .unit{padding:2.8rem 0}html{scroll-padding-top:66px}.intro{margin-bottom:1.28rem}
+ .intro p{font-size:1rem}.scene img{aspect-ratio:auto}
+ .hands img{height:auto}.hands b,.swatches b{font-size:.94rem}
+}
+@media(max-width:360px){.codebox{flex-direction:column}.assets{grid-template-columns:1fr}.button{font-size:.85rem}.hero h1{font-size:3rem}}
+@media print{.top,.enhanced,.actions,footer{display:none!important}.wrap{width:100%}.unit{padding:1rem 0}.scene,.panel,.asset,figure,.room{break-inside:avoid}.assets{grid-template-columns:repeat(4,1fr)}.asset .base{padding:.44rem}a{color:#222}}
+</style></head>
+<body id="top">
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" aria-label="Pajama Miniatures, back to start"><span class="mark" aria-hidden="true"></span><span>Pajama Miniatures</span></a>
+<nav aria-label="Guide"><a href="#scenes">Scenes</a><a href="#kit">Add-on</a><a href="#planner">Town planner</a><a href="#kiosks">Kiosks</a><a href="#stands">Stalls</a><a href="#rooms">Shops</a><a href="#hands">People</a><a href="#parts">Parts</a><a href="#files">Files</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-label="Start here">
+<div>
+<div class="eyebrow">Pajama Miniatures &nbsp; / &nbsp; Nº 002 &nbsp; / &nbsp; Edition 1.1.2</div>
+<h1>Market Day</h1>
+<p class="lead">Open a tiny fruit stand, give the beekeeper a shop or build a whole market town beside the water.</p>
+<div class="actions"><a class="button primary" href="#planner">Plan a town</a><a class="button" href="#parts">Find a part</a><a class="button" href="#scenes">Open a scene</a></div>
+<p class="hint">Unzip the whole folder first. This guide runs offline. All models open without the optional add-on.</p>
+</div>
+<a href="Guide/market-cover.jpg" class="photo"><img src="Guide/market-cover.jpg" width="1096" height="870" alt="Ada offers Theo an apple by the covered market"></a>
+</section>
+<div class="bar"><div><b>256</b><span>individual parts</span></div><div><b>12</b><span>editable scenes</span></div><div><b>3 m</b><span>building grid</span></div><div><b>84 m</b><span>across the town</span></div></div>
+<section id="scenes" class="unit">
+<div class="intro"><div class="chapter">01 &nbsp; / &nbsp; Open a scene</div>
+<h2>Pick a starting size</h2>
+<p>For a first look, open <a href="Scenes/First-Sale.blend">First Sale</a> in Blender and press <kbd>F12</kbd>. For the complete town, open <a href="Scenes/Market-Town.blend">Market Town</a>. Save your work under a new name. If your browser saves a copy of a link, open the original in <code>Scenes</code> instead.</p></div>
+<div class="catalogue">[[SCENES]]</div>
+<p class="notice up">Each size describes the ground footprint. The module gallery is an open display at native scale. Its loose pieces are arranged for inspection. The CSV beside every scene lists the module names, positions, rotations and triangle counts.</p>
+</section>
+<section class="unit" id="kit">
+<div class="intro"><div class="chapter">02 &nbsp; / &nbsp; Blender 5.0.1</div><h2>Put a single piece in your scene</h2>
+<p>Choose any of the three routes below. Use metres, with one Blender unit equal to one metre. Keep the parent and all its children together when you move or turn a module.</p></div>
+<div class="three">
+<article class="panel"><h3>Append a collection</h3>
+<ol><li>In Blender choose <b>File → Append</b>. Enter <a href="Scenes/Modules.blend">Scenes/Modules.blend</a> and open <b>Collection</b>.</li>
+<li>Choose <code>MD | Honey-House</code> or another <code>MD |</code> collection. Append it with collection instancing off.</li>
+<li>Find the parent Empty in the Outliner. Set its location to <code>(0, 0, 0)</code> and set its Z rotation to zero.</li></ol></article>
+<article class="panel"><h3>Import a GLB</h3>
+<ol><li>Browse the <a href="#parts">part index</a>. Use the file link under a thumbnail, or open <code>GLB/Parts</code> and pick a family.</li>
+<li>In Blender choose <b>File → Import → glTF 2.0</b> and select the GLB. A whole scene lives directly under <code>GLB</code>.</li>
+<li>Preserve the hierarchy and the importer’s default metre scale. Give the model some light.</li></ol></article>
+<article class="panel soft"><h3>Find a part</h3>
+<ol><li>Install the optional add-on below. Move the 3D cursor to the desired origin.</li>
+<li>Under <b>Market kit</b>, click <b>Find a part</b>. Type a name such as <b>Rosa</b> or a family such as <b>Harvest</b>.</li>
+<li>Choose the part. Press <kbd>F9</kbd> immediately to turn it or select <b>Separate mesh data</b>. Materials still share the palette.</li></ol></article>
+</div>
+<div class="two split up">
+<div class="stack">
+<h3>Install the optional add-on</h3>
+<ol><li>In <b>Edit → Preferences → Add-ons</b>, choose <b>Install from Disk</b> from the menu. Select <a href="Add-on/market_day.py">Add-on/market_day.py</a> inside the extracted kit. Enable <b>Market Day | Stands and Streets</b>. If upgrading, disable and remove the older Market Day add-on before installing this one.</li>
+<li>In the 3D Viewport, switch to <b>Object Mode</b>, choose a visible editable collection and press <kbd>N</kbd>. Open the <b>Market Day</b> tab.</li>
+<li>The <b>Produce stands</b> panel works on its own. For other tools, choose <code>Scenes/Modules.blend</code> in <b>Market kit</b>. A blank path searches beside the open project and inside its <code>Scenes</code> subfolder. Choose the library again after restarting if needed.</li>
+<li>Set the cursor in the sidebar under <b>View → 3D Cursor</b>. Each command places editable objects there. Press <kbd>F9</kbd> before doing anything else to adjust the last placement.</li></ol>
+<p class="hint">Save your new scene to keep the results. Disabling the add-on leaves the meshes in the file. Generated pieces carry no studio, interior lights or camera. Add lighting or start from a supplied scene.</p>
+</div>
+<figure><a href="Guide/market-lane.jpg"><img class="round" loading="lazy" src="Guide/market-lane.jpg" alt="A market entrance with a florist and a fruit stand"></a><figcaption>The Exchange Hall takes a 9 × 12 m site. The stall rows and street furniture are separate parts.</figcaption></figure>
+</div>
+</section>
+<section id="planner" class="unit">
+<div class="intro"><div class="chapter">03 &nbsp; / &nbsp; Town planner</div><h2>Which way should the canal run?</h2>
+<p>Try a new arrangement below. Choose a block for each corner, then turn it in quarter steps. The preview uses overhead renders of the four blocks. The add-on builds editable geometry from the short code.</p></div>
+<div class="planbox">
+<div class="board" aria-label="Plan preview, north up">
+<div class="tile s w" id="sw"><img src="Guide/Hall-Square-plan.jpg" alt="Hall Square" width="860" height="860" loading="lazy"><b>SW</b></div>
+<div class="tile s e" id="se"><img src="Guide/Canal-Market-plan.jpg" alt="Canal Market" width="860" height="860" loading="lazy"><b>SE</b></div>
+<div class="tile n w" id="nw"><img src="Guide/Honey-Gardens-plan.jpg" alt="Honey Gardens" width="860" height="860" loading="lazy"><b>NW</b></div>
+<div class="tile n e" id="ne"><img src="Guide/Open-Street-plan.jpg" alt="Open Street" width="860" height="860" loading="lazy"><b>NE</b></div>
+</div>
+<div class="map-controls stack">
+<h3>Four corners, one town</h3>
+<div class="enhanced">
+<div class="actions recipes" aria-label="Starting layouts">
+<button data-plan="H0-C0-G0-S0">Market Town</button>
+<button data-plan="C1-S2-G0-H3">West Canal</button>
+<button data-plan="G3-C2-C0-S1">Twin basins</button>
+<button data-plan="C0-C1-C3-C2">Four docks</button>
+</div></div>
+<div class="enhanced" id="places"></div>
+<div><label class="eyebrow" for="towncode">Town code</label>
+<div class="codebox"><input id="towncode" value="H0-C0-G0-S0" readonly spellcheck="false"><button class="button primary enhanced" id="copy">Copy code</button></div>
+<small id="copied" aria-live="polite"></small></div>
+<p>In an empty Blender scene, set the 3D cursor to <code>(0, 0, 0)</code>. Paste the code into <b>Market kit → Town planner in START.html</b> and click <b>Build from code</b>. Press <kbd>F9</kbd> to omit people.</p>
+<p class="hint">The four pairs read southwest, southeast, northwest, northeast. H = Hall Square, C = Canal Market, G = Honey Gardens, S = Open Street. Digits 0, 1, 2 and 3 give the number of 90° counterclockwise turns.</p>
+<noscript><p>You can type a code directly into Blender. Try <code>C1-S2-G0-H3</code>. Enable JavaScript locally for the interactive map, preset viewer and part filters.</p></noscript>
+</div></div>
+<div class="two up grids">
+<figure><a href="Guide/town-plan.jpg"><img loading="lazy" src="Guide/town-plan.jpg" alt="The supplied four-block town from above"></a><figcaption><b>Market Town</b> uses the H0-C0-G0-S0 arrangement with ten extra street vehicles and carts.</figcaption></figure>
+<figure><a href="Guide/new-plan.jpg"><img loading="lazy" src="Guide/new-plan.jpg" alt="A second built plan with the basin at the southwest"></a><figcaption><b>West Canal</b> was built with C1-S2-G0-H3. The long axis of the northeast hall now runs east to west.</figcaption></figure>
+</div>
+<p class="notice up">The preview shows block positions and turns. Shadows, people and street dressing can differ. Code builds keep each named worker at most once and omit the ten extra street placements. Use the <b>Market Town</b> district button to reproduce the dressed layout. Use <a href="Scenes/Market-Town.blend">Market-Town.blend</a> for its studio lighting and camera.</p>
+<div class="two split more">
+<div class="stack"><h3>Lay one block at a time</h3>
+<ol><li>Set the cursor to <code>(0, 0, 0)</code>. Under <b>Fixed district plans</b>, click <b>Hall Square</b>. Its 27 m central plot starts at the cursor. Sidewalks and roads extend 9 m beyond each edge.</li>
+<li>Move the cursor to <code>(39, 0, 0)</code>. Click <b>Canal Market</b>. Adjust its turn with <kbd>F9</kbd>. The two blocks share 13 road pieces.</li>
+<li>Place <b>Honey Gardens</b> at <code>(0, 39, 0)</code> and <b>Open Street</b> at <code>(39, 39, 0)</code>. The completed town spans X and Y from −9 to 75 m. Its centre is <code>(33, 33, 0)</code>.</li>
+</ol>
+<p class="hint">The first block owns the shared street. If you remove it, rebuild the neighbouring edge too. Placing the four blocks separately keeps each scene’s figures. You may see a worker twice. The town code handles duplicates for you.</p>
+</div>
+<figure><a href="Guide/new-town.jpg"><img loading="lazy" src="Guide/new-town.jpg" alt="Completed West Canal configuration with four joined blocks" class="round"></a><figcaption>The West Canal arrangement, generated with the supplied add-on and photographed with studio lights.</figcaption></figure>
+</div>
+<div class="two up">
+<article class="panel"><h3>Roads, paving and origins</h3>
+<p>Build on the XY plane. The main fronts face −Y. Unrotated buildings and tiles use the southwest site corner. Positive Z rotation turns counterclockwise from above. Outlying trim stays with its part. Use <a href="PARTS.csv">PARTS.csv</a> for actual local bounds.</p>
+<p>A street is 3 m along X and 6 m across Y. Use a 6 × 6 m junction at a crossing. The 3 × 3 m sidewalk has a kerb on its south edge. The corner piece covers south and west. Use the flat market stone for shop foundations.</p>
+<p>Place tile roots at Z 0. The bed reaches −0.345 m, the street surface is near −0.132 m and the pavement is near zero. Moving one town beside another takes a 78 m step along X or Y when sharing the outer road.</p></article>
+<article class="panel" id="join"><h3>Share a street with Quayside</h3>
+<p>Quayside is sold separately. If you have it, open a copy of its original <code>Block-A.blend</code>. Choose <b>File → Append</b> and enter any of the four single-block Market Day scene files.</p>
+<p>Inside <b>Collection</b>, append <code>JOIN | Market Day east of Quayside</code> with collection instancing off. This collection is already offset 39 m east and omits the 13 pieces supplied by the neighbour. Leave it in place. Aim the camera at <code>(33, 13.5, 0)</code> and widen the frame.</p>
+<p class="hint">Use this collection once per original west neighbour. Full GLB scenes retain all roads. When joining those manually, remove one copy of the overlapping road first.</p></article>
+</div>
+<div class="two split up">
+<figure><a href="Guide/canal-view.jpg"><img loading="lazy" src="Guide/canal-view.jpg" alt="Bridge, landing and sheltered canal with boats" class="round"></a><figcaption>In Canal Market the water occupies a 6 × 21 m inset with the bridge crossing its width.</figcaption></figure>
+<div class="stack"><h3>Run a bridge across a channel</h3>
+<p>Replace two adjacent 3 m cells along Y with one <a href="GLB/Parts/Harbour/Footbridge-3x6.glb">Footbridge</a>. It includes the water under its deck. Start at the southwest corner of the opening, with Z 0. Put a paving tile on each approach.</p>
+<p>The water line is at −0.19 m. Set the loose dinghy, mooring buoy and landing-stage roots to that depth. For an exact layout, use the <a href="Plans/Ferry-Landing.csv">Ferry Landing plan</a>. Its bridge runs across X after a 90° turn.</p>
+<p class="hint">Automatic overlap checks use matching Market Day tile centres. Keep the grid at its original scale. Arbitrary scenery, non-grid offsets and items moved after placement need a visual check.</p></div>
+</div></section>
+<section class="unit" id="kiosks">
+<div class="intro"><div class="chapter">04 &nbsp; / &nbsp; Kiosk shells</div>
+<h2>A shop in seven pieces</h2><p>Choose <b>Hatch</b> in Market kit to make a flat-roof kiosk. Choose <b>Café</b> for a two-bay counter or <b>Arcade</b> for a longer glazed front. All three start as empty shells. The furnished <a href="Scenes/Honey-Kiosk.blend">Honey Kiosk</a> and <a href="Scenes/Tea-Lane.blend">Tea Lane</a> are ready to open.</p></div>
+<div class="two grids">
+<figure><a href="Guide/shells.jpg"><img loading="lazy" src="Guide/shells.jpg" alt="Three generated kiosks, 3, 6 and 12 metres deep"></a><figcaption>From left to right, the Hatch, Café and Arcade presets. The roof runs along Y.</figcaption></figure>
+<figure><a href="Guide/hatch-parts.jpg"><img loading="lazy" src="Guide/hatch-parts.jpg" alt="Exploded view with four wall panels, a shade, a floor and a flat roof"></a><figcaption>The Hatch shown with its pieces spread apart for inspection. The wall mitres meet when assembled.</figcaption></figure>
+</div>
+<div class="two up">
+<div class="stack"><h3>Rebuild the Hatch by hand</h3><p>Use the <b>Booth</b> family with all roots at Z 0. The table gives local X, Y and Z rotation. The wall meshes already include their rise above the floor.</p>
+<div class="table"><table><thead><tr><th>Part</th><th>X, Y · m</th><th>Turn</th></tr></thead>
+<tbody><tr><th>Timber-floor</th><td>0, 0</td><td>0°</td></tr><tr><th>Flat-roof</th><td>0, 0</td><td>0°</td></tr>
+<tr><th>Service-hatch</th><td>0, 0</td><td>0°</td></tr><tr><th>Canvas-shade</th><td>0, 0</td><td>0°</td></tr>
+<tr><th>Display-window</th><td>3, 0</td><td>90°</td></tr><tr><th>Side-door</th><td>3, 3</td><td>180°</td></tr>
+<tr><th>Close-panel</th><td>0, 3</td><td>270°</td></tr></tbody></table></div>
+<p class="hint">Place a Honey-pot at <code>(0.606, −0.076, 1.025)</code> on the counter. Put a Side-cabinet at <code>(0.575, 1.432, 0.160)</code> and turn it 90°. Place a Shop-till at <code>(0.586, 1.075, 1.100)</code> with a 74° turn on the cabinet.</p>
+</div>
+<div class="panel soft stack"><h3>Extend the depth</h3>
+<p>Press <kbd>F9</kbd> after adding a kiosk. Choose 1–6 bays. Each bay adds 3 m along Y, for a site 3 m wide and 3–18 m deep. Leave room beyond the site for a sign, shade and steps.</p>
+<p>For an open doorway, choose <b>Open bay</b>. The two-step unit rises to a floor 0.16 m above paving. A service hatch has a counter at 1.025 m. The glazed front is a display wall.</p>
+<p>For a manual extension, repeat floor and roof pieces every 3 m. Add one <b>End-cap</b> per straight side joint, at X 0 with 270° yaw and X 3 with 90° yaw. At each new seam use the same Y as the next floor. Move the back wall to the new far end. Fit gables at both ends of a pitched roof.</p>
+<p><a href="Plans/Tea-Lane.csv">Tea Lane’s placement table</a> shows the 6 m version, including the hanging sign, step, two infills and furnishings.</p></div>
+</div>
+</section>
+<section class="unit" id="stands">
+<div class="intro"><div class="chapter">05 &nbsp; / &nbsp; Produce stands</div><h2>Set up for the day</h2>
+<p>Select a trade under <b>Produce stands</b>. Use <kbd>F9</kbd> to set the width from 1.80 to 2.88 m, choose 2–4 containers, switch among six stripe colours, add a scale and set the shade reach and stock. Changing the preset resets its settings.</p></div>
+<div class="two split">
+<div class="panel stack enhanced"><div class="eyebrow">Choose a thumbnail below</div>
+<h3 id="pname">Orchard</h3><div id="psize" class="number">2.76 m · 4 containers</div>
+<p id="pnote" aria-live="polite"></p><p>The second container is deliberately less full. Setting stock to zero removes the produce and price cards. A shade extension of zero draws the front edge back to the frame.</p></div>
+<a class="enhanced" id="preview" href="Guide/Stand-Orchard.jpg"><img id="view" class="round" src="Guide/Stand-Orchard.jpg" alt="Orchard stand" loading="lazy" width="678" height="529"></a>
+</div>
+<div class="swatches up">[[PRESETS]]</div>
+<div class="two split more">
+<div class="stack"><h3>Change a pitch in Stocked Hall</h3>
+<p>Open <a href="Scenes/Stocked-Hall.blend">Stocked Hall</a>. In the Outliner, right-click the first Bread-counter parent and delete its hierarchy. Set the 3D cursor to <code>(1.383, 1.7205, 0)</code>. Add a trade, set the width to <b>2.53 m</b> and then turn the parent 90° around Z.</p>
+<p>Use Y at 1.7205, 4.5735, 7.4265 or 10.2795 m on either row. The opposite row uses X 6.617 and a −90° turn. For this hall, all twelve presets have been checked at 2.53 m wide with four containers, full stock, full shade and a scale.</p>
+<p class="hint">The unstocked Exchange Hall is one open-sided building. Add paving beneath it. The individual stall parents and floor tiles are supplied in the Stocked Hall scene.</p></div>
+<div class="two grids"><figure><a href="Guide/aisle.jpg"><img src="Guide/aisle.jpg" alt="The exchange hall from the aisle" loading="lazy"></a><figcaption>View down the aisle</figcaption></figure>
+<figure><a href="Guide/hall-open.jpg"><img src="Guide/hall-open.jpg" alt="Exchange Hall seen from above with the roof hidden" loading="lazy"></a><figcaption>Roof hidden</figcaption></figure></div>
+</div></section>
+<section class="unit" id="rooms">
+<div class="intro"><div class="chapter">06 &nbsp; / &nbsp; Furnished shops</div>
+<h2>Put a worker inside</h2>
+<p>Each shop fills a 6 × 6 m site and has a single furnished floor, an open front entrance, side and rear walls, real window openings and a removable roof. The rear doors are static. The building names below link to individual GLBs.</p></div>
+<div class="two split">
+<figure><a href="Guide/press-inside.jpg"><img class="round" loading="lazy" src="Guide/press-inside.jpg" alt="Cider press with a catching bucket, barrels and a shelf of bottles"></a><figcaption>The Cider House interior with the roof in place.</figcaption></figure>
+<div class="stack"><h3>Try the cider press</h3>
+<ol><li>Append <code>MD | Cider-House</code> with the parent at the origin and zero turn. Expand it in the Outliner and hide <b>Roof</b> and <b>Gables</b>. Also switch off their render icons if you plan to render a cutaway. Other shops may have a <b>Trusses</b> layer.</li>
+<li>Place a worker at <code>(2.920, 1.200, 0.105)</code>, facing −Y. Each coordinate set below was checked separately with all eight workers, including the objects in their hands.</li>
+<li>Restore the roof. Use Material Preview or render with lights to see the tinted glazing. The Solid viewport can make panes look opaque.</li></ol>
+<p class="hint">Coordinates are in local metres. Move or rotate the shop and worker together. The entrance widths are sampled clear spans with the front facing south. The examples test a standing pose, with no walk cycle or doorway traversal.</p></div>
+</div>
+<div class="catalogue up">[[ROOMS]]</div>
+</section>
+<section class="unit" id="hands">
+<div class="intro"><div class="chapter">07 &nbsp; / &nbsp; People</div><h2>Keep the gesture intact</h2>
+<p>Eight static figures come with their working props. Use the figure parent to move a pose. The face, clothes, sleeves, carried goods and two hands are individual child meshes.</p></div>
+<div class="two grids">
+<figure><a href="Guide/people-0.jpg"><img src="Guide/people-0.jpg" alt="Greengrocer, cook, florist and porter" loading="lazy"></a><figcaption>Ada, Theo, Viola and Tom</figcaption></figure>
+<figure><a href="Guide/people-1.jpg"><img src="Guide/people-1.jpg" alt="Beekeeper, fishmonger, barista and potter" loading="lazy"></a><figcaption>Rosa, Eli, Mara and Noor</figcaption></figure>
+</div>
+<div class="two split up">
+<div class="stack">
+<h3>Edit a grip in Blender</h3>
+<ol><li>Save a copy. In the Outliner, expand a figure and select <b>Left hand</b> or <b>Right hand</b>. For a shared mesh, make the object data single-user before editing.</li>
+<li>In Edit Mode, switch to vertex selection and deselect everything. In the mesh data panel, open Vertex Groups, choose <b>Thumb</b> and click <b>Select</b>. The other groups are Forearm, Palm, Index, Middle, Ring, Little and Nails.</li>
+<li>Adjust a small selection with connected proportional editing. Keep nearby fingers clear. Check the contact against <b>Carried goods</b> from the front, underside and side. The sleeve and the held object stay separate.</li></ol>
+<p class="hint">The coloured hand is a selection diagram. The shipped hand has normal skin and nail colours. The GLBs preserve the pose and mesh layers. Only the Blender files carry these selection groups.</p></div>
+<figure><a href="Guide/grip-diagram.jpg"><img src="Guide/grip-diagram.jpg" class="round" alt="Colour diagram of finger selections on Theo’s open palm" loading="lazy"></a><figcaption>A colour study of the five finger groups on Theo’s open palm.</figcaption></figure>
+</div>
+<div class="hands up">
+<figure><a href="Guide/grip-handoff.jpg"><img src="Guide/grip-handoff.jpg" loading="lazy" alt="An apple at the moment before the handoff"></a><figcaption><b>Offer and receive</b>Open First Sale to keep the gap between the two hands.</figcaption></figure>
+<figure><a href="Guide/grip-basket.jpg"><img src="Guide/grip-basket.jpg" loading="lazy" alt="Fingers curled around a basket handle"></a><figcaption><b>Carry a basket</b>The thumb and fingertips surround the bent handle.</figcaption></figure>
+<figure><a href="Guide/grip-tray.jpg"><img src="Guide/grip-tray.jpg" loading="lazy" alt="Fingers supporting the underside of a tray"></a><figcaption><b>Balance a tray</b>The fingers support the weight from below.</figcaption></figure>
+<figure><a href="Guide/grip-brush.jpg"><img src="Guide/grip-brush.jpg" loading="lazy" alt="One hand holding a brush while the other steadies a pot"></a><figcaption><b>Paint a vase</b>Noor holds the brush and cradles the pot.</figcaption></figure>
+<figure><a href="Guide/grip-comb.jpg"><img src="Guide/grip-comb.jpg" loading="lazy" alt="Rosa holding a honeycomb frame"></a><figcaption><b>Show the comb</b>Rosa holds both ends of the wooden frame.</figcaption></figure>
+<figure><a href="Guide/honey-hands.jpg"><img src="Guide/honey-hands.jpg" loading="lazy" alt="Theo taking a closer look at the comb"></a><figcaption><b>Bring two poses together</b>See the Honey Kiosk placement table for the angles.</figcaption></figure>
+</div>
+<div class="two split up">
+<figure><a href="Guide/potter.jpg"><img class="round" src="Guide/potter.jpg" loading="lazy" alt="Potter at a display shelf with a bowl and a chair"></a></figure>
+<div class="stack"><h3>Arrange the potter’s yard</h3>
+<p>Open <a href="Scenes/Kiln-Yard.blend">Kiln Yard</a> and find the Pottery-shelf parent in the Outliner. Each stock group can be hidden separately. Select the parent to move the display with the stock still in place.</p>
+<p>Try a loose vessel under <a href="#parts">Table</a> or a tool under <b>Trades</b>. For a new layout, keep Noor’s brush, hands and vessel together by moving the <b>Noor-Potter</b> parent.</p></div>
+</div>
+</section>
+<section class="unit" id="parts">
+<div class="intro"><div class="chapter">08 &nbsp; / &nbsp; Part index</div><h2>All 256 pieces</h2>
+<p>Every card links to one GLB. Preview sizes vary. Dimensions are local X × Y × Z spans in metres. A module size describes its snap area, including any opening through its centre. Open a triangle count to see the editable layers.</p>
+<p><a href="PARTS.csv">Open the full scale and origin table</a> · <a href="Scenes/Modules.blend">Browse the native library</a></p></div>
+<div class="filters enhanced" role="search">
+<label>Find a part<input type="search" id="query" placeholder="Try honey, 006, glass or cart" autocomplete="off"></label>
+<label>Family<select id="family"><option value="">All families</option>[[OPTIONS]]</select></label>
+<button type="button" id="clear">Clear</button><output id="count" aria-live="polite">256 of 256</output>
+</div>
+<div hidden class="notice up" id="empty">No matching parts. Try a shorter keyword or clear the family filter.</div>
+<div class="groups">[[INDEX]]</div>
+<p class="up"><a href="#parts">Back to the search</a> · <a href="#top">Back to the start</a></p>
+</section>
+<section class="unit" id="files">
+<div class="intro"><div class="chapter">09 &nbsp; / &nbsp; File notes</div>
+<h2>Choose the right file</h2><p>All twelve scenes include editable Blender geometry, a camera, lights and a paper backdrop. Hide the <b>90 | Studio</b> collection when you move them into an existing set. Keep any interior lights you need. Most repeated pieces share their mesh data.</p></div>
+<div class="table"><table class="cost"><thead><tr><th>Scene</th><th>Blender</th><th>GLB</th><th>Stored triangles</th><th>Placed triangles</th></tr></thead><tbody>[[COST]]</tbody></table></div>
+<p class="hint up">The stored count measures each mesh data block once. The placed count includes every copy. Counts exclude the paper floor, lights and camera. Start small on a machine with limited memory.</p>
+<div class="two up">
+<div class="panel stack"><h3>Interchange and materials</h3>
+<p>Tested in Blender 5.0.1. The Blender files use Z up. The GLB 2.0 files use Y up with metre units. Each GLB is self-contained. The part GLBs use the same local origins as the corresponding collection assets.</p>
+<p>GLBs carry base colours, geometry and alpha-blended windows. They omit the native paint variation, studio, cameras and lights. If glazing looks dark, use a lit environment and enable alpha blending. Individual renderers can sort transparent surfaces differently.</p>
+<p>There are no image textures, UV layouts, rigs, animations, collision bodies, navigation meshes, engine projects or gameplay logic. The static assemblies include contacting and overlapping solids. Prepare them separately for printing.</p></div>
+<div class="panel stack"><h3>What you can make</h3>
+<p>Use the art in finished personal and commercial projects, including games, animations and renders. Keep the source assets private. Standalone resale and redistribution of the source assets are prohibited.</p>
+<p>The optional add-on and the interactive guide scripts are separate software under GPL-3.0-or-later. The art has its own licence.</p>
+<ul><li><a href="ART-LICENCE.txt">Read the art licence</a></li>
+<li><a href="Add-on/GPL-3.0-or-later.txt">Read the software licence</a></li>
+<li><a href="FILES.txt">View the complete file list</a></li>
+<li><a href="SHA256SUMS.txt">View SHA-256 checksums</a></li></ul>
+<p class="hint">Market Day 1.1.2 is a complete download. The earlier edition and Quayside are optional. Keep the original Scenes and Plans folders together so that the add-on can read the layouts.</p></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>Market Day &nbsp; · &nbsp; Pajama Miniatures 002 &nbsp; · &nbsp; 1.1.2</span><a href="#top">Back to the start ↑</a></div></footer>
+<script>
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Market Day guide controls, copyright 2026 Pajama Miniatures. */
+'use strict'
+const $=id=>document.getElementById(id)
+const by=s=>Array.from(document.querySelectorAll(s))
+const sites=['sw','se','nw','ne']
+const plans={H:'Hall-Square',C:'Canal-Market',G:'Honey-Gardens',S:'Open-Street'}
+let current=[]
+function paint(code) {
+  current=code.split('-')
+  current.forEach((pair,i)=>{
+    const house=plans[pair[0]]
+    const angle=90*Number(pair[1])
+    const tile=$(sites[i])
+    const img=tile.querySelector('img')
+    img.src='Guide/'+house+'-plan.jpg'
+    img.alt=house.replaceAll('-',' ')+', '+angle+' degrees counterclockwise'
+    tile.style.setProperty('--angle',-angle+'deg')
+    $('choose-'+i).value=pair[0]
+    $('turn-'+i).textContent='↺ '+angle+'°'
+    $('turn-'+i).setAttribute('aria-label','Turn '+sites[i].toUpperCase()+' 90 degrees counterclockwise, now '+angle+' degrees')
+  })
+  $('towncode').value=code
+  $('copied').textContent=''
+  for(const button of by('[data-plan]'))button.setAttribute('aria-pressed',button.dataset.plan===code?'true':'false')
+}
+sites.forEach((name,i)=>{
+  const row=document.createElement('div')
+  row.className='slot'
+  const label=document.createElement('label')
+  label.htmlFor='choose-'+i
+  label.textContent=name.toUpperCase()
+  const select=document.createElement('select')
+  select.id=label.htmlFor
+  for(const [key,value] of Object.entries(plans))select.add(new Option(value.replaceAll('-',' '),key))
+  select.onchange=()=>{current[i]=select.value+current[i][1];paint(current.join('-'))}
+  const button=document.createElement('button')
+  button.id='turn-'+i
+  button.onclick=()=>{current[i]=current[i][0]+String((Number(current[i][1])+1)%4);paint(current.join('-'))}
+  row.append(label,select,button)
+  $('places').append(row)
+})
+for(const button of by('[data-plan]'))button.onclick=()=>paint(button.dataset.plan)
+paint('H0-C0-G0-S0')
+$('copy').onclick=async()=>{
+  const field=$('towncode')
+  field.focus()
+  field.select()
+  try{
+    await navigator.clipboard.writeText(field.value)
+    $('copied').textContent='Code copied. Paste it in Market kit.'
+  }catch(e){$('copied').textContent='The code is selected. Use your device’s Copy command.'}
+}
+const presets=by('.swatches a')
+function show(el){
+  const source=el.closest('figure')
+  for(const a of presets)a.setAttribute('aria-current',a===el?'true':'false')
+  $('preview').href=el.getAttribute('href')
+  $('view').src=el.getAttribute('href')
+  $('view').alt=el.querySelector('img').alt
+  $('pname').textContent=source.querySelector('b').textContent
+  $('psize').textContent=source.querySelector('small').textContent
+  $('pnote').textContent=source.dataset.notes
+}
+for(const a of presets)a.onclick=e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+  e.preventDefault()
+  show(a)
+  if($('preview').getBoundingClientRect().bottom<70)$('pname').scrollIntoView({block:'start'})
+}
+show(presets[0])
+const normalized=v=>v.toLowerCase().replace(/[-_.]/g,' ').trim()
+const cards=by('.family').map(group=>({group,items:Array.from(group.querySelectorAll('.asset'),card=>({
+  card,text:normalized(card.dataset.code+' '+card.innerText+' '+card.textContent+' '+card.dataset.id.padStart(3,'0'))}))}))
+function search(){
+  const terms=normalized($('query').value).split(/\s+/).filter(Boolean)
+  const family=$('family').value
+  let found=0
+  for(const {group,items} of cards) {
+    const category=!family||group.dataset.group===family
+    let total=0
+    for(const {card,text} of items){
+      const ok=category&&terms.every(term=>/^\d{3}$/.test(term)?Number(card.dataset.id)===Number(term):text.includes(term))
+      card.hidden=!ok
+      if(ok)total++
+    }
+    group.hidden=!total
+    group.querySelector('h3 span').textContent=total
+    found+=total
+  }
+  $('count').textContent=found+' of 256'
+  $('empty').hidden=found!==0
+}
+$('query').oninput=search
+$('family').onchange=search
+$('clear').onclick=()=>{$('query').value='';$('family').value='';search();$('query').focus()}
+search()
+document.documentElement.classList.add('js')
+</script></body></html>

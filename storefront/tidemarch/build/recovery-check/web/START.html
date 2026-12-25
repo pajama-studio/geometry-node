@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Explore a six-legged lighthouse town, change its paint and download a scene or a single part. Works offline.">
+<title>Tidemarch · Pajama Miniatures</title>
+<link rel="icon" type="image/svg+xml" href="Guide/beacon.svg">
+<link rel="stylesheet" href="Guide/Pajama.css"><link rel="stylesheet" href="Guide/styles.css">
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4.2" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="i-focus" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M5 9a8 8 0 1 1 .4 7M4 4v6h6"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M4 10h10a6 6 0 0 1 0 12h-2M10 4l-6 6 6 6"/></symbol>
+<symbol id="i-dial" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v3m0 12v3m-9-9h3m12 0h3m-9 0 4-4"/></symbol>
+</svg>
+<header class="banner">
+ <a class="identity" href="#worktable" aria-label="Tidemarch worktable"><img src="Guide/beacon.svg" alt="" width="42" height="42"><span><b>Tidemarch<i>.</i></b><small>Pajama Miniatures</small></span></a>
+ <nav aria-label="Sections"><a href="#worktable" aria-current="page">Worktable</a><a href="#parts">Parts <em>100</em></a><a href="#guide">Field guide</a></nav>
+ <a class="edition mono" href="ART-LICENCE.txt" target="_blank" rel="noopener">Licence ↗</a>
+</header>
+<main>
+<noscript>Enable JavaScript to use the worktable. The field guide, Blender files and GLBs also work independently.</noscript>
+<section id="worktable" aria-label="Worktable">
+ <div id="view">
+  <div class="canvas" id="stage">
+   <div class="stage-tools">
+    <div id="angles" class="segmented" aria-label="View angle">
+     <button data-angle="hero" aria-pressed="true">Orbit</button><button data-angle="front" aria-pressed="false">Front</button><button data-angle="top" aria-pressed="false">Plan</button><button data-angle="detail" aria-pressed="false">Detail</button>
+    </div>
+    <button id="frame" title="Fit the model (F)" aria-label="Fit model"><svg><use href="#i-focus"/></svg></button>
+   </div>
+   <div id="placeholder" role="status"><img src="Guide/beacon.svg" alt="" width="36" height="36"><span>Opening the harbour…</span></div>
+   <div id="fallback" hidden><img src="Guide/full.webp" alt="Four beacons on a walking town"><p>Live 3D requires WebGL 2. You can still download the original GLBs and browse the field guide.</p></div>
+   <div class="below"><small id="how">Drag to orbit · Scroll to zoom · Right drag to pan</small><output class="mono" id="meshStats"></output></div>
+   <div id="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+  <div class="transport">
+   <button id="play" class="ink" disabled title="Play or pause (Space)" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+   <label class="hidden-alt" for="clip">Animation clip</label>
+   <select id="clip" disabled><option>Tread</option><option>Watch</option><option>Still</option></select>
+   <input type="range" id="scrub" min="0" max="96" step="1" value="0" disabled aria-label="Clip timing">
+   <output id="timing" class="mono" for="scrub">0.00 / 4 s</output>
+   <label class="hidden-alt" for="speed">Playback speed</label>
+   <select id="speed" title="Preview speed" disabled><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+   <span id="staticTip" hidden>Static model · Drag to inspect from any side</span>
+  </div>
+ </div>
+ <aside class="settings">
+  <div>
+   <div class="row"><label for="model" class="eyebrow" id="chosen">Scene</label>
+    <div class="row smallbuttons"><button id="undo" aria-label="Undo edit" title="Undo edit" disabled><svg><use href="#i-undo"/></svg></button><button id="reset" title="Restore the original palette and layers"><svg><use href="#i-reset"/></svg> Reset</button></div>
+   </div>
+   <select id="model"><option value="Tidemarch">Walking city</option><option value="Tidemarch-Travel">Travel city</option><option value="Tidemarch-Parked">Parked city</option><option value="Walker">Single leg</option><option value="Low-Water-Wharf">Low Water Wharf</option><optgroup label="Assembly studies"><option value="Great-Light">Tower stack</option><option value="Tide-Drive">Gear train</option><option value="Short-Pier">Pier steps</option></optgroup></select>
+   <div id="neighbours" class="row" hidden><button id="prev" aria-label="Previous part"><svg><use href="#i-prev"/></svg></button><a href="#parts" id="browse">All parts</a><button id="next" aria-label="Next part"><svg><use href="#i-next"/></svg></button></div>
+   <p id="intro">Six walking legs, four beacons and a high street above the tide.</p>
+  </div>
+  <div id="paint">
+   <div class="row"><h2>Paint</h2><output id="paintName">Bellwater</output></div>
+   <div id="chips" aria-label="Paint combinations"></div>
+   <small id="paintHelp" hidden>This piece keeps its original finish.</small>
+  </div>
+  <div id="options">
+   <div class="row"><h2>On deck</h2><output id="layersNum" class="mono"></output></div>
+   <div class="checks">
+    <label><input type="checkbox" checked value="shops">Shop row</label>
+    <label><input type="checkbox" checked value="green">Gardens</label>
+    <label><input type="checkbox" checked value="signal">Flags &amp; signals</label>
+    <label><input type="checkbox" checked value="freight">Boat &amp; freight</label>
+   </div>
+  </div>
+  <div id="diagram" hidden><h2>Assembly</h2><div class="segmented" aria-label="Assembly positions"><button id="joined" aria-pressed="true">Fitted</button><button id="apart" aria-pressed="false">Separated</button></div></div>
+  <div id="specs" hidden><h2>Dimensions</h2><p id="size" class="mono"></p><h2 id="origin">Pivot</h2><p id="pivot"></p></div>
+  <div class="action">
+   <p id="result">Keeps both clips. Preview speed and camera stay here.</p>
+   <button class="primary" id="export" disabled><svg><use href="#i-down"/></svg>Save GLB</button>
+  </div>
+ </aside>
+</section>
+<section id="parts" hidden>
+ <div class="row part-head"><div><div class="eyebrow">Asset library</div><h1>Parts<i>.</i></h1></div>
+ <div class="filters"><label class="query"><svg><use href="#i-search"/></svg><input type="search" id="search" autocomplete="off" placeholder="Find a part, use or number" aria-label="Find a part"></label>
+ <select id="family" aria-label="Part family"><option value="">All families</option></select><button id="clear">Clear</button></div></div>
+ <div class="row hint"><span>Open a model on the worktable or save its original GLB. Thumbnails are scaled individually.</span><output id="count" class="mono" aria-live="polite">100 / 100</output></div>
+ <div id="tiles"></div><div id="empty" hidden><h2>No matches</h2><p>Clear the filters or try “bell”, “shaft” or “047”.</p></div>
+</section>
+<section id="guide">
+<!-- FIELD GUIDE -->
+</section>
+</main>
+<script src="Guide/library.js"></script><script src="Guide/worktable.js"></script></body></html>

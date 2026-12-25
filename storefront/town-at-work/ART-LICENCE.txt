@@ -1,0 +1,17 @@
+TOWN AT WORK   /   PAJAMA MINIATURES   /   1.0.0
+
+ART ASSET LICENCE
+
+You may use the art assets in finished personal and commercial projects,
+including games, films, animations and rendered images. You may edit
+the assets for those projects.
+
+You may not resell the assets on their own or share the source assets.
+This includes redistributing the models or scenes in an asset pack.
+
+The optional Add-on and Builder software and the script controls in
+START.html are licensed separately under GPL-3.0-or-later. Each software
+folder contains the licence text and source. The illustrations, models
+and data in Builder/catalogue.js remain subject to the art licence.
+The restrictions above apply to the art assets, including models exported
+with the software. They do not restrict use or redistribution of the software.

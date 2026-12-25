@@ -1,0 +1,14 @@
+<!doctype html><html lang=en><meta charset=utf-8><title>Shop Cats • Local review</title>
+<h1>Save a Shop Cats screen</h1>
+<p>This local tool saves a screenshot of the shop cat editor or guide as a JPEG. No data leaves the computer.</p>
+<label>Plate name <input type=text id=nm></label><label>Screen JPEG <textarea id=photo></textarea></label>
+<button id=btn>Download JPEG</button><output id=report></output>
+<script>
+const v=k=>document.getElementById(k);v('btn').onclick=()=>{
+const text=v('photo').value.trim(),nm=v('nm').value.trim();if(!/^[a-zA-Z0-9-]+$/.test(nm)||!text.startsWith('/9j/')){v('report').textContent='Check the name and JPEG data.';return}
+const b=atob(text),dest=new Uint8Array(b.length);
+for(let i=0;i<b.length;i++) dest[i]=b.charCodeAt(i);
+const a=document.createElement('a'),url=URL.createObjectURL(new Blob([dest],{type:'image/jpeg'}));
+a.href=url;a.download='Shop-Cats-'+nm+'.jpg';a.click();v('photo').value='';v('report').textContent='Saved '+b.length+' bytes';setTimeout(()=>URL.revokeObjectURL(url),10000)
+}
+</script></html>

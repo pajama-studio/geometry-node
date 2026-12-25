@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Light Left On</title>
+<style>
+:root{color-scheme:dark;font:16px/1.35 Arial,system-ui,sans-serif;color:#ffefc8;background:#081a29;--paper:#fff4cf;--gold:#f4c572;--ink:#102e40}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}html,body{height:100%;overflow:hidden}body{display:grid;place-items:center;overscroll-behavior:none}button{border:0;font:inherit;color:inherit;cursor:pointer;min-height:42px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid white;outline-offset:3px}button:disabled{opacity:.45;cursor:default}
+main{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden;isolation:isolate;container-type:inline-size;user-select:none;touch-action:manipulation;width:min(100vw,1120px);height:100dvh}
+canvas,.fill{position:absolute;inset:0;width:100%;height:100%;display:block}
+canvas{pointer-events:none}button,section{position:relative}button{font-weight:600}
+[hidden]{display:none!important}.title{text-shadow:0 2px 6px #0c223783}
+#intro{background:linear-gradient(180deg,#09162561,transparent 24%,transparent 69%,#0418276b)}
+.titlearea{position:absolute;top:5.1%;left:6%}.pre,.leg,.serial{letter-spacing:.19em;font:600 clamp(10px,1.24cqw,15px)/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;text-transform:uppercase;display:flex;gap:12px;align-items:center}
+.pre:before{content:"";height:1px;width:36px;background:#f4cf87}
+h1{font:400 7.8cqw/.95 Georgia,serif;letter-spacing:-.043em;color:#ffedbf;margin-top:1.1cqw}
+h1 em{font-weight:400}h1 i{font-size:90%;color:#ffc96f}
+#intro .foot{position:absolute;top:82.5%;width:89%;left:5.5%;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.gift{font:italic clamp(17px,2.5cqw,32px)/1.24 Georgia,serif;letter-spacing:-.005em}
+.cta{font-size:clamp(15px,1.85cqw,24px);color:#212f31;background:var(--gold);box-shadow:0 4px 0 #ad6336,0 5px 12px #07142d69;border-radius:9px;padding:.78em 1.47em;display:inline-flex;align-items:center;justify-content:center;gap:1.15em;white-space:nowrap}
+.cta::after{content:'→';font-size:1.2em;font-weight:400;line-height:1}.cta:hover{background:#ffdc8d}.cta:active{transform:translateY(2px);box-shadow:0 2px 0 #9f5428}
+#sound{position:absolute;top:4%;right:3.5%;display:flex;justify-content:center;align-items:center;border-radius:100%;height:43px;width:43px;padding:8px;background:#122638b5;border:1px solid #f6e5b25a;z-index:6}
+#sound[aria-pressed=true] .off,#sound[aria-pressed=false] .on{display:none}
+#sound svg{width:23px;fill:none;stroke:var(--paper);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.leg{font-size:clamp(10px,1.45cqw,16px);color:#ffd493}.leg span{opacity:.57}
+#heading{position:absolute;top:4%;left:4.2%;text-shadow:0 2px 4px #071a30}
+#name{font:400 clamp(22px,4.3cqw,50px)/1.1 Georgia,serif;letter-spacing:-.02em;margin-top:.4cqw}
+#target{position:absolute;top:5%;right:calc(3.5% + 60px);display:flex;gap:.52em;padding:7px 12px;align-items:center;font:600 clamp(12px,1.7cqw,20px)/1.34 ui-monospace,monospace;color:#fff3c1;background:#081f3499;border-radius:40px}
+#target:before{content:'✦';color:#ffcd64;font-size:1.14em}
+#actions{position:absolute;inset:auto 4.3% 4%;display:flex;align-items:center;gap:1em;justify-content:space-between}
+#explain{max-width:70%;text-align:left;line-height:1.45;font-size:clamp(14px,2.02cqw,24px);color:#fff1ce}#hintline{display:block;opacity:.83;font-size:.84em;margin-top:.3em}
+#buttons{display:flex;align-items:center;justify-content:center;gap:8px}
+.tiny{background:#193348c7;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:.63em;font-size:clamp(13px,1.5cqw,17px);border:1px solid #a1cdc142;border-radius:8px;padding:.7em 1em}
+.tiny:hover:not(:disabled),#sound:hover{background:#28465b}.tiny span{font-size:1.2em;color:var(--gold)}
+.pin{position:absolute;border-radius:50%;transform:translate(-50%,-50%);background:transparent;min-height:32px;min-width:32px;padding:0;cursor:grab;touch-action:none}
+.pin:active{cursor:grabbing}.pin:focus{outline:none}.pin:focus-visible{outline:2px solid #fff8dc;outline-offset:2px}
+#post{background:linear-gradient(#09172436,#05141e9e);display:grid;place-items:center;padding-bottom:2%}
+.ticket{background:var(--paper);color:#243641;width:min(84%,615px);border-radius:4px;padding:clamp(20px,3.5cqw,52px);box-shadow:0 16px 65px #02142480;overflow:hidden}
+.ticket header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid #9888788a;color:#b3472d}
+.serial{font-size:clamp(10px,1.3cqw,15px);line-height:1.25;letter-spacing:.12em}
+#stamps{display:flex;gap:5px}#stamps i{width:14px;height:14px;display:block;border-radius:100%;border:1px solid #a68959}
+#stamps .punched{background:#1b3848;box-shadow:inset 0 2px 0 #021624}
+.ticket h2{font:400 clamp(28px,4.1cqw,45px)/1.08 Georgia,serif;letter-spacing:-.034em;color:#193d42;margin:.61em 0 .44em}
+.ticket p{font:400 clamp(16px,2.03cqw,24px)/1.33 Georgia,serif;max-width:39ch}.ticket footer{border-top:2px dashed #96847173;margin-top:1.45em;padding-top:1.2em;display:flex;justify-content:space-between;align-items:center;gap:12px}
+#next{font-size:clamp(14px,1.75cqw,21px);padding:.65em 1em;box-shadow:0 3px 0 #ab5938}
+#mark{font-size:clamp(10px,1.19cqw,13px);letter-spacing:.075em;color:#773e32}
+#sail{position:absolute;bottom:6.6%;left:4%;right:4%;text-align:center;text-shadow:0 2px 4px #0a2437;font:italic clamp(18px,3cqw,36px)/1.2 Georgia,serif}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+@media(max-width:680px) and (orientation:portrait){
+#intro .foot{top:auto;bottom:4%;flex-direction:column;gap:13px}.titlearea{top:5.6%;left:6.6%;}.pre{font-size:10px;letter-spacing:.13em}.pre:before{width:17px}h1{font-size:11cqw;margin-top:5cqw}.gift{font-size:clamp(15px,4.6cqw,23px)}#name{font-size:7cqw}#target{top:12.5%;right:auto;left:5.2%}#actions{bottom:1.4%;align-items:center;flex-direction:column;gap:8px}
+#explain{max-width:100%;font-size:clamp(13px,3.42cqw,19px);text-align:center;line-height:1.24}#hintline{margin-top:3px;font-size:.92em}.tiny{min-height:36px;padding:5px 15px;font-size:14px}
+.ticket footer{flex-direction:column;align-items:start}.ticket h2{font-size:30px}.ticket p{font-size:18px}.ticket header{padding-bottom:10px}.ticket{width:88%}
+}
+@media(max-height:500px){.titlearea{top:3%}.pre{font-size:9px}#sound{min-height:34px;width:34px;height:34px;top:2.9%}.gift{font-size:17px}.cta{min-height:36px;font-size:14px}.tiny{min-height:34px;font-size:12px;padding:6px 8px}#target{right:13%}#actions{bottom:2%;gap:6px}#explain{line-height:1.15;font-size:13px}#hintline{margin-top:2px}.ticket{padding:15px;width:77%}.ticket header{padding-bottom:6px}.ticket h2{font-size:24px}.ticket p{font-size:16px}.ticket footer{margin-top:.6em;padding-top:.6em}.pin{min-height:25px;min-width:25px}}
+</style></head>
+<body><main id="frame" aria-label="A Light Left On, a winter ferry puzzle">
+<canvas id="harbor" aria-hidden="true"></canvas>
+<section id="intro" class="fill title">
+<div class="titlearea"><div class="pre">Quayside &nbsp; • &nbsp; A winter crossing</div>
+<h1>A Light <em>Left On</em></h1></div>
+<div class="foot"><p class="gift">For anyone who’s ever waited up.</p><button id="start" class="cta">Light the way</button></div>
+</section>
+<section class="fill" id="play" hidden>
+<div id="heading"><div class="leg" id="leg"></div><h2 id="name"></h2></div>
+<div id="target" aria-live="polite"></div>
+<div id="pins"></div>
+<div id="actions"><div id="explain"><b id="help"></b><span id="hintline"></span></div>
+<div id="buttons"><button id="undo" class="tiny"><span aria-hidden="true">↶</span>Undo</button><button id="hint" class="tiny"><span aria-hidden="true">✦</span>Hint</button></div>
+</div>
+</section>
+<section id="sail" hidden aria-live="polite"></section>
+<section class="fill" id="post" hidden aria-label="A ferry ticket">
+<article class="ticket">
+<header><div id="letter" class="serial"></div><div id="stamps" aria-hidden="true"><i></i><i></i><i></i></div></header>
+<h2 id="message"></h2><p id="under"></p>
+<footer><div id="mark" class="serial"></div><button id="next" class="cta"></button></footer>
+</article></section>
+<button id="sound" aria-pressed="false" aria-label="Sound" title="Sound">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="on" d="M15 8Q19 12 15 16M18 5Q25 12 18 19"/><path class="off" d="M16 9L22 15M16 15L22 9"/></svg></button>
+<div id="say" class="sr" role="status"></div>
+</main>
+<script>
+__GAME__
+</script></body></html>

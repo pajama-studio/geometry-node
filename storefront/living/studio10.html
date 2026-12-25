@@ -1,0 +1,27 @@
+  <div class="tools" id="stock" hidden>
+   <div class="field"><label for="starting">Arrangement</label><select id="starting"></select></div>
+   <div class="field" id="rowSlots">
+    <div class="line">Replace a place <div class="row"><button id="less" aria-label="Remove this place">−</button><button id="more" aria-label="Duplicate this place">+</button></div></div>
+    <div id="places"></div>
+    <div class="hint">Pick a place, then a library card. Add up to six.</div>
+   </div>
+   <div class="field" id="rowSpacing">
+    <label for="gap">Clearance <output id="gapLabel"></output></label>
+    <input type="range" min="10" max="140" step="1" id="gap" value="25">
+    <label for="delay">Delay per step <output id="delayLabel"></output></label>
+    <input type="range" min="-12" max="12" step="1" id="delay" value="4">
+   </div>
+   <p id="standInfo" class="hint">The furnished scenes have fixed placements and detail. Choose a library card for a closer look.</p>
+  </div>
+  <div class="field" id="headingControls">
+   <label for="turn"><span id="turnTitle">Heading</span> <output id="turnLabel">0°</output></label>
+   <input id="turn" type="range" min="-180" max="180" value="0" step="1">
+  </div>
+  <div class="tools" id="weather">
+   <div class="field"><label>Air movement</label><div id="air" class="segment"></div></div>
+   <div class="field">
+    <label for="gain">Sway <output id="gainLabel"></output></label>
+    <input id="gain" min="10" max="100" step="10" value="100" type="range">
+    <div id="gainInfo" class="hint">Full revolutions keep their range.</div>
+   </div>
+  </div>

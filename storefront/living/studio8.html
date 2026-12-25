@@ -1,0 +1,24 @@
+  <div class="tools" id="poolControls" hidden>
+   <div class="line"><label for="pattern">Line</label><select aria-label="Starting line" id="pattern"></select></div>
+   <div class="field">
+    <div class="line"><b id="location"></b><output id="length"></output></div>
+    <div class="slotgrid machines" id="beds" aria-label="Stations from left to right"></div>
+    <div class="line"><button class="mini" id="add">+ Station</button><button class="link" id="take">Remove</button><button id="move" class="link">Shift left</button></div>
+    <p class="hint">Select a station, then choose its machine on the shelf. Each station is 2.4 m wide.</p>
+   </div>
+   <div class="line"><div class="segment" aria-label="Carrier">
+    <button id="red" aria-pressed="false">Red tin</button><button id="blue" aria-pressed="true">Blue tin</button>
+   </div><button class="mini" id="follow" aria-pressed="false">Follow tin</button></div>
+   <p class="hint" id="which"></p>
+  </div>
+  <style>
+    .machines{display:grid;gap:5px;padding:7px 0}
+    .machines button{display:flex;justify-content:center;align-items:center;border-radius:7px;font-weight:670;font-size:13px;min-height:37px;padding:4px 0}
+    .machines button[aria-pressed=true],#follow[aria-pressed=true]{background:var(--accent);color:var(--bg-card);box-shadow:0 2px 0 var(--ink);border-color:var(--accent)}
+    .machines button[disabled]{opacity:.5}
+    #poolControls .hint{margin-block:4px 0}
+    #move:disabled,#take:disabled{opacity:.49;text-decoration:none}
+    #follow,.segment #red,.segment #blue{padding-inline:8px}
+    #length{font:700 12px/1 var(--font-mono)}
+    #location{font-size:14px}
+  </style>

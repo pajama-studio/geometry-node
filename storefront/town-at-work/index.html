@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; img-src 'self' file: data:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The fitting room · Town at Work</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header>
+<a href="../START.html" class="logo" title="Return to the guide">
+<svg viewBox="0 0 50 50" role="img" aria-label="Pajama Miniatures"><rect width="50" height="50" rx="14" fill="#19473f"/>
+<path d="M5 34L15 19l6 7 10-16 14 24z" fill="#e9bb6b"/><path d="M8 37c5 1 9-2 13-1s8 3 12 2 6-2 10-1" fill="none" stroke="#fff7df" stroke-width="2.4"/><circle cx="14" cy="12" r="4" fill="#fff7df"/>
+</svg><span>Town at Work<small>PAJAMA MINIATURES</small></span></a>
+<span class="sub">The fitting room</span>
+<div class="tools"><a class="textlink" href="../START.html#builder">How to use</a>
+<input type="file" id="load" accept=".glb" multiple hidden><button id="pick">Open character files</button>
+<button id="export" class="primary" disabled>Save GLB <span aria-hidden="true">↓</span></button></div>
+</header>
+<div class="layout">
+<aside class="castpane">
+<div class="fixed">
+<div class="row"><h2>Cast</h2><output id="count" aria-live="polite">0 of 100</output></div>
+<input type="search" id="search" placeholder="Find a role or an object" aria-label="Search names, roles, moments and equipment">
+<select id="group" aria-label="Filter by team"><option value="">All teams</option></select>
+</div>
+<div id="people" aria-label="Loaded characters"></div>
+<div class="loadnote" id="loadnote" role="status">Opening the first eight characters…</div>
+</aside>
+<main>
+<section id="stage" aria-label="Character preview">
+<canvas tabindex="0" id="canvas" aria-label="3D preview. Use arrow keys to orbit, Shift and arrows to pan, plus or minus to zoom."></canvas>
+<canvas id="bones" aria-hidden="true"></canvas>
+<div class="name"><div class="tag" id="job"></div><h1 id="name">Town at Work</h1></div>
+<div id="warning" role="status" hidden></div>
+<div class="switch"><button id="rig" class="float" aria-pressed="false" title="Show the main deform joints">Joints</button>
+<select id="angle" aria-label="View angle" class="float"><option value="0.158">Orbit</option><option value="0">Front</option><option value="1.5708">Side</option><option value="3.14159">Back</option><option value="-1.5708">Other side</option></select></div>
+<div class="zoom"><button id="plus" class="float" aria-label="Zoom in">+</button><button id="minus" class="float" aria-label="Zoom out">−</button><button class="float" id="home">Fit</button></div>
+<div class="focus"><select id="subject" class="float" aria-label="Camera focus"><option value="all">Full figure</option><option value="hands">Grip</option><option value="knees">Knees</option><option value="feet">Feet</option><option value="face">Face</option></select></div>
+</section>
+<section class="motion">
+<div class="row"><div class="tabs" role="group" aria-label="Motion">
+<button id="moment" aria-pressed="true">Moment</button><button id="walk" aria-pressed="false">Walk</button><button id="still" aria-pressed="false">Rest</button>
+</div><select id="speed" aria-label="Playback speed"><option value=".25">¼ speed</option><option value=".5">½ speed</option><option value="1" selected>1× speed</option></select></div>
+<div id="playbar"><button id="play" aria-label="Play" disabled><svg viewBox="0 0 22 22" aria-hidden="true"><path id="symbol" d="M6 3v16l13-8Z"/></svg></button><input id="time" type="range" min="1" max="96" step="1" value="1" aria-label="Timeline frame"><output id="counter">1 / 96</output></div>
+<p id="cue">Choose a character to see their short scene.</p>
+</section>
+</main>
+<aside class="wardrobe">
+<div class="row"><h2>Wardrobe</h2><button id="reset" class="plain">Reset</button></div>
+<p class="quiet">Borrow a part from another character. The body and performance stay with the original actor.</p>
+<div id="choices"></div>
+<div class="row pair"><button id="mix">Try a mix</button><button id="restore" disabled>Undo</button></div>
+<div class="facts"><div class="tag" id="grip">EQUIPMENT</div><p id="help">Use files from the Characters folder. Tools with the same grip can be swapped.</p></div>
+<div class="linknote">Drag to turn · Shift-drag to pan<br>Scroll to zoom · Double-click to fit</div>
+</aside>
+</div>
+<div id="drop" hidden>Drop original GLB files from Characters</div>
+<noscript>Open the supplied GLBs in a 3D editor or enable JavaScript to use the fitting room.</noscript>
+<script src="catalogue.js"></script><script src="samples.js"></script><script src="cast.js"></script>
+<script src="motion.js"></script><script src="viewport.js"></script><script src="controls.js"></script>
+</body>
+</html>

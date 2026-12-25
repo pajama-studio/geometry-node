@@ -1,0 +1,37 @@
+/* Pajama Studio core palette. Offline snapshot of the public home page, 2026-12-21. */
+:root {
+  --font-sans:"Nunito Variable",Nunito,ui-rounded,system-ui,sans-serif;
+  --font-display:var(--font-sans);
+  --font-mono:"JetBrains Mono Variable",ui-monospace,monospace;
+  --ink:#121212;
+  --brand-purple:#8e58db;
+  --brand-purple-deep:#6f3db4;
+  --brand-lime:#c4db22;
+  --bg-100:#f4f3ed;
+  --bg-200:#fffef8;
+  --bg-300:#e9e7df;
+  --bg-400:#dedbd2;
+  --border-100:rgba(18,18,18,.10);
+  --border-200:rgba(18,18,18,.18);
+  --border-300:rgba(18,18,18,.34);
+  --text-primary:var(--ink);
+  --text-secondary:#4e4b55;
+  --text-tertiary:#74717b;
+  --text-ghost:#aaa6b0;
+  --accent:var(--brand-purple-deep);
+  --accent-hover:#5c2f9d;
+  --accent-muted:rgba(142,88,219,.13);
+  --accent-border:rgba(142,88,219,.34);
+  --success:#3f8950;
+  --warning:#b87800;
+  --danger:#c64545;
+  --info:#486eb9;
+  --bg:var(--bg-100);
+  --bg-card:var(--bg-200);
+  --bg-hover:var(--bg-300);
+  --border:var(--border-200);
+  --text:var(--text-primary);
+  --text-muted:var(--text-secondary);
+  --gridline:rgba(18,18,18,.046);
+  --work-grid:linear-gradient(to right,var(--gridline) 1px,transparent 1px),linear-gradient(to bottom,var(--gridline) 1px,transparent 1px);
+}

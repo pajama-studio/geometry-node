@@ -1,0 +1,1 @@
+{"name":"private-game-art-qa","version":"1.0.0","private":true,"dependencies":{"@napi-rs/canvas":"1.2.1","fflate":"0.8.4","gifenc":"1.0.3"}}

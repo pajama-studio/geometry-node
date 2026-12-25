@@ -1,0 +1,7 @@
+from boardshop import *
+from shells import validate
+h,m=parts_shop()
+r=validate(BOOK[0], h.layers.items(),True)
+(W/'shop-geometry.json').write_text(json.dumps(r))
+print({k:v for k,v in r.items() if k not in ('interfaces','layers','unconnected')})
+print('unconnected',len(r['unconnected']),list(r['unconnected'].values())[:10])

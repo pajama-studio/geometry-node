@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>@@TITLE@@ | Pajama Miniatures</title>
+<link rel="stylesheet" href="Tool/Pajama.css">
+<link rel="stylesheet" href="Tool/Studio.css">
+</head>
+<body>
+<div class="shell">
+<header>
+ <div class="product">
+  <div><div class="brand"><i class="spark"></i> Pajama Miniatures</div><h1>@@TITLE@@<span class="dot">.</span></h1></div>
+  <div class="divider"></div><p class="small">@@SUB@@<br><span class="mono">METRES · GLB + BLENDER</span></p>
+ </div>
+ <nav class="row actions">
+  <a class="button" href="Guide.html">Field guide</a>
+  <button id="saveImage" title="Save the current view as a PNG">Save image</button>
+  <button class="main" id="download" disabled>Export GLB</button>
+ </nav>
+</header>
+<main>
+ <section class="panel library">
+  <div class="filters">
+   <div class="row between"><h2>Library</h2><output id="counter"></output></div>
+   <input id="search" type="search" placeholder="Find a story or number" aria-label="Search the library">
+   <select id="group" aria-label="Filter by collection"><option value="-1">All collections</option></select>
+  </div>
+  <div class="cardgrid" id="library"></div>
+ </section>
+ <section class="centre">
+  <div class="viewer">
+   <div class="row controls">
+    <div id="modes" class="segment"><button id="single" aria-pressed="true">One window</button><button id="wall" aria-pressed="false">Build a wall</button></div>
+    <div class="row"><button id="cutaway" aria-pressed="false" title="Preview an open front. The original GLB remains intact.">Cutaway</button><button id="rig" hidden aria-pressed="false" title="Show moving joints. Point at a joint to see its name.">Rig</button><button id="fit">Fit view</button></div>
+   </div>
+   <div class="canvas" id="stage"><div class="spotlight" id="spot" hidden></div><div class="notice" id="status" role="status">Preparing the scene</div><div class="error" role="alert" id="error" hidden></div></div>
+   <div class="row timeline">
+    <button class="mini" id="play">Pause</button>
+    <input id="time" type="range" aria-label="Animation time" min="0" max="6" step="0.005" value="2.5">
+    <output id="clock">2.50 s</output>
+    <select id="speed" class="short" aria-label="Playback rate">
+     <option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option>
+    </select>
+   </div>
+  </div>
+  <div class="caption">
+   <div><div class="meta" id="groupName"></div><h2 id="headline"></h2><p id="story"></p><p class="mono" id="stats"></p></div>
+   <a id="original" class="button mini" href="#">Original GLB</a>
+  </div>
+ </section>
+ <section class="panel side">
+  <div class="line"><h2 id="adjustTitle">Light &amp; motion</h2><button class="link" id="reset">Reset</button></div>
+  <div class="field" id="examplesSection">
+   <label for="example">Starting point</label>
+   <select id="example"><option value="-1">My selection</option></select>
+  </div>
+  <div class="field" id="lodSection">
+   <span class="line">Detail <output id="detail"></output></span>
+   <div id="levels" class="segment">
+    <button data-level="0" aria-pressed="true">Near</button><button data-level="1" aria-pressed="false">Mid</button><button data-level="2" aria-pressed="false">Far</button>
+   </div>
+  </div>
+  <div class="tools" id="slots" hidden>
+   <div class="split">
+    <div class="field"><label for="columns">Columns</label><select id="columns"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+    <div class="field"><label for="rows">Rows</label><select id="rows"><option>1</option><option>2</option><option>3</option></select></div>
+   </div>
+   <div class="field">
+    <div class="line">Choose a slot <button class="link" id="shuffle">Shuffle</button></div>
+    <div class="slotgrid" id="slotgrid"></div>
+    <p class="hint">Pick a slot, then select a story from the library. A lime dot means the light is on.</p>
+   </div>
+  </div>
+  <div class="tools" id="poolControls" hidden>
+   <div class="line"><label for="pattern">Pool</label><select aria-label="Pool starting point" id="pattern"></select></div>
+   <div class="field">
+    <div class="line"><label>Place <span id="poolPlace"></span> of 6</label><button class="link" id="hideBed">Remove</button></div>
+    <div id="beds" class="bedgrid"></div>
+    <p class="hint">Choose a place, then a model from the library. You can also click a creature in the scene.</p>
+   </div>
+   <div class="field"><label for="turn">Direction <output id="turnLabel"></output></label>
+    <input type="range" min="-180" max="180" step="1" id="turn">
+   </div>
+   <div class="field"><label for="percent">Size <output id="percentLabel"></output></label>
+    <input type="range" min="40" max="100" step="1" id="percent">
+   </div>
+   <div class="line" id="lapsRow" hidden><label for="laps">Actions per loop</label>
+    <select aria-label="Actions per loop" id="laps"><option value="1">Once</option><option value="2">Twice</option><option value="3">Three times</option></select></div>
+  </div>
+  <div class="tools" id="windowControls">
+   <div class="field"><label for="hour">Time of day <output id="hourLabel"></output></label>
+    <input id="hour" min="0" max="23" step="1" value="19" type="range">
+   </div>
+   <div class="field"><label for="lights">Lights on <output id="lightsLabel"></output></label>
+    <input id="lights" min="0" max="100" value="100" type="range">
+   </div>
+   <div class="field"><label for="active">Animated <output id="activeLabel"></output></label>
+    <input id="active" min="0" max="100" value="100" type="range">
+   </div>
+   <label class="check" id="staggerRow"><input id="stagger" type="checkbox" checked>Stagger start times</label>
+  </div>
+  <div class="tools" id="extra" hidden>
+   <div class="field"><label for="cycle"><span id="cycleTitle">Loop length</span> <output id="cycleLabel"></output></label>
+    <input type="range" id="cycle" min="2" max="18" step="0.5" value="6">
+   </div>
+   <div class="field"><label for="phase">First pose <output id="phaseLabel"></output></label>
+    <input type="range" id="phase" min="0" max="47" step="1" value="0">
+   </div>
+   <label class="check"><input type="checkbox" id="reverse">Reverse action</label>
+   <p class="hint">These settings change the exported animation. The speed below the viewer affects playback only.</p>
+   <a class="small" href="Guide.html#examples" id="demoLink">Open the example scenes</a>
+  </div>
+  <hr>
+  <div class="field" id="layoutFiles">
+   <div class="split"><button class="mini" id="save">Save layout</button><button class="mini" id="load">Load layout</button></div>
+   <input id="loadfile" type="file" accept="application/json,.json" aria-label="Open saved layout">
+   <span class="hint" id="fileHint">Save a small JSON recipe to continue editing later.</span>
+  </div>
+  <div class="hint" id="directions">Drag to orbit. Shift-drag to pan. Zoom with a pinch or the wheel. Cutaway affects the preview only.</div>
+  <div class="grow"></div>
+  <a class="small" id="placementLink" href="Guide.html#placement">Placement &amp; lighting notes</a>
+ </section>
+</main>
+<footer class="bottom">
+ <span>Local files only. No sign-in. <span class="sep">·</span> <a href="Inventory.csv" download>File list</a></span>
+ <span><a href="ART-LICENCE.txt">Art licence</a> · <a href="SOFTWARE-LICENCE.txt">Software</a> · <a href="Guide/THIRD-PARTY.txt">Credits</a></span>
+</footer>
+<noscript>The interactive view requires JavaScript. The field guide and model files are available without it.</noscript>
+</div>
+<script src="Tool/Collection.js"></script>
+<script src="Tool/Studio.js"></script>
+</body>
+</html>

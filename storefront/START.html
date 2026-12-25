@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quayside · Model Boat Works | Field guide</title>
+<style>
+:root{--bg:#fbf7ef;--ink:#203c37;--muted:#505e53;--rule:#cecdbc;--red:#943f2e}
+*{box-sizing:border-box}
+body{background:var(--bg);margin:0;color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+main{width:min(1060px,91%);margin:auto;padding-bottom:48px}
+header,footer,.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+header,footer{border-bottom:1px solid var(--rule);padding:24px 0;text-transform:uppercase;font-size:12px;font-weight:600;letter-spacing:.14em}
+footer{border-top:1px solid var(--rule);border-bottom:0;letter-spacing:.06em;margin-top:40px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.12;margin:0 0 .46em}
+h1{font-size:clamp(46px,7vw,91px);letter-spacing:-.034em;margin:42px 0 19px}
+h2{font-size:clamp(33px,4.5vw,49px);margin:10px 0 26px}
+h3{font-size:27px;margin-top:27px}
+p{max-width:79ch;margin:0 0 1em}ol,ul{padding-left:1.18em;margin:0}
+li{margin-bottom:.46em}a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:4px}
+img{width:100%;height:auto;display:block}figure{margin:25px 0 30px}
+figcaption,.note{color:var(--muted);font-size:.89em;margin-top:9px}
+section{border-top:1px solid var(--rule);padding-top:32px;margin-top:43px}
+small{font-size:13px;font-weight:650;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 32px}
+.links a{font-size:15px;border:1px solid var(--ink);padding:10px 15px;text-decoration:none;color:var(--ink)}
+.links a:first-child,.links a:hover{color:var(--bg);background:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+code{padding:1px 3px;font: .9em ui-monospace,monospace;background:#efeadf;overflow-wrap:anywhere}
+dt{font-weight:650}dd{margin:0 0 .6em}details{margin-top:16px;border-top:1px solid var(--rule);padding-top:14px}
+summary{cursor:pointer;color:var(--red);margin-bottom:12px}
+@media(max-width:720px){.grid{display:block}body{font-size:16px}}
+@media print{section,figure{break-inside:avoid}.links{display:none}}
+</style>
+<main>
+<header><span>Quayside &nbsp; / &nbsp; Miniatures &nbsp; 01</span><span>Field guide &nbsp; · &nbsp; 1.0.0</span></header>
+<h1>Model Boat Works</h1>
+<p>On one side of the door, a finished cutter. On the other, a hull taking shape under a green lamp. Nell has stopped to look at the rigging. Jules is outside checking a tender.</p>
+<figure><img src="Preview/Marina.jpg" alt="The green and terracotta corner boat shop with two figures"><figcaption>Marina &nbsp; · &nbsp; Blender Cycles &nbsp; · &nbsp; Camera 01</figcaption></figure>
+<nav class="links">
+<a href="Street/Street-A.blend" download>Street A</a>
+<a href="Scenes/Quayside.blend" download>Boat shop</a>
+<a href="Scenes/Parts.blend" download>Parts scene</a>
+<a href="GLB/Quayside.glb" download>Complete GLB</a>
+<a href="#street">Snap a street</a>
+<a href="#install">Install the add-on</a>
+<a href="#parts">Find a part</a>
+</nav>
+<p class="note">Extract the ZIP first. The links point to local files. If a browser blocks a download, open the same file from its folder.</p>
+<section id="street">
+<small>Street kit &nbsp; / &nbsp; 3 m grid</small>
+<h2>Extend a street in three moves</h2>
+<figure><img src="Preview/Street-A.jpg" alt="The two wings with four additional bays and returned ends"></figure>
+<ol>
+<li>Open <code>Street/Street-A.blend</code> in Blender 5.0.1. Select <b>R-End</b> in the Outliner.</li>
+<li>Press <b>G X 3 Enter</b>. This moves the end cap from X = 12 to X = 15.</li>
+<li>Select <b>S3-Boathouse</b>. Press <b>Shift D X 3 Enter</b>. A new 3 m bay fills the gap. The pavement, back and coping are part of the mesh. Widen the camera to frame the extension.</li>
+</ol>
+<p>To extend the other end in A, move <b>L-End</b> by +3 m on Y and duplicate the outermost pottery bay with <b>Shift D Y 3 Enter</b>. These are global transforms. Bays are single meshes. Alt D makes a linked copy. The display lights are separate studio objects.</p>
+<figure><img src="Preview/Assembly.jpg" alt="Two example street layouts and their overall dimensions"></figure>
+<h3>Build from the six pieces</h3>
+<p>Use <code>Street/Modules.blend</code> to inspect the exploded kit, or import individual GLBs from <code>GLB/Street</code>. The exploded arrangement includes a second pottery bay. Each file named C6, S3, L-End or R-End has a placement origin at zero. For the transforms below use Blender axes, scale 1 and Z = 0. The default local front faces −Y.</p>
+<dl>
+<dt>Corner at the origin</dt><dd>Place <b>C6-Corner</b> at (0, 0, 0). Its origin is the theoretical intersection of the two facades. Sockets are at (6, 0, 0) and (0, 6, 0).</dd>
+<dt>Right run along +X</dt><dd>Place any <b>S3</b> bay at X = 6, 9, 12… with Y = 0 and rotation 0°. Put <b>R-End</b> at X = 6 + 3 × the number of bays.</dd>
+<dt>Left run along +Y</dt><dd>Set Z rotation to −90° for every bay and <b>L-End</b>. Place bays at Y = 9, 12, 15… with X = 0. Put <b>L-End</b> at Y = 6 + 3 × the number of bays. The final bay and this cap share a pivot but extend in opposite directions.</dd>
+<dt>Dimensions and scope</dt><dd>Each straight section measures 3.00 × 3.093 × 4.374 m with pavement and roof trim. The two caps each add 0.30 m. Paving extends 1.84 m from the facade. Both example streets leave a 1 m band clear of props. Decorative grout is recessed. Provide a flat collision surface if required.</dd>
+</dl>
+<p><strong>Use C6 for the grid.</strong> The independent generator and the original <code>Facade.glb</code> include overhanging edges. Their widths and origins differ. The grid kit uses fixed, flush boundaries, open display fronts and shortened steps. It omits the figures and loose pot to keep the pavement clear. Add them from Parts as needed. The kit supports straight runs and one outside corner with exterior backs and roofs. It does not form a closed city block.</p>
+<figure><img src="Preview/Kit.jpg" loading="lazy" alt="The grid modules and freestanding parts in separate groups"></figure>
+</section>
+<section>
+<small>01 &nbsp; / &nbsp; First render</small>
+<h2>Open the shop</h2>
+<div class="grid">
+<div>
+<p>Open <code>Scenes/Quayside.blend</code> in Blender 5.0.1. Press <b>F12</b> to render. All five scenes work without the add-on. The solid viewport uses simplified colours. Use Rendered shading for the glass, fabric and wood.</p>
+<p>The studio is a separate collection. It contains the floor, cameras and external lighting. Hide it, or append the shop collection to an existing file. The shop includes its own display lights.</p>
+</div>
+<div>
+<p>Enable overlays with <b>Shift Alt Z</b> if you want selection outlines. The easiest way to move the whole scene is to select the top <b>Quayside</b> empty in the Outliner. Move the D or E empty to reposition a figure.</p>
+<p>Choose a camera in Scene Properties. Try 03 for the cutter, 04 for the workbench, 07 for Jules or 08 for Nell. The camera framing is set for Marina. Widen the orthographic scale for Fen.</p>
+</div></div>
+</section>
+<section id="install">
+<small>02 &nbsp; / &nbsp; Optional generator</small>
+<h2>Build another corner</h2>
+<ol>
+<li>Use <b>Edit → Preferences → Add-ons</b>. In Blender 5.0.1, open the top-right menu and choose <b>Install from Disk</b>. In 3.6.4, use <b>Install</b>. Select <code>Add-on/quayside.py</code> from the extracted folder. Enable <b>Quayside | Model Boat Works</b>.</li>
+<li>Start with an empty scene or a clear spot at the 3D cursor. In Object Mode, point at the 3D Viewport, press <b>N</b> and choose <b>Quayside</b>. The scene is built in metre-sized Blender units.</li>
+<li>Pick a preset. Adjust the controls. Press <b>Build at Cursor</b> and use <b>Home</b> to frame all. Each build adds a separate collection. Move the cursor between builds so they do not overlap.</li>
+<li>To change a shop, select one of its parts, choose <b>Read Selected Shop</b>, then edit the controls and confirm <b>Replace Selected</b>. Presets only load controls. They reset every inclusion switch to on.</li>
+</ol>
+<p><strong>Save a copy before replacing.</strong> Replace keeps the root transform and rebuilds the generated contents. Manual mesh, material and child-transform edits will be lost. If you have added objects to the collection, linked it, or parented the root, build a new shop instead.</p>
+<figure><img src="Preview/Presets.jpg" loading="lazy" alt="Comparison of Tidal, Marina and Fen settings"><figcaption>Each example is framed to fit. The figures keep the same physical size in all three builds.</figcaption></figure>
+<div class="grid">
+<dl><dt>Wing width</dt><dd>3.20 to 5.40 m per side. The cut entrance is fixed. The display models scale down for narrower bays.</dd>
+<dt>Transom panes</dt><dd>2 to 9 sections in the narrow band above each display. The main display glass stays clear.</dd>
+<dt>Left and right awnings</dt><dd>Independent extension from 0 to 100%. Below 3.5%, the awning switches to its rolled form.</dd></dl>
+<dl><dt>Entry and paint</dt><dd>Open the right leaf from 0° to 65°. Pick one of three coordinated palettes. For custom colour work edit the materials after your last build.</dd>
+<dt>Inclusion switches</dt><dd>Toggle each person, the two window displays together, glazing, pavement or local lights. Turning lights off removes the light objects. Glowing materials remain.</dd></dl></div>
+</section>
+<section id="parts">
+<small>03 &nbsp; / &nbsp; The parts bench</small>
+<h2>Pick a figure or prop</h2>
+<p>Open <code>Scenes/Parts.blend</code>, or use <b>File → Append → Parts.blend → Collection</b> to bring a named set into another scene. Each set has an empty to move the pieces together. Appended objects keep their catalogue positions. Select their empty and use <b>Alt G</b> to centre it.</p>
+<figure><img src="Preview/Parts.jpg" loading="lazy" alt="Two figures, the cutter, unfinished hull, lamp, plant, sign, lantern, plan, wood and tender"><figcaption>The tender is also shown loose for reuse. Jules holds the same model.</figcaption></figure>
+<div class="grid">
+<div><h3>Figures and boats</h3><ul>
+<li><a href="GLB/Jules-with-tender.glb" download>Jules and the tender</a> · two meshes</li>
+<li><a href="GLB/Nell-at-the-window.glb" download>Nell at the window</a></li>
+<li><a href="GLB/Cutter-and-cradle.glb" download>Cutter and cradle</a></li>
+<li><a href="GLB/Hull-and-jig.glb" download>Hull and building jig</a></li>
+<li><a href="GLB/Tender.glb" download>Loose tender</a></li>
+</ul></div>
+<div><h3>Shop fittings and supplies</h3><ul>
+<li><a href="GLB/Desk-lamp.glb" download>Enamel desk lamp</a></li>
+<li><a href="GLB/Carved-sign.glb" download>Perch sign and bracket</a></li>
+<li><a href="GLB/Pier-lantern.glb" download>Wall lantern</a></li>
+<li><a href="GLB/Rosemary.glb" download>Rosemary in a clay pot</a></li>
+<li><a href="GLB/Lofting-plan.glb" download>Curved lofting sheet</a></li>
+<li><a href="GLB/Timber-stock.glb" download>Stack of timber</a></li>
+</ul></div></div>
+</section>
+<section>
+<small>04 &nbsp; / &nbsp; Exchange files</small>
+<h2>Use the GLBs</h2>
+<p><a href="GLB/Quayside.glb" download>Quayside.glb</a> is the full Marina scene. <a href="GLB/Facade.glb" download>Facade.glb</a> keeps the architecture, paving and shelving with the loose exterior fittings, figures and display contents removed. Use Material Preview in Blender. Solid shading may obscure transparent panes.</p>
+<figure><img src="Preview/Portable.jpg" loading="lazy" alt="A render after importing the full portable GLB"><figcaption>Reimported GLB under studio lights. The simplified materials and darker windows are visible here.</figcaption></figure>
+<p>The full GLB has 41 meshes and 161,151 triangles. It measures about 11.61 × 5.83 × 4.37 m including pavement. The GLBs carry base colours, surface properties, transparency and emissive materials. They omit procedural grain, local lights, cameras and generator controls. Glass and thin surfaces can look different in other viewers.</p>
+<p>Designed for front and corner views. The back and roof are simple closures. There is no full interior, upper floor, lake or street environment. Figures have fixed poses. No rigs, animations, UV atlases, baked texture sets, collision meshes, LODs or print preparation are included.</p>
+<p class="note">The add-on was tested on Blender 3.6.4 and 5.0.1 for macOS on Apple silicon. All five scenes were saved in 5.0.1. On 3.6.4 build a new shop with the add-on. The ZIP includes <a href="FILES.txt">a file inventory</a> and the <a href="Add-on/GPL-3.0-or-later.txt">add-on licence</a>. Refer to the product listing for asset usage terms.</p>
+</section>
+<footer><span>Quayside &nbsp; · &nbsp; Model Boat Works</span><a href="#">Back to top ↑</a></footer>
+</main>
+</html>

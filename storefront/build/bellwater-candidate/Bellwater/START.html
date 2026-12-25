@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Guide · Bellwater</title><link rel="stylesheet" href="Guide/book.css"></head>
+<body id="top"><header><a class="brand" href="START.html"><svg viewBox="0 0 70 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 29V10H44V29M44 13H58L66 22V29H61M44 29H23M9 29H4M49 16V23H65M9 16H38M9 21H38M49 10V6H55V10"/><circle cx="16" cy="29" r="6" fill="#c54d32"/><circle cx="54" cy="29" r="6" fill="#c54d32"/></svg>Bellwater <small>Field guide</small></a>
+<nav aria-label="Kit"><a href="START.html" class="active" aria-current="page">Guide</a><a href="Library.html">Catalogue</a><a href="Plans.html">Plans</a><a href="Fleet-Studio.html">Fleet Studio ↗</a></nav></header><main>
+<section class="hero">
+<div><div class="eyebrow">Lakeside Fire &amp; Rescue &nbsp; / &nbsp; No. 007</div>
+<h1>Open the bay</h1>
+<p>Inez stops the reel. Robin has spotted the keeper strap by his boot. Start with their yard, change the truck or lift the roof to arrange the next shift.</p>
+<div class="actions"><a class="pill" href="Fleet-Studio.html">Build a truck ↗</a><a class="outline" href="Scenes/First-Out.blend" download>Open the yard ↓</a></div>
+<p class="micro">Extract the whole folder first. Open a downloaded .blend in Blender 5.0.1. All six scenes work without the add-on. The two people hold fixed poses.</p></div>
+<figure><img src="Guide/Cover.jpg" alt="A red pumper standing beside Inez, Robin and the hose reel"></figure>
+</section>
+<div class="stats"><div><b>6 vehicles</b><span>Adjust the body, paint and fittings</span></div><div><b>68 modules</b><span>Independent models with previews</span></div><div><b>5 buildings</b><span>Furnished ground floors</span></div><div><b>2 blocks</b><span>45 × 45 m on a 3 m grid</span></div></div>
+<nav aria-label="Chapters" class="chapters"><a href="#scenes">Scenes</a><a href="#studio">Fleet Studio</a><a href="#addon">Blender controls</a><a href="#parts">Assembly</a><a href="#crew">Crew</a><a href="#rooms">Buildings</a><a href="#streets">Streets</a><a href="#files">Files and rights</a></nav>
+<section class="chapter" id="scenes">
+<div class="kicker">01 &nbsp; / &nbsp; Start at your scale</div><h2>One pad or the whole station</h2>
+<p class="lead">Choose a scene below. Each comes as a Blender file, a binary glTF model and a placement table. Press F12 in Blender for the supplied lighting. Dimensions are in metres at town scale.</p>
+<div class="start-list"><article><a href="Scenes/First-Out.blend"><img src="Guide/First-Out.jpg" alt="First Out scene"></a>
+        <h3>First Out</h3><p>A 12 × 15 m yard with the twin bay garage, two vehicles and a line crew. A quick scene for a first render.</p>
+        <p class="micro">39 placements · 299,914 triangles</p>
+        <div class="links"><a href="Scenes/First-Out.blend">Blender</a><a href="GLB/First-Out.glb">GLB</a><a href="Plans/First-Out.csv">Positions</a></div></article><article><a href="Scenes/Last-Turn.blend"><img src="Guide/Last-Turn.jpg" alt="Last Turn scene"></a>
+        <h3>Last Turn</h3><p>Two people, their reel, the loose line and the seat on one 3 × 3 m pad. Use these five pieces together for the exact grip.</p>
+        <p class="micro">6 placements · 81,318 triangles</p>
+        <div class="links"><a href="Scenes/Last-Turn.blend">Blender</a><a href="GLB/Last-Turn.glb">GLB</a><a href="Plans/Last-Turn.csv">Positions</a></div></article><article><a href="Scenes/Fleet.blend"><img src="Guide/Fleet.jpg" alt="Fleet scene"></a>
+        <h3>Fleet</h3><p>Six vehicles at stock settings on a studio floor. Each parent can be changed independently.</p>
+        <p class="micro">6 placements · 266,140 triangles</p>
+        <div class="links"><a href="Scenes/Fleet.blend">Blender</a><a href="GLB/Fleet.glb">GLB</a><a href="Plans/Fleet.csv">Positions</a></div></article><article><a href="Scenes/Roll-Call.blend"><img src="Guide/Block-Roll-Call.jpg" alt="Roll Call scene"></a>
+        <h3>Roll Call</h3><p>A sheltered yard with a clock tower, two through garages and a return lane next to the boat store.</p>
+        <p class="micro">235 placements · 905,038 triangles</p>
+        <div class="links"><a href="Scenes/Roll-Call.blend">Blender</a><a href="GLB/Roll-Call.glb">GLB</a><a href="Plans/Roll-Call.csv">Positions</a></div></article><article><a href="Scenes/Through-Shift.blend"><img src="Guide/Block-Through-Shift.jpg" alt="Through Shift scene"></a>
+        <h3>Through Shift</h3><p>Twin lanes connect the west and east streets. The single bay faces south. A ladder truck is already out on the road.</p>
+        <p class="micro">232 placements · 919,500 triangles</p>
+        <div class="links"><a href="Scenes/Through-Shift.blend">Blender</a><a href="GLB/Through-Shift.glb">GLB</a><a href="Plans/Through-Shift.csv">Positions</a></div></article><article><a href="Scenes/Modules.blend"><img src="Guide/Gallery.jpg" alt="Modules scene"></a>
+        <h3>Modules</h3><p>An exploded view with all 68 modules. The Blender file includes one marked collection asset per module with a local origin and a thumbnail.</p>
+        <p class="micro">68 placements · 760,002 triangles</p>
+        <div class="links"><a href="Scenes/Modules.blend">Blender</a><a href="GLB/Modules.glb">GLB</a><a href="Plans/Modules.csv">Positions</a></div></article></div>
+</section>
+<section class="chapter split" id="studio">
+<div><div class="kicker">02 &nbsp; / &nbsp; Fleet Studio</div><h2>Try the boat carrier</h2>
+<ol>
+<li>Open <a href="Fleet-Studio.html">Fleet Studio</a> locally. Pick <b>South Sound</b>. Changing the vehicle restores its stock setup.</li>
+<li>Choose the <b>Mid</b> wheelbase and <b>Sea glass</b> paint. Turn the brush guard on and warning lights off. Drag to orbit. Scroll to zoom or use the camera buttons.</li>
+<li>Check <b>Include Lake Bay garage</b>. Slide the front axle to 3.90 m. Switch to <b>Top</b> to inspect the load. <b>Preview roof</b> only controls the view.</li>
+<li>Choose <b>Vehicle + bay GLB</b> to save the two separate roots with the full roof. Uncheck the garage option for a truck at the origin. Your file goes to the browser’s download location.</li>
+</ol>
+<p><b>Open build</b> restores an unchanged GLB saved by this version of Fleet Studio. It reads the settings embedded in that file. Re-exporting through another app changes the file. Save a clean copy first.</p>
+<p class="micro">Use Undo and Redo for the last 50 edits. A fresh page starts over. Camera and roof preview settings stay outside the saved design.</p></div>
+<div><figure><a href="Fleet-Studio.html"><img loading="lazy" src="Guide/Studio.jpg" alt="Fleet Studio with a boat carrier parked in the single bay"></a><figcaption>The cutaway shows the actual 6 × 9 m garage that ships with the kit.</figcaption></figure>
+<aside class="note">The 3D preview needs WebGL 2. With JavaScript on, you can still choose, export and restore a design without the preview. Desktop Chrome was tested offline. Glass and shading vary by viewer.</aside></div>
+</section>
+<section class="chapter" id="addon">
+<div class="kicker">03 &nbsp; / &nbsp; Optional Blender controls</div><h2>Keep the axle in place</h2>
+<div class="split"><div><p>To set a different unit number or refit a placed vehicle, install <a href="Add-on/bellwater.py" download>bellwater.py</a> from the <code>Add-on</code> folder. In Blender 5.0.1 open <b>Edit → Preferences → Add-ons</b>. Use the arrow menu and <b>Install from Disk</b>. Select the Python file and enable <b>Bellwater | Fleet Builder</b>.</p>
+<ol><li>In a 3D Viewport, use Object Mode. Press <b>N</b> and choose <b>Bellwater</b>. Choose a preset, body, wheelbase, paint and unit 01–99. The two fittings are optional.</li>
+<li>For a new truck set the 3D cursor and click <b>Add at Cursor</b> in a visible local collection. The point below its front axle is the anchor. The front faces local +X. Turn wheels about their own local Y axes.</li>
+<li>For an existing truck, select its parent or one of its meshes and click <b>Read Selected Vehicle</b>. Adjust settings, then <b>Rebuild Selected Vehicle</b> and confirm. The parent keeps its placement.</li></ol>
+</div><div>
+<p>Rebuilding replaces edits to generated meshes. It clears the old catalogue code and placement ID. The CSV and clickable plans describe the original scenes. Keep a copy before refitting a vehicle. Put your own additions directly under the vehicle parent. For an animated, linked or nested setup, work on a local, single-collection copy. Make collection instances real before editing them.</p>
+<p>For a separate export, select the parent and its descendants. Use <b>File → Export → glTF 2.0</b>, binary GLB, <b>Selected Objects</b> and <b>Custom Properties</b>. Retain the hierarchy. Only the browser’s own downloads open as saved designs in Fleet Studio.</p>
+<div class="table-scroll"><table><thead><tr><th>Starting vehicle</th><th>Unit and body</th><th>Axles</th><th>Length × height</th></tr></thead><tbody><tr><td><a href="Library.html#Day-Watch">Day Watch</a></td><td>07 · Hose engine</td>
+      <td>3.12 m</td><td>5.50 × 2.96 m</td></tr><tr><td><a href="Library.html#South-Sound">South Sound</a></td><td>12 · Boat carrier</td>
+      <td>3.54 m</td><td>5.81 × 2.60 m</td></tr><tr><td><a href="Library.html#Ridge-Runner">Ridge Runner</a></td><td>04 · Ladder van</td>
+      <td>3.54 m</td><td>5.89 × 2.79 m</td></tr><tr><td><a href="Library.html#Mill-Brook">Mill Brook</a></td><td>21 · Water tender</td>
+      <td>3.12 m</td><td>5.39 × 2.60 m</td></tr><tr><td><a href="Library.html#Footpath">Footpath</a></td><td>03 · Supply bed</td>
+      <td>2.70 m</td><td>5.05 × 2.37 m</td></tr><tr><td><a href="Library.html#Quay-Truck">Quay Truck</a></td><td>09 · Open flatbed</td>
+      <td>2.70 m</td><td>4.97 × 2.37 m</td></tr></tbody></table></div>
+<p class="micro">Stock sizes are rounded to 0.01 m. All trucks span 2.477 m across the mirrors. A new wheelbase changes the rear axle, bed and equipment mounts. The front axle stays still.</p></div></div>
+<div class="tri wheelset">
+<figure><img loading="lazy" src="Guide/Match-Short.jpg" alt="Short yellow pump body without a brush guard or warning lights"><figcaption>2.70 m · Marigold, both fittings off</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Match-Watch.jpg" alt="Stock Day Watch engine with roof reel"><figcaption>3.12 m · Day Watch preset</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Match-Long.jpg" alt="Long green pump body with both fittings"><figcaption>3.54 m · Pine, both fittings on</figcaption></figure>
+</div></section>
+<section class="chapter split" id="parts">
+<div><div class="kicker">04 &nbsp; / &nbsp; Assembly</div><h2>Build a second yard</h2>
+<p>Find a model in the <a href="Library.html">catalogue</a>. For Blender choose <b>File → Append → Modules.blend → Collection</b> and take a <code>BW |</code> collection. For the Asset Browser, add the Scenes folder as a library. Use <b>Append</b> for local copies. In another 3D app, import the individual GLB from the card.</p>
+<ol><li>Start with <a href="Library.html#Apron-3x3">Apron 3×3</a> at (0, 0, 0). For a linked copy in Blender, right-click the top Empty in the Outliner and choose <b>Select Hierarchy</b>. With the pointer in the viewport, press <b>Alt D</b>, then <b>X 3 Enter</b>. Select both hierarchies and repeat along Y in 3 m steps. The eight roots use X = 0 and 3, Y = 0, 3, 6 and 9. Keep Z = 0 and yaw = 0°.</li>
+<li>Place <a href="Library.html#Lake-Bay">Lake Bay</a> at (0, 3, 0). The entrance faces −Y. Put <a href="Library.html#South-Sound">South Sound</a> at (3, 6, 0.06) and turn the root −90° around Z. The bow and cab now face the yard.</li>
+<li>For a launch on land, place <a href="Library.html#Slip-trolley">Slip trolley</a> at (2.8, 1.5, 0) and <a href="Library.html#Skiff">Skiff</a> at (2.8, 1.5, 0.461). Give both 0° yaw. Move the pair aside before bringing a vehicle onto the apron.</li></ol>
+<p>Move the Empty at the top of each model. In the supplied scenes repeats share mesh data. To edit only one, make its mesh data single-user first.</p></div>
+<div><figure><a href="Library.html"><img loading="lazy" src="Guide/Lake-Bay-Front.jpg" alt="Single bay with a copper gutter, anchor insignia and open doorway"></a><figcaption>Lake Bay sits on a 6 × 9 m plot. Its overhangs stay inside that footprint.</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Tutorial.jpg" alt="Completed single bay yard with the roof hidden, the truck inside and the skiff on its own trolley"><figcaption>The finished 6 × 12 m yard with the roof hidden. The skiff and its trolley share an XY origin. Lift the hull by 0.461 m.</figcaption></figure></div>
+</section>
+
+<section class="chapter" id="crew">
+<div class="kicker">05 &nbsp; / &nbsp; Crew and equipment</div><h2>Move the whole gesture</h2>
+<div class="split"><figure><img loading="lazy" src="Guide/Shift.jpg" alt="Inez pausing with one hand raised while Robin steadies the hose branch by its grip"><figcaption>Two figures, a reel, the line and the field chest. The hose is part of Line-out.</figcaption></figure>
+<div><p>Open <a href="Scenes/Last-Turn.blend">Last-Turn.blend</a>. In the Outliner select only the five parent Empties in Crew, Apparatus and Interiors. Leave the concrete pad behind. With the cursor at the world origin, add an Empty. Select the five roots, select the new Empty last and use <b>Ctrl P → Object (Keep Transform)</b>. Rotate or move this group as one.</p>
+<p>In a GLB editor, group the same five parents. Recreate the pose exactly with <a href="Plans/Last-Turn.csv">Last-Turn.csv</a> if needed. Robin’s seat is 0.455 m high. Inez’s right hand rests on the crank and Robin holds the branch and feed with opposite grips. A long loose strap reaches the ground near one shoe.</p>
+<p>Both figures are static. Each Blender hand has vertex groups for five digits, palm, forearm and nails. These are selection aids for editing. There are no bones, joint constraints or actions. Keep the grips with their tools when moving the group.</p></div></div>
+<div class="tri wheelset">
+<figure><img loading="lazy" src="Guide/Detail-Crank.jpg" alt="Inez curling the right hand around the wood handle"><figcaption>Inez · reel crank</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Detail-Nozzle.jpg" alt="Robin holding the nozzle with a palm above the handle"><figcaption>Robin · right hand, nozzle</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Detail-Palm.jpg" alt="Robin supporting the branch from underneath"><figcaption>Robin · left hand, feed</figcaption></figure>
+</div></section>
+<section class="chapter" id="rooms">
+<div class="kicker">06 &nbsp; / &nbsp; Buildings</div><h2>Look below the roof</h2>
+<div class="split"><div><p>In the Blender scenes, switch off <b>84 | Roofs and pendants</b> for the roofless view and <b>85 | Furniture</b> to clear the loose furnishings. For a render, toggle the camera icons too. Room lights are parented to the buildings. In a single module or a GLB, hide the child meshes starting with <code>Roof ·</code> or <code>Room ·</code> instead.</p>
+<p>All five buildings have an interior floor, physical walls, doors, transparent glazing, furnishings and a roof. The clock case and roof spaces are decorative. The dispatch room is at ground level. The two figures have fixed poses. The roller doors stay open. For a different door pose, rotate a side or rear leaf around its hinge origin. Check its clearance against the frame and furniture. There are no automatic stops.</p>
+<p>Use the <a href="Plans/Catalogue.csv">plot dimensions</a> below for snapping. The measured mesh bounds in the catalogue are slightly smaller, allowing for eaves and downpipes.</p></div>
+<figure><img loading="lazy" src="Guide/Inside-First-Out.jpg" alt="Twin garage open at both ends with the roof hidden and centre equipment aisle visible"><figcaption>First Out with the roof and hanging lights hidden. The boat carrier occupies the right lane.</figcaption></figure></div>
+<div class="table-scroll"><table><thead><tr><th>Building</th><th>Plot</th><th>Ground floor</th></tr></thead><tbody>
+<tr><td><a href="Library.html#Engine-Hall">Engine Hall</a></td><td>12 × 9 m</td><td>Two through lanes, lockers, bench, reel storage and pump kit</td></tr>
+<tr><td><a href="Library.html#Lake-Bay">Lake Bay</a></td><td>6 × 9 m</td><td>One through lane, spare paddle, rack, case and cone</td></tr>
+<tr><td><a href="Library.html#Watch-Tower">Watch Tower</a></td><td>6 × 6 m</td><td>Dispatch desk, route map and work lamp below the clock</td></tr>
+<tr><td><a href="Library.html#Mess-House">Mess House</a></td><td>9 × 6 m</td><td>Stove, sink, kettle, pantry and a table set for two</td></tr>
+<tr><td><a href="Library.html#Dry-Store">Dry Store</a></td><td>9 × 6 m</td><td>Boat trolley, skiff, workbench and turnout gear</td></tr>
+</tbody></table></div>
+<div class="tri wheelset">
+<figure><img loading="lazy" src="Guide/Engine-Hall-Inside.jpg" alt="Open locker with helmet, coat and boots"><figcaption>Engine Hall</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Watch-Tower-Inside.jpg" alt="Route map above the dispatch desk"><figcaption>Watch Tower</figcaption></figure>
+<figure><img loading="lazy" src="Guide/Mess-House-Inside.jpg" alt="A table set with mugs and a notebook"><figcaption>Mess House</figcaption></figure>
+</div>
+<aside class="note"><b>Parking dimensions.</b> In the building’s local axes, use (3, 3, 0.06) with −90° yaw for either garage. The second lane in Engine Hall uses (9, 3, 0.06). Each front and rear opening measures 3.90 m wide × 3.48 m high. At the door, a centred truck has about 0.71 m beside each mirror and at least 0.51 m above it. Interior racks narrow the space farther in. Keep the centrelines clear and move the previous truck out first. Clearances describe these straight model placements.</aside>
+</section>
+<section class="chapter" id="streets">
+<div class="kicker">07 &nbsp; / &nbsp; 3 m grid</div><h2>Share one street</h2>
+<p class="lead">Open <a href="Plans.html">the plans</a> and click a visible part for its origin and angle. Search the list for a vehicle under a roof. The gold highlight follows the visible geometry. The red pin marks the anchor.</p>
+<div class="double wheelset">
+<figure><a href="Plans.html#Roll-Call/170"><img loading="lazy" src="Guide/Map-Roll-Call.jpg" alt="Roll Call with a sheltered centre and the engine hall facing south"></a><figcaption>Roll Call · Engine Hall faces south. The boat store faces east.</figcaption></figure>
+<figure><a href="Plans.html#Through-Shift/170"><img loading="lazy" src="Guide/Map-Through-Shift.jpg" alt="Through Shift with a pair of west to east lanes"></a><figcaption>Through Shift · West to east passage. The ladder truck sits on the east road.</figcaption></figure>
+</div>
+<div class="split wheelset"><div><h3>Place a building</h3>
+<p>The southwest corner of the 27 × 27 m inner lot is (0, 0). +X points east and +Y north. Each building starts at its plot’s front left corner, facing −Y. Turn around the parent’s Z axis. For example, the 12 × 9 m Engine Hall in <a href="Plans.html#Through-Shift/170">Through Shift</a> has its root at (9, 21, 0) with −90° yaw. Its rotated footprint runs from X 9 to 18 and Y 9 to 21.</p>
+<h3>Finish the ground</h3>
+<p>The 3 m pavement wraps around the inner lot, with 6 m streets outside it. The block extends from −9 to 36 on each axis. Ground roots use the southwest corner of the unrotated tile. Straight roads run along X. Turn 90° for northbound runs, and cap intersections with a 6 × 6 m junction. Use a pavement corner at each return. Pair two <a href="Library.html#Bay-ramp-3x3">Bay ramps</a> side by side with the low edge toward the road. Set truck Z to −0.132 m on asphalt, 0 on the yard, 0.06 m inside the bay.</p>
+</div><div><h3>Join a block on the east</h3>
+<p>Start at the original coordinates of a compatible west block. Save a copy. Keep its existing eastern street and both junctions.</p>
+<ol><li><b>Blender shortcut.</b> Open <b>File → Append</b>. Choose <code>Roll-Call.blend</code> or <code>Through-Shift.blend</code> and append <b>Collection → JOIN | Bellwater east</b>. It already has the 39 m offset and the duplicate road pieces removed. Leave its position alone. Widen the original camera to include both blocks.</li>
+<li><b>Manual alternative.</b> Import one complete Bellwater GLB. On this incoming copy only, delete the two junction parents with IDs 82 and 148 and the eleven straight road parents 150–160, including their children. Read <code>bw_id</code> or use the <a href="Plans/Roll-Call.csv">CSV</a>. This removes the strip from X −9 to −3, including its ends. Translate all remaining incoming roots +39 m on X together.</li></ol>
+<p>The finished pair covers 84 × 45 m, with the shared street at X 30–36. A 45 m offset keeps both separate road bands. Both Bellwater layouts work alone. Shared streets were checked with the independently sold Wheelhouse, Quayside and Market Day blocks. Those packs are optional and sold separately.</p>
+</div></div></section>
+<section class="chapter essay" id="files">
+<div><div class="kicker">08 &nbsp; / &nbsp; Reference</div><h2>What travels with the files</h2>
+<div class="links"><a href="FILES.csv">Checksums</a><a href="Plans/Catalogue.csv">Sizes and origins</a></div></div>
+<div><p><b>Scenes/</b> has six editable .blend files with camera, studio, procedural paint variation and lights. The Blender add-on targets 5.0 and was checked in 5.0.1 on macOS. The indoor lighting and paper floor are for rendering. Hide <code>90 | Studio</code> when combining stages.</p>
+<p><b>GLB/</b> contains six scenes and <b>GLB/Parts/</b> has 68 individual models. The binary glTF 2.0 files carry mesh colours, metallic and roughness values, alpha glass and pivots. Use a lit material view with alpha blending. No cameras, lights, separate texture images, UV set, dynamic doors, animation, collision shapes, LODs or game project are provided. Set up lighting and collision in the target app. No specific engine has been certified.</p>
+<p><b>Plans/</b> contains six placement lists and the catalogue. Scenes use Blender XYZ axes, yaw in degrees. A glTF viewer typically uses Y up. In raw glTF coordinates, Blender (X, Y, Z) becomes (X, Z, −Y). No conversion is needed on reimport into Blender. <b>Guide/</b> holds the illustrations. <b>FILES.csv</b> lists every other file with its byte size and SHA-256.</p>
+<p><b>Rights.</b> Use the artwork in finished personal or commercial projects. Standalone resale or sharing the source assets is prohibited. Read the <a href="ART-LICENCE.txt">art licence</a>. The <a href="Add-on/GPL-3.0-or-later.txt">GPL add-on</a> and <a href="STUDIO-SOFTWARE.txt">MIT interface code</a> have separate licences. The fictional equipment is for miniature scenes.</p></div>
+</section></main>
+<footer><small>Pajama Miniatures &nbsp;/&nbsp; 007 &nbsp; · &nbsp; 1.0.0</small><a href="ART-LICENCE.txt">Art licence</a><a href="FILES.csv">File index</a><a href="#top">Back to top ↑</a></footer></body></html>

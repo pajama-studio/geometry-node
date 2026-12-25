@@ -1,0 +1,30 @@
+01	itch.io cover	Otis fits a socket to the axle while Mae shields one ear and tests the bell.	Bell-front
+02	Square thumbnail	The repair pair and their yellow step-through in front of the shop.	Title-square
+03	Wide cover	The service mat, bike, repair tools and two characters at the open bay.	Bell-wide
+04	Open Bay	A complete repair shop and yard on a nine-metre square, with a cargo bike outside.	Open-Bay
+05	Six frames	A step-through, tourer, small-wheel commuter, front loader, longtail and road bike viewed from the chain side.	Day-Bell-Drive Ridgeline-Drive Pocket-Ferry-Drive Deckhand-Drive Porter-Drive Last-Light-Drive
+06	Offline builder	Cycle Studio with Deckhand selected and a live GLB download control.	UI/Studio-Deck
+07	Fit and cargo	Three Day Bell sizes and three Deckhand cargo fittings. Each row uses one camera.	Refit-1 Refit-2 Refit-3 Haul-1 Haul-2 Haul-3
+08	Exploded view	Deckhand with its mesh layers separated for inspection, including the steering, drivetrain and box.	Breakdown
+09	Test Loop	Four furnished buildings face a practice loop with a gateway and lanes.	Campus-Test-Loop
+10	Hire Row	A cycle lane passes between shops and shelters on its way across the block.	Campus-Hire-Row
+11	Two layouts	Plan views of both 45-metre blocks. The left has an oval and the right a through route.	Map-Test-Loop Map-Hire-Row
+12	Four shops	Cycle Works, Ferry Hire, Colour Lab and the Route Club seen from outside.	Cycle-Works-Street Ferry-Hire-Street Colour-Lab-Street Route-Club-Street
+13	Ground floors	The four shops with the roof layers hidden, revealing benches, counters and tables.	Cycle-Works-Open Ferry-Hire-Open Colour-Lab-Open Route-Club-Open
+14	First Ring	A six-metre workshop vignette with the two figures, a repair bench and a cat.	First-Ring
+15	The bell test	Close views of Mae pressing the bell and covering her ear, and Otis holding the guard and socket.	Detail-Press Detail-Ear Detail-Rest Detail-Axle-under
+16	Wear and tools	A truing jig and open patch tin, the saddle and chipped enamel on the service bike.	Worktable Bench-wear Detail-Seatwear Detail-Rail-scuffs
+17	Street details	A lowered kerb and covered docks in Hire Row, then Ferry Hire and the Route Club in Test Loop.	Kerb D/Parking Hire-desk Tea-stop
+18	The repair floor	Open Bay with the sawtooth roof lifted out of view.	Open-Bay-room
+19	Pick a part	Twenty reusable models, from a tool board and truing jig to a trailer and a sleeping cat.	I/Tool-board I/Truing-jig I/Bench-vice I/Puncture-tin I/Hex-keys I/Paint-cart I/Post-stand I/Delivery-trailer I/Floor-pump I/Frame-rail I/Helmet I/Tea-cup I/Wicker-basket I/Spanner I/Socket-ratchet I/Spare-tyre I/Enamel-tin I/Pannier I/Desk-bell I/Keeper
+20	All 80 modules	The Modules scene shows every model in the library at the same scale.	Gallery
+21	Fleet	Six separate bikes, with a trailer hitched to Day Bell.	Fleet
+22	Plan inspector	The offline plan highlights Cycle Works and shows its origin and position in metres.	UI/Page-Plans
+23	Titled banner	Wheelhouse, a miniature cycle works with an offline builder, six bikes and 80 modules.	Bell-front
+24	Deckhand	The front loader in persimmon enamel with its open wooden box.	Deckhand-Hero
+25	Practice circuit	The practice track, centre island and repair service at the gate.	Gate
+26	Shop frontage	The sawtooth roof and green doors of Cycle Works facing the practice track.	Workshop-front
+27	Inside the shops	Interior views at the bench, hire desk, enamel supply shelves and club table.	D/Shop-floor D/Ferry-Hire-Inside D/Colour-Lab-Inside D/Route-Club-Inside
+28	Mechanical details	The rear brake, crank and steering linkage on Deckhand, plus the trailer hitch on Day Bell.	D/Drive D/Brake D/Linkage D/Side-hitch
+29	Shop details	Stock visible through the front glazing, the open bay, roof seam and workbench.	D/Corner-glass D/Doorway D/Roof-joint D/Shop-floor
+30	The stowaway	Keeper curls up in the delivery trailer.	D/Trailer-cat

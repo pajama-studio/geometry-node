@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Room to Talk • Studio</title>
+<link rel="stylesheet" href="layout.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="../START.html" title="Open the illustrated guide">
+  <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><path fill="#236257" d="M3 37V19a18 18 0 0 1 36 0v18z"/><circle cx="21" cy="11" r="4" fill="#f3ba64"/><path fill="#fff8ea" d="M20 32C9 30 8 23 9 17c9 2 11 8 11 15m2 0c11-2 12-9 11-15-9 2-11 8-11 15"/></svg>
+  <span>Room to Talk<small>PAJAMA MINIATURES</small></span>
+ </a>
+ <nav aria-label="Studio modes">
+  <button data-mode="room" aria-pressed="true">Room</button>
+  <button data-mode="practice" aria-pressed="false">Practice</button>
+  <button data-mode="tray" aria-pressed="false">Parts tray</button>
+ </nav>
+ <aside><a href="../START.html">Guide ↗</a><span>1.0.0</span></aside>
+</header>
+<main>
+<section class="stage">
+ <div id="canvasArea">
+   <canvas id="live" tabindex="0" aria-label="Interactive 3D preview. Drag to orbit, shift-drag to pan, scroll to zoom. Press Home to fit."></canvas>
+   <div id="plan" hidden></div>
+   <div id="wait"><span class="disc"></span><b>Opening the miniature library</b><small>Everything stays on this device.</small></div>
+   <div class="float" id="title"><span class="eyebrow" id="overline">01 / ROOM</span><h1 id="name">The Listening Room</h1></div>
+   <div class="float tabs" id="display"><button id="liveMode" aria-pressed="true">3D</button><button id="planMode" aria-pressed="false">Plan</button></div>
+   <div id="viewControls" class="float"><button id="zoomIn" aria-label="Zoom in" title="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out" title="Zoom out">−</button><button id="topView">Top</button><button id="fit">Fit</button></div>
+   <div id="hint" class="float">Drag to orbit · Shift-drag to pan · Scroll to zoom</div>
+ </div>
+ <div id="stats"></div>
+</section>
+<section id="panel">
+ <div class="controlScroll">
+  <div id="roomsHead"><span class="eyebrow">Choose a room</span><div id="roomList"></div></div>
+  <div id="presets" hidden>
+   <label for="preset" class="eyebrow">Starting layout</label>
+   <select id="preset"></select>
+   <p id="presetInfo"></p><div id="positions"></div>
+  </div>
+  <div id="shell">
+    <div class="heading"><span class="eyebrow">Envelope</span><button id="rotate" title="Turn the entire arrangement by 90 degrees">Turn 90°</button></div>
+    <div class="tabs" id="cuts"><button data-cut="studio">Cutaway</button><button data-cut="open">Roof off</button><button data-cut="closed">Whole</button><button data-cut="lift">Lift roof</button></div>
+  </div>
+  <div id="switches">
+   <label><input type="checkbox" id="furnished" checked><span>Room furniture</span></label>
+   <label><input type="checkbox" id="people" checked><span>People</span></label>
+   <label title="Hide paintings on easels, selected shelf stock, screen and board graphics"><input type="checkbox" id="contents" checked><span>Shelf &amp; screen details</span></label>
+   <label><input type="checkbox" id="doors"><span>Close room doors</span></label>
+  </div>
+  <div id="trays" hidden>
+   <div class="heading"><span class="eyebrow" id="trayCount">Parts tray</span><button id="clear">Clear</button></div>
+   <p>Click a part to add or remove it. Parts are arranged on a shared base at their original scale.</p>
+   <input type="search" id="query" placeholder="Try pencil, seating or lamp" aria-label="Search all parts">
+   <div class="pair"><select id="families" aria-label="Choose a set"></select><select id="kinds" aria-label="Choose a category"></select></div>
+   <div class="heading"><small id="found"></small><button id="addShown">Add results</button></div>
+   <div id="items"></div>
+  </div>
+  <div class="footnote" id="notice"></div>
+ </div>
+ <div id="exporter">
+   <div id="error" role="status" hidden></div>
+   <label id="rescue" hidden>Choose Library/Catalogue.glb from this download.<input type="file" id="catalogue" accept=".glb"></label>
+   <button id="glb" disabled>Export GLB <span aria-hidden="true">↓</span></button>
+   <div class="pair"><button id="csv">Save CSV</button><button id="reset">Reset view &amp; layout</button></div>
+   <small id="filename">Editable source scenes are linked in the guide.</small>
+ </div>
+</section>
+</main>
+<noscript>This offline tool needs JavaScript enabled. The native scenes and GLBs also work on their own.</noscript>
+<script src="atlas.js"></script><script src="scene.js"></script><script src="viewer.js"></script><script src="studio.js"></script>
+</body></html>

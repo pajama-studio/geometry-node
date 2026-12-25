@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self' file: data:">
+<title>Quick guide · Paw Island</title><style>__PAJAMA__
+__STYLE__
+main{max-width:980px}.mast{padding:48px 0 30px}.mast h1{font-size:clamp(3.4rem,7.3vw,5.5rem)}
+nav{display:flex;gap:13px 22px;flex-wrap:wrap;font-size:.91rem;margin:24px 0 0}section{padding:35px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(23px,4vw,54px);border-top:1px solid var(--border-200)}
+h2{font-size:clamp(1.65rem,3.1vw,2.1rem);margin:.4em 0 .62em}
+h3{font-size:1.16rem;margin:24px 0 10px;letter-spacing:-.025em}
+article{font-size:1.015rem}article p,li{margin-bottom:.75rem}li::marker{font-weight:900;color:var(--accent)}ol{padding-left:1.3rem}b{font-weight:900}
+figure{margin:0}figure img{width:100%;border-radius:9px;display:block;aspect-ratio:1}figcaption{font-size:.9rem;margin-top:.57rem}
+pre{overflow:auto;padding:16px;background:var(--bg-300);border-radius:8px;font-size:.8rem;line-height:1.6}
+table{font-size:.91rem;width:100%;border-collapse:collapse;margin:14px 0 17px}
+th,td{border-bottom:1px solid var(--border);padding:9px 8px 9px 1px;vertical-align:top;text-align:left}tr:last-child td{border-bottom:none}th{font-weight:940}td:first-child{font-weight:840}
+.small{color:var(--text-secondary);font-size:.91rem}.biglink{margin-bottom:12px}aside{border-left:4px solid var(--brand-lime);padding-left:14px;font-size:.94rem}
+@media(max-width:680px){section{display:flex;flex-direction:column;gap:15px;padding:26px 0}.mast{padding-top:30px}figure{display:flex;align-items:center;gap:14px}figure img{max-width:122px}figcaption{max-width:calc(100% - 131px)}article{font-size:.99rem}}
+</style></head>
+<body>
+<header class="top"><a class="brand" href="START.html">__MARK__Pajama Miniatures</a><div class="links"><a href="CONTACT.html">Print sheets</a><a class="inkLink" href="START.html">All props ↗</a></div></header>
+<main>
+<div class="mast"><p class="eyebrow">PAW ISLAND &nbsp; / &nbsp; FIELD GUIDE</p>
+<h1>Set the yard in motion<span>.</span></h1>
+<p>Extract the whole folder. Choose one model, play its clip, then take control of the parts you need.</p>
+<nav><a href="#load">Quick start</a><a href="#blender">Blender</a><a href="#manual">Controls</a><a href="#lift">Scratch lift</a><a href="#lines">Ropes</a><a href="#files">File map</a></nav>
+</div>
+<section id="load">
+<figure><img src="Preview/008-FishLatch.jpg" alt="A fish bolt on a working gate"><figcaption><a href="START.html#008">008 · Herring Latch</a></figcaption></figure>
+<article><p class="label">01 / LOAD A GLB</p><h2>Start with a small gate</h2>
+<ol><li>Open <a href="GLB/008-FishLatch.glb" download>008-FishLatch.glb</a> in a glTF 2.0 viewer that supports animation. In Blender use <b>File → Import → glTF 2.0</b>.</li>
+<li>Select <code>FishLatchDemo</code> and play. The bolt slides before the gate swings. The clip returns to its start. Enable repeat in your player for continuous motion.</li>
+<li>Try the <a href="Lite/008-FishLatch.glb" download>Lite file</a> separately. It has the same named pivots and motion. Use one version at a time. Load another instance with its own root for a second gate.</li></ol>
+<p>Place the installation root on the floor at a scale of 1. All distances use metres. GLB axes are +Y up and +Z toward the approaching cat. Each rig lists the rest bounds in X, Y, Z order. Leave space for the full sweep of the moving parts.</p>
+<aside>Each prop has exactly one embedded clip. A viewer that only displays geometry shows the unposed assembly. The first frame can differ from that resting pose.</aside></article>
+</section>
+<section id="blender">
+<figure><img src="Preview/098-Carousel.jpg" alt="A striped roundabout with two carved fish"><figcaption><a href="START.html#098">098 · Cat Carousel</a></figcaption></figure>
+<article><p class="label">02 / WORK IN BLENDER</p><h2>Pose first, then play</h2>
+<p>Open <a href="Blender/098-Carousel.blend" download>098-Carousel.blend</a> in Blender 5.0.1. The named root <code>Carousel</code> starts selected. If you lose it, use the Outliner. The workshop uses +Z up and −Y forward.</p>
+<ol><li>Open <b>Object Properties → Custom Properties</b> on the root. Set <code>Turn</code> to 0.25 for a quarter turn. Move <code>Bob</code> from 0 to 0.182 to exchange the heights of the saddles.</li>
+<li>To play the saved action, change an editor to <b>Dope Sheet → Action Editor</b>. With the root selected, choose <code>CarouselDemo</code> in the action list. Return to frame 1 and press Space.</li>
+<li>Unlink the action using the × beside its name before adjusting the sliders again. Set both sliders to zero to return to the unposed assembly. Save edits to a new file.</li></ol>
+<h3>Browse all 100 in Blender</h3>
+<p>Open <a href="Library/Paw-Island.blend" download>Library/Paw-Island.blend</a>. Keep <code>blender_assets.cats.txt</code> beside it. The overview uses collection instances in ten rows. In an Asset Browser set the library to <b>Current File</b>. Filter by theme or search for a prop number. The thumbnails show the same rendered models as this catalogue.</p>
+<p>For direct control in a new scene, choose <b>File → Append</b>, browse into <b>Paw-Island.blend → Collection</b> and pick one numbered collection. Leave <b>Instance Collections</b> off to bring in the editable parts. Select the named root, then use its properties or the saved action. The display instances in the overview share their source. Open the individual project when you need one independent starting point.</p>
+<p>Each project stores its action separately so the manual controls work immediately. The properties drive the moving parts with simple expressions. No add-on or auto-run permission is needed. Materials use packed images where appropriate. For game export, the included GLBs already contain the baked transforms. Custom-property drivers may need baking if you export your own Blender edits.</p></article>
+</section>
+<section id="manual">
+<figure><img src="Preview/084-SortingChute.jpg" alt="A parcel chute with two landing trays"><figcaption><a href="START.html#084">084 · Sorting Ramp</a></figcaption></figure>
+<article><p class="label">03 / HAND OFF CONTROL</p><h2>Drive a single mechanism</h2>
+<p>Use the JSON that shares the model’s filename in <a href="Rig/008-FishLatch.json">Rig</a>. Stop the example action and restore the rest transforms before applying overrides. Work within this model’s root to avoid naming conflicts.</p>
+<p><code>controls</code> gives the minimum, maximum, rest value and purpose of each input. Each <code>binding</code> controls one local translation, rotation or scale axis on a named node.</p>
+<pre>u = clamp(value, control.min, control.max)
+if an interval [a, b] is present
+    u = clamp((u - a) / (b - a), 0, 1)
+offset = u × gain
+position = stored local position + offset
+rotation = offset in radians
+scale = 1 + offset</pre>
+<p>Change only the specified component. Recompute it from rest on each update. For <code>FishLatch</code>, set <code>Open</code> to 0.25 to clear the bolt and to 1 to open the gate. Use the same range in reverse to close it.</p>
+<p><a href="Guide/Anchors.json">Anchor list</a> gives resting coordinates relative to the root. A socket may travel with its parent. Read its current world position after applying your animation or override. Keep the transform even if your importer splits the underlying mesh into several materials.</p>
+<p>Check <a href="Guide/Travel.json">the measured travel</a> before placing a prop against a wall. The “Clip” dimensions on each card include the unposed model and every sampled frame of its demonstration at both detail levels, in width, depth and height order. The JSON records the lower and upper corners in X, Y, Z order. Add clearance for interpolation and any changes you make.</p>
+<p>Use the demonstration clip as a timing reference. Independent controls are provided for staging and can be combined in physically implausible ways. Create your own collision bodies, switches and gameplay logic.</p></article>
+</section>
+<section id="lift">
+<figure><img src="Preview/001-ScratchTree.jpg" alt="Scratch board and three landing platforms"><figcaption><a href="START.html#001">001 · Scratch Lift</a></figcaption></figure>
+<article><p class="label">04 / WORKED EXAMPLE</p><h2>A two-cat lift</h2>
+<p>The scratch face looks toward +Z. Reach it at <code>(0.62, 0.46, 0.06)</code>, with usable X from 0.40 to 0.84 and Y from 0.22 to 0.70 at rest. The scratch pad can descend 0.08 m. Follow <code>ScratchLeft</code> and <code>ScratchRight</code> for paw placement.</p>
+<table><thead><tr><th>Landing</th><th>Centre X, Y, Z</th><th>Top</th></tr></thead><tbody>
+<tr><td>PawWait</td><td>−0.61, 0.50, −0.39</td><td>0.94 m square</td></tr>
+<tr><td>PawRide</td><td>−0.58, 1.14 + lift, −1.49</td><td>0.92 m square</td></tr>
+<tr><td>PawHigh</td><td>0.46, 1.80, −2.53</td><td>0.94 m square</td></tr>
+</tbody></table>
+<p>Open the catch with <code>Release = 1</code>. Stow the shuttle with <code>Lift = 0.78</code>. Six strokes of <code>Pull</code> can lower the platform by 0.13 m each. Close the catch only when Lift reaches zero. Clear the platform and release the catch before lifting again. Continue through <code>LoftExit</code> toward +X.</p>
+<p class="small">The two long rope runs are <code>LoadLine</code> and <code>ReturnLine</code>. Their upper ends are the origins of the runs. The lower ends follow <code>LoadSocket</code> and <code>WeightSocket</code>. Keep the short crown arc fixed. The <a href="Rig/001-ScratchTree.json">lift JSON</a> lists these bindings separately from the later flexible-line convention.</p></article>
+</section>
+<section id="lines">
+<figure><img src="Preview/099-KiteWinch.jpg" alt="Kite winch with a bridle and three streamer segments"><figcaption><a href="START.html#099">099 · Kite Winch</a></figcaption></figure>
+<article><p class="label">05 / FLEXIBLE LINES</p><h2>Replace a line, keep the load</h2>
+<p>Eleven models provide 35 spans. Ten rigs expose 33 in their <code>ropes</code> arrays. The lift has two more in <a href="Guide/Lift-lines.json">the lift map</a>. For those two, keep each upper origin when hiding the visual line. They include the ferry, well basket, gondola, net, crane and kite. All supplied animation is kinematic. A separate physics solver is optional.</p>
+<ol><li>Find the selected span in <a href="Guide/Lines.json">the rope map</a>. Keep the named anchors and <code>loadNode</code>. Hide only the geometry under <code>node</code>.</li>
+<li>Update the mixer, apply manual overrides, then update world matrices. Use the world positions of <code>fromNode</code> and <code>toNode</code> as your endpoints.</li>
+<li>Read <code>radius</code> and <code>restLength</code> in metres. The latter is the straight distance in the unposed model. Set slack, stiffness and collision in your solver.</li>
+<li>To verify a span, transform <code>localStart</code> and <code>localEnd</code> by the original line’s full world matrix, including scale. Compare them with the two anchor positions. Disable competing tracks if a simulation will drive the load.</li></ol>
+<p>For <a href="START.html#097">097 · Fish Crane</a>, raise the basket before rotating the jib. <code>Hawser</code> joins <code>Lead</code> and <code>Swivel</code>. <code>Catch</code> is the basket assembly. For <a href="START.html#099">099 · Kite Winch</a>, the feed, flight line, two bridle legs and three tail segments are separate.</p></article>
+</section>
+<section id="files">
+<figure><img src="Preview/090-PigeonLoft.jpg" alt="Two open shutters and a wooden courier pigeon"><figcaption><a href="START.html#090">090 · Cuckoo Loft</a></figcaption></figure>
+<article><p class="label">06 / PACKAGE MAP</p><h2>What is in the folder</h2>
+<table><tbody>
+<tr><td>GLB / Lite</td><td>100 detailed models and 100 matching lower-detail alternatives. Embedded materials and one named motion per file. Manual LOD choice.</td></tr>
+<tr><td>Blender</td><td>100 full-detail editable projects with rig sliders, a saved action and packed surface maps.</td></tr>
+<tr><td>Library</td><td>One combined Blender file with the same 100 models, ten asset catalogues and embedded previews.</td></tr>
+<tr><td>Rig</td><td>100 JSON files for node names, transforms, sockets, control limits, units, clip lengths and checksums.</td></tr>
+<tr><td>Preview / Reverse</td><td>Front views use full-detail GLBs. Alternate poses viewed from behind use Lite GLBs. Each image is a still from the model.</td></tr>
+<tr><td>Sheets</td><td>Ten JPEG sheets, one for each theme. See the <a href="CONTACT.html">print layout</a> to choose a prop by image.</td></tr>
+<tr><td>Guide</td><td><a href="Guide/Anchors.json">Anchor positions</a>, <a href="Guide/Lines.json">rope sockets</a> and a <a href="Guide/Inventory.csv">spreadsheet-friendly inventory</a>.</td></tr>
+<tr><td>Generator</td><td><a href="Generator/README.md">Optional source and rebuild instructions</a> for both GLBs and native projects.</td></tr>
+</tbody></table>
+<p>The figures and animals needed to act out a scene are up to you. This collection contains the props, including carved animal toys. No playable cat, character rig, game scene, sound, physics solver, colliders or platform-specific controller is included. Water, bulb and light-spot details are modelled surfaces.</p>
+<p>Tested in Blender 5.0.1 and with Three.js r185 GLTFLoader and AnimationMixer. The catalogue works locally in a modern browser with JavaScript enabled. Other engines can handle imported materials and animations differently. Check transparency, pivot retention and scale in the destination project.</p>
+<p class="small">Open <a href="index.json">the complete index</a> for stable IDs, paths and hashes. See <a href="SOURCES.txt">sources and dependencies</a> for credits and scope.</p>
+<a href="START.html" class="primary biglink">Browse all 100 props →</a></article>
+</section>
+</main></body></html>

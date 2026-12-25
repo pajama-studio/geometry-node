@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' file:;media-src 'self' file:;connect-src 'none';base-uri 'none';form-action 'none'">
+<title>Town at Work · 100 rigged characters · Pajama Miniatures</title>
+<style>%STYLE%</style>
+</head>
+<body id="start">
+<nav><div class="wrap"><a href="#start" class="logo"><svg viewBox="0 0 50 50" aria-hidden="true"><rect width="50" height="50" rx="14" fill="#19473f"/><path d="M5 34L15 19l6 7 10-16 14 24z" fill="#e9bb6b"/><path d="M8 37c5 1 9-2 13-1s8 3 12 2 6-2 10-1" fill="none" stroke="#fff7df" stroke-width="2.4"/><circle cx="14" cy="12" r="4" fill="#fff7df"/></svg>Pajama Miniatures</a>
+<div class="navlinks"><a href="#begin">Start</a><a href="#builder">Mix</a><a href="#blender">Blender</a><a href="#pose">Pose</a><a href="#move">Motion</a><a href="#files">Files</a><a href="#cast">All 100</a></div>
+<a class="btn mini" href="Builder/index.html">Fitting room ↗</a></div></nav>
+<header class="wrap hero"><div class="intro"><p class="cap">THE TOWN COLLECTION &nbsp; / &nbsp; 1.0.0</p>
+<h1>Town at Work</h1>
+<p class="lead">A baker pauses mid-step. A surveyor waves a family of ducks across. Give your town a cast of 100 people, each with a story, a walk and something to carry.</p>
+<div class="choices"><a class="btn" href="Builder/index.html">Mix a character ↗</a><a class="minor" href="#cast">Find a role ↓</a></div>
+<p class="fine">23 Blender files · 100 rigged GLBs · 100 separate props<br>English guide and fitting room · works offline</p></div>
+<figure><a href="Guide/Cover.jpg"><img src="Guide/Cover.jpg" alt="Iona, Pia, Poppy and Jamie letting a family of ducks cross the towpath."></a></figure></header>
+<main class="wrap">
+<section id="begin"><p class="cap">01 &nbsp; / &nbsp; FIRST SHIFT</p><h2>Give someone a small part.</h2>
+<div class="split"><div><p>Extract the entire ZIP before opening anything. Keep the folders together. This pack stands alone.</p>
+<h3>Watch the scene</h3><p>Open <a href="Duck-Crossing.blend">Duck-Crossing.blend</a> in Blender and press <kbd>Space</kbd>. Play frames 1–192 at 24 fps. The four people have separate rigs. The birds use keyed objects. The short film on this page was rendered from this scene.</p>
+<h3>Take one actor</h3><p>Find a person in the <a href="#cast">cast list</a>. <b>Actor</b> gives you the character GLB with two baked clips. <b>Prop</b> gives you the held object on its own. <b>Team</b> opens the unkeyed Blender group and <b>Motion</b> opens the animated group. Some browsers download a copy. You can always open the matching file directly from disk.</p>
+</div><figure><video controls playsinline muted preload="none" poster="Guide/Vignette.jpg" src="Guide/Duck-Crossing.mp4">Duck Crossing, a silent eight-second vignette.</video><figcaption><a href="Guide/Duck-Crossing.mp4">Duck Crossing</a> · 8 seconds, silent. Look for Pia’s lifted shoe around frame 68.</figcaption><a href="Guide/Lineup.jpg"><img class="gap" loading="lazy" src="Guide/Lineup.jpg" alt="A violinist, florist, puppeteer and paramedic in four different poses."></a></figure></div>
+<div class="callout"><h3>Start with an unkeyed cast</h3><p>Open <a href="First-Shift.blend">First-Shift.blend</a> for Iona, Pia, Poppy and Asha. For anyone else use <code>Teams</code>. In your own file, choose <b>File → Append</b>, enter the team file, then <b>Collection</b> and choose the numbered role. Move the armature in Object Mode. Its origin is at floor level. Save your scene under a new name.</p></div>
+</section>
+<section id="builder"><p class="cap">02 &nbsp; / &nbsp; THE FITTING ROOM</p><h2>Change the cast in your browser.</h2>
+<div class="split wide"><figure><a href="Guide/Studio.jpg"><img loading="lazy" src="Guide/Studio.jpg" alt="Fitting room with the character list, 3D preview, timeline and clothing controls."></a><figcaption>Drag to orbit, Shift-drag to pan, scroll to zoom. Choose <b>Fit</b> to reset. Arrow keys also orbit the selected canvas.</figcaption></figure>
+<div><ol><li><a href="Builder/index.html">Open the fitting room</a> in a recent desktop browser. It starts with eight examples. Choose <b>Open character files</b>, enter <code>Characters</code> and select all 100 GLBs in one go, or drop the files on the page.</li>
+<li>Choose the base actor. Use <b>Moment</b>, <b>Walk</b> or <b>Rest</b>. Scrub with the slider. Select <b>Grip</b>, <b>Knees</b> or <b>Feet</b> for a close look. <b>Joints</b> shows the main chains.</li>
+<li>Borrow a face, hair, coat, lower colours or an item. <b>Try a mix</b> makes a suggestion. Use <b>Undo</b> to go back. Changing the base starts fresh.</li>
+<li><b>Save GLB</b> downloads one actor with the skin and both clips, even if paused. File numbers follow base, face, hair, coat, lower colours and item. A final <code>000</code> means empty hands.</li></ol></div></div>
+<details><summary>What can I swap?</summary>
+<div class="split"><div>
+<p>The 100 roles share 18 upper outfit families, 29 hair or headwear families, 24 colour schemes and eight complexions. Pick a donor by number. The face includes expression and complexion. The hair layer includes its hat. An upper garment changes the coat mesh and sleeve colours. The base keeps its sleeve cut, body, trouser and shoe shapes. The lower option recolours trousers and shoes.</p>
+<p>Equipment is filtered by grip. There are 34 one-palm, 22 two-palm, 27 upright and 17 carry-handle roles. The base hand and its animation stay with the actor. Removing a prop leaves the grip in place. Watch both clips after changes. A wide tool can brush a coat or hat and a new prop can change the meaning of a gesture.</p>
+<p>Try base <b>011</b> with face 003, hair 013, coat 002, lower 004 and item 028. Pia’s bread becomes a tray of seedlings.</p>
+</div><figure><a href="Guide/Recast.jpg"><img loading="lazy" src="Guide/Recast.jpg" alt="Four base roles and the same rigs with borrowed parts."></a></figure></div>
+</details>
+<details><summary>Files, browser support and privacy</summary><p>The fitting room uses JavaScript, WebGL 2 for preview, local file input and SHA-256. It runs locally without a server. It accepts the original files by name and checksum. Use <code>Characters</code> rather than the loose objects in <code>Equipment</code>. Modified GLBs cannot be loaded back. Keep your recipe numbers. Reopening the page clears the selection.</p><p>If the preview is unavailable, open the supplied files in Blender. Keep <code>Builder</code> and its scripts together. Internet access, external libraries and Blender are unnecessary for the browser tools. Tested in a Chromium desktop session. Other browsers and touch devices may differ.</p></details>
+</section>
+<section id="blender"><p class="cap">03 &nbsp; / &nbsp; OPTIONAL ADD-ON</p><h2>Place an editable rig in Blender.</h2>
+<div class="split"><div>
+<h3>Install once</h3><ol><li>In Blender 5.0.1 choose <b>Edit → Preferences → Add-ons</b>. From the menu at the top right choose <b>Install from Disk</b>.</li><li>Select <a href="Add-on/town_at_work.py">Add-on/town_at_work.py</a> from the extracted folder. Enable <b>Town at Work | Cast and pose</b> if needed.</li><li>In the 3D Viewport press <kbd>N</kbd> and open <b>Town</b>. Click <b>Choose Catalogue.json</b> and locate <a href="Catalogue.json">Catalogue.json</a> beside this guide. Pick it again if you relocate the library.</li></ol>
+<h3>Place a performer</h3><p>Choose a base and optionally enable <b>Change parts</b>. Pick <b>Work pose</b>, <b>Working moment</b> or <b>Walk in place</b>. The range checkbox changes the current scene’s frame range, frame rate and current frame. Leave it off to preserve existing settings. In Object Mode choose <b>Place at cursor</b>. Each click creates a local copy, ready to save without the add-on.</p>
+</div><figure><a href="Guide/Stems.jpg"><img loading="lazy" src="Guide/Stems.jpg" alt="Poppy turning towards a slightly bent tulip stem."></a><figcaption>021 · Poppy. To find a natural starting pose, bring the first glance forward a few frames and let the hand follow.</figcaption></figure></div>
+<p>The ten independent mesh layers are Face, Hair and hat, Coat, Sleeves, Neck, Trousers, Shoes, Left hand, Right hand and Equipment. A numbered collection includes the rig and these parts. Append the whole collection to keep the constraints and weights.</p>
+</section>
+<section id="pose"><p class="cap">04 &nbsp; / &nbsp; THE RIG</p><h2>Give the hands something to do.</h2>
+<div class="split wide"><figure><a href="Guide/Rig.jpg"><img loading="lazy" src="Guide/Rig.jpg" alt="Projected arm, finger and leg joints with pole and foot controls in the paramedic rig."></a><figcaption>Each rig has 57 deform joints, including 30 finger joints and four forearm twist helpers. Blender adds 11 non-deforming controls. Carry is hidden for one-handed grips.</figcaption></figure>
+<div><h3>Bring the rig forward</h3><p>Select the armature and choose <b>Show controls</b> in the Town panel. Without the add-on enable Overlays and Bones, switch on <b>In Front</b> in Armature Data → Viewport Display and enter Pose Mode with <kbd>Ctrl</kbd> + <kbd>Tab</kbd>. <kbd>Numpad 0</kbd> toggles the camera.</p>
+<h3>Rotate or reach</h3><p>The unkeyed cast starts in FK. Rotate a bone with <kbd>R</kbd>. For IK, use the relevant arm or leg switch in Town. Move the matching <code>Hand.IK</code> or <code>Foot.IK</code> target with <kbd>G</kbd>. Move <code>Elbow.pole</code> or <code>Knee.pole</code> to guide the bend. Suffixes .L and .R are the character’s sides.</p></div></div>
+<div class="split"><figure><a href="Guide/Grip.jpg"><img loading="lazy" src="Guide/Grip.jpg" alt="Both of Pia’s palms support the bottom of a bread tray."></a><h3>Keep both hands on a tray</h3><p>Choose 011 in Work pose. Turn on IK for both arms and move <code>Carry</code> up about 0.03 m. Both wrist targets move together. Equipment follows the carrying wrist. Keep the load within reach.</p></figure>
+<figure><a href="Guide/Fingers.jpg"><img loading="lazy" src="Guide/Fingers.jpg" alt="Asha’s open left hand with the thumb separated from the fingers."></a><h3>Soften an open hand</h3><p>Choose 006 and rotate <code>Curl.L</code> on its local X axis using <kbd>R</kbd> <kbd>X</kbd> <kbd>X</kbd>. Each finger has three editable segments. Try a slight bend in <code>Index.01.L</code> and <code>Little.02.L</code>. Twist a wrist on local Y for a distributed forearm turn.</p></figure></div>
+<details open><summary>Matching, freezing and resetting</summary><p>Use the Town IK and FK buttons for a matched change on an unkeyed rig. Avoid a perfectly straight chain and keep the target within reach. The four armature properties under Object Properties → Custom Properties can also switch a neutral rig between 0 for FK and 1 for IK. Moving a raw slider does not match the current pose.</p>
+<p>Leave the pose switches as supplied while a clip plays. To keep a frame, stop playback and click <b>Freeze current pose</b> in Town. This detaches the supplied action and preserves its current pose. The action remains in the file. Save a copy before editing. <b>Reset to work pose</b> clears unkeyed pose transforms and returns all four switches to FK.</p></details>
+</section>
+
+<section id="move"><p class="cap">05 &nbsp; / &nbsp; TIMING</p><h2>Pause for a duck. Then walk on.</h2>
+<div class="split wide"><figure><a href="Guide/Clips.jpg"><img src="Guide/Clips.jpg" alt="Five stages of Pia’s sidestep followed by six stages of her walk." loading="lazy"></a></figure>
+<div><h3>One small moment</h3><p>Open any <code>Motions</code> file and play 1–96 at 24 fps. Each numbered action has its own cues. The final key at 97 equals frame 1. The cast list suggests a frame where the gesture reads clearly. Inspect the supplied keys in the Dope Sheet.</p>
+<h3>Travel with the feet</h3><p>Open <a href="Walk-Cycles.blend">Walk-Cycles.blend</a> to see four examples and all 100 numbered walking actions. Pick the same number as the actor. The easiest way to set up the right controls is to place a <b>Walk in place</b> copy through the Town panel.</p>
+<p>Loop frames 1–32 at 24 fps. Frame 33 closes the cycle. Move the whole actor forward linearly by <code>stride_m</code> per 32 frames. For 011, key an unrotated parent at the start on frame 1, then move it <b>−0.801 m on Y</b> at frame 33. Set location interpolation to Linear. An exported GLB faces local +Z. Set travel in the host scene.</p></div></div>
+<details><summary>Assign a walk manually and check the knees</summary><div class="split"><div><p>Start with an unkeyed copy. Append the matching <b>Action</b> from Walk-Cycles.blend. In Object Properties set both leg IK values to 1. Set the arm carrying the load to IK, leave the free arm in FK. For a two-palm grip set both arms to IK. Assign the matching numbered action and slot in the Action Editor. Set 24 fps and play 1–32.</p><p>For a crouch, use the unkeyed work pose and enable both leg targets. Lower <code>Hips</code> by 0.04–0.06 m. View from the side and check knees, cuffs and soles. During a walk the heel is free to roll. Extreme poses and unusual equipment need manual contact adjustments.</p></div>
+<figure><a href="Guide/Knees.jpg"><img loading="lazy" src="Guide/Knees.jpg" alt="A side view of the baker’s posed knees, with the main joints visible."></a></figure></div></details>
+<a href="Guide/Baker.jpg"><img loading="lazy" src="Guide/Baker.jpg" class="widephoto" alt="Side view of a full walking cycle at six times."></a>
+</section>
+<section id="files"><p class="cap">06 &nbsp; / &nbsp; WHAT YOU GET</p><h2>One folder, two ways to animate.</h2>
+<div class="table"><table><thead><tr><th>Location</th><th>Contents</th><th>Use</th></tr></thead><tbody>
+<tr><td>First-Shift.blend</td><td>4 unkeyed examples</td><td>Pose practice and lighting</td></tr>
+<tr><td>Duck-Crossing.blend</td><td>4 performers, 4 keyed birds, quay, planting, camera and lights</td><td>8-second example scene</td></tr>
+<tr><td>Walk-Cycles.blend</td><td>100 walk actions and 4 performers</td><td>32 frames per cycle</td></tr>
+<tr><td>Teams</td><td>10 Blender scenes with 10 roles each</td><td>Unkeyed, full controls, numbered collections</td></tr>
+<tr><td>Motions</td><td>10 Blender scenes with 10 roles each</td><td>Editable 4-second moments</td></tr>
+<tr><td>Characters</td><td>100 GLBs with 57 joints and 2 clips each</td><td>Individual skinned characters with their props</td></tr>
+<tr><td>Equipment</td><td>100 individual GLBs with the grip at the origin</td><td>Static props, also included on each actor</td></tr>
+<tr><td>Builder &amp; Add-on</td><td>Local fitting room and optional Blender panel</td><td>Assemble and pose</td></tr>
+<tr><td>Guide &amp; Portraits</td><td>Reference boards, close-ups, film and individual portraits</td><td>Visual index</td></tr>
+<tr><td><a href="Catalogue.csv">Catalogue.csv</a> · <a href="Catalogue.json">Catalogue.json</a></td><td>Roles, relative paths, grips, triangles, strides and actions</td><td>Look up a file or build a pipeline</td></tr>
+<tr><td><a href="ART-LICENCE.txt">ART-LICENCE.txt</a> · <a href="SHA256SUMS.txt">SHA256SUMS.txt</a></td><td>Usage terms and file checksums</td><td>Keep with your original files</td></tr>
+</tbody></table></div>
+<div class="split"><div><h3>Formats and limits</h3><p>The 100 occupations are counted once. The team and action scenes reuse the same actors. Blender files and the optional add-on were tested in <b>Blender 5.0.1</b>. GLB files use glTF 2.0, metre units, material colours and skin weights with at most four influences per vertex. An equipped character uses 28,754–36,812 triangles. There are no texture maps, UV sets, LODs, physics, facial controls, lip sync, universal retarget setup or engine-specific controllers.</p>
+<p>GLBs have the baked joint motion. Blender’s extra controls, constraints, procedural finish, studio lights, camera and shadows stay in the native scenes. Viewers may play only the first clip or handle clear materials differently. Check scale, interpolation, materials and clip selection on import. No particular engine or importer is required or guaranteed. No full town, buildings or other packs are included.</p></div>
+<div><h3>Scale and attachments</h3><p>Keep the actor’s original root scale. A character origin sits on the standing plane. Equipment exports use the grip origin and a common scale before the height adjustment. For a custom pipeline, <code>head</code> and <code>socket</code> in Catalogue.json are row-major 4 × 4 local Blender matrices before actor scale. A point in Blender (x, y, z) maps to (x, z, −y) in glTF.</p>
+<h3>Use in your work</h3><p>You may use the artwork in finished personal and commercial projects. Do not resell standalone assets or share the source artwork. The <a href="ART-LICENCE.txt">art licence</a> applies to the original models and your mixes. Software uses <a href="Add-on/GPL-3.0-or-later.txt">GPL-3.0-or-later</a> separately. Keep that licence with software copies. See the full texts for details.</p></div></div>
+</section>
+<section id="cast"><p class="cap">07 &nbsp; / &nbsp; PEOPLE AND PROPS</p><h2>Who is in your scene?</h2>
+<p>Each board shows ten working moments. Select a portrait below to enlarge it. Use the three-digit number to find the same person, equipment and actions across the library.</p>
+<div class="boards">%BOARDS%</div>
+<div class="filters"><input id="search" type="search" aria-label="Search the cast" placeholder="Name, occupation, prop or moment"><select id="team" aria-label="Choose a team"><option value="">All teams</option>%OPTIONS%</select>
+<select id="grip" aria-label="Choose a grip"><option value="">All grips</option><option value="A">One palm</option><option value="B">Both palms</option><option value="C">Upright grip</option><option value="D">Carry handle</option></select>
+<button id="clear">Clear</button><output id="count" aria-live="polite">100 roles</output></div>
+<p id="empty" hidden>Nothing matched. Try the name of a tool or clear the filters.</p>
+<noscript>The complete list is below. Enable JavaScript to filter it.</noscript>
+<div class="cards">%ROLES%</div>
+</section>
+</main>
+<footer class="wrap"><b>Pajama Miniatures</b><a href="#start">Back to the start ↑</a></footer>
+<script>%SCRIPT%</script>
+</body></html>

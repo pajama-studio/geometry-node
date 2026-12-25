@@ -1,0 +1,141 @@
+<main>
+<section class="hero">
+<div><div class="eyebrow">Lakeside Cycle Works &nbsp; / &nbsp; No. 006</div>
+<h1>Open the<br>bike shop</h1>
+<p>Start with a nine-metre corner of the workshop yard. Mae tries out the bell while Otis puts a ratchet on the rear axle. The bay behind them has room for your next bike.</p>
+<div class="actions"><a class="pill" href="Scenes/Open-Bay.blend">Open Bay · Blender ↗</a><a class="outline" href="GLB/Open-Bay.glb" download>Get the GLB ↓</a></div>
+<p class="micro">Extract the whole folder first. All six scenes work without the add-on. If a link downloads a file, open that copy in your 3D application.</p></div>
+<figure><img src="Guide/Bell-front.jpg" alt="Otis seated beside a yellow bike and Mae trying the brass bell"></figure>
+</section>
+<div class="stats"><div><b>6 cycles</b><span>Town, touring, cargo and road</span></div>
+<div><b>80 modules</b><span>Individual GLB files and previews</span></div>
+<div><b>4 shops</b><span>Furnished ground floors</span></div>
+<div><b>2 blocks</b><span>45 × 45 m on a 3 m grid</span></div></div>
+<nav aria-label="Chapters" class="chapters"><a href="#scenes">Scenes</a><a href="#studio">Design a bike</a><a href="#addon">Blender controls</a><a href="#parts">Take a part</a><a href="#service">The service lift</a><a href="#rooms">Interiors</a><a href="#streets">Streets</a><a href="#files">Files and rights</a></nav>
+<section class="chapter" id="scenes">
+<div class="kicker">01 &nbsp; / &nbsp; Start at your scale</div><h2>Six ways into the scene</h2>
+<p class="lead">Each scene has an editable Blender file, a binary glTF copy and a placement table. Metres are full size. The miniature look comes from the proportions, lighting and materials.</p>
+<div class="start-list">%%SCENES%%</div>
+</section>
+<section class="chapter split" id="studio">
+<div><div class="kicker">02 &nbsp; / &nbsp; Cycle Studio</div><h2>Make a delivery bike</h2>
+<ol><li>Open <a href="Cycle-Studio.html">Cycle Studio</a> in a desktop browser. Choose <b>Deckhand</b> to start with a small front wheel and a long cargo bed.</li>
+<li>Choose <b>Covered box</b>, try the <b>Harbour green</b> enamel and switch off the centre stand for a moving shot.</li>
+<li>Drag to orbit. Select <b>Drive</b> for the chain side or <b>Reverse</b> to inspect the brake side. <b>Fit</b> returns to the studio angle.</li>
+<li>Select <b>Download GLB</b>. Use <b>Open build</b> later to restore the settings from a GLB saved here. Each frame accepts only its listed cargo options.</li></ol>
+<aside class="note">Open build reads the original settings from Cycle Studio files. It cannot reconstruct mesh edits. Choose another frame to recall that frame’s stock setup. Undo and Redo keep up to 50 changes while this page stays open.</aside>
+<div class="actions"><a class="pill" href="Cycle-Studio.html">Build a cycle ↗</a><a href="Library.html#Deckhand">Find Deckhand</a></div>
+</div>
+<div><figure><a href="Cycle-Studio.html"><img src="Guide/Studio.jpg" alt="Cycle Studio with the Deckhand cargo bike and paint controls"></a><figcaption>The 3D preview uses WebGL 2. A browser with JavaScript can still export a file if the preview is unavailable.</figcaption></figure>
+<figure style="margin-top:20px"><img src="Guide/Haul.jpg" alt="One cargo frame shown as a flatbed, with an open box and with a cover"><figcaption>Flatbed, open box and covered box on the same frame. The crate lifts off as a mesh layer.</figcaption></figure>
+</div></section>
+<section class="chapter" id="addon">
+<div class="kicker">03 &nbsp; / &nbsp; Optional Blender add-on</div><h2>Change the fit</h2>
+<div class="split"><div>
+<h3>Install and add</h3>
+<ol><li>In Blender 5.0, open <b>Edit → Preferences → Add-ons</b>. Open the drop-down menu and choose <b>Install from Disk</b>. Select <code>Add-on/wheelhouse.py</code> from the extracted folder. Enable <b>Wheelhouse | Cycle Builder</b>.</li>
+<li>In Object Mode, move the 3D cursor to the rear tyre contact point. Press <kbd>N</kbd> in the 3D View and open <b>Wheelhouse</b>.</li>
+<li>Choose a frame. Set cargo, paint and dimensions, then click <b>Add at Cursor</b>. A new bike points along local +X. The circular arrow resets that frame’s preset.</li></ol>
+<h3>Refit an existing bike</h3>
+<p>Open <a href="Scenes/Fleet.blend">Fleet</a> or import a GLB from Cycle Studio with its custom properties. Select a cycle part, press <b>Read Selected Cycle</b>, change a setting and press <b>Rebuild Selected Cycle</b>. The root keeps its transform.</p>
+<aside class="note"><b>Save a copy before rebuilding.</b> This replaces the generated mesh layers and discards edits to them. Park personal objects directly under the root. The control expects a local object in one collection, with no nested children or animation on generated layers. A collection instance must be made real first.</aside>
+</div>
+<div><figure><img src="Guide/Refit.jpg" alt="Side views of a small bare Day Bell, the stock yellow bike and a longer plum bike with panniers"><figcaption>Day Bell at the low, stock and high settings. All three use one camera and identical lighting.</figcaption></figure>
+<h3>Adjustment range</h3>
+<div class="table-scroll"><table><thead><tr><th>Control</th><th>Low</th><th>Stock</th><th>High</th></tr></thead><tbody>
+<tr><td>Front reach</td><td>−48 mm</td><td>0</td><td>+80 mm</td></tr>
+<tr><td>Handlebar lift</td><td>−50 mm</td><td>0</td><td>+72 mm</td></tr>
+<tr><td>Seat lift</td><td>−60 mm</td><td>0</td><td>+67 mm</td></tr>
+<tr><td>Wheel scale</td><td>0.94</td><td>1.00</td><td>1.05</td></tr></tbody></table></div>
+<p class="micro">Reach changes the distance between the axles. Wheel scale changes the outside diameters. The frame, fork, stays, guards and cargo supports follow the fit. Recheck any external dock, rider or trailer after a change.</p></div></div>
+<h3 style="margin-top:30px">Stock dimensions and fittings</h3>
+<div class="table-scroll"><table><thead><tr><th>Frame</th><th>Wheelbase</th><th>Rear / front diameter</th><th>Cargo choices</th></tr></thead><tbody>%%FRAMES%%</tbody></table></div>
+<p class="micro">Every frame offers eight paint colours and switches for mudguards, centre stand and bell. Front and rear wheels and the crankset turn around their own local Y axes in Blender. The pedals follow the crank. The chain, cables, steering link and folding hinge are static details. This is a design tool for miniature scenes.</p>
+</section>
+<section class="chapter split" id="parts">
+<div><div class="kicker">04 &nbsp; / &nbsp; Module library</div><h2>Take one part</h2>
+<p>The <a href="Library.html">catalogue</a> lists every model’s size, root, triangle count and GLB. A second row of the same shop or bicycle reuses the same mesh data in the native layouts.</p>
+<h3>Append a collection</h3>
+<ol><li>Choose <b>File → Append</b>. Open <code>Scenes/Modules.blend</code>, then <b>Collection</b>.</li><li>Pick <code>WH | Cycle-Works</code> or any other name beginning <code>WH |</code>. Append the local collection. Its parent Empty starts at the origin.</li>
+<li>Select the root in the Outliner to move the complete item. Use the <b>Item</b> panel for precise transforms. The triangle beside the root reveals its mesh children.</li></ol>
+<p>For drag and drop, open <a href="Scenes/Modules.blend">Modules.blend</a> and choose <b>Current File</b> in the Asset Browser. Each collection has a preview. Make mesh data single-user before editing only one repeated copy.</p>
+<div class="actions"><a class="pill" href="Library.html">Browse 80 parts ↗</a><a href="Plans/Catalogue.csv">Size table</a></div></div>
+<div><figure><img src="Guide/Breakdown.jpg" alt="Exploded Deckhand cargo bike with the wheels, drivetrain and crate pulled apart"><figcaption>Deckhand with its mesh layers separated for inspection. These layers belong to one of the six models.</figcaption></figure>
+<h3>Park a bike</h3>
+<p>Set a <b>Front-dock</b> root to (0, 0, 0). For the centre slot, rotate a stock Day Bell +90° around Z and place its root at (0, −1.128, 0) m. Its front tyre now lands on the dock origin. For the outer slots, use X = −0.916 or +0.916 m. Subtract the actual wheelbase from the dock’s Y position if you change frames.</p>
+<p>Add the <b>Cycle-shelter</b> at (−1.5, −1.986, 0) m for a single bay. The full-size Deckhand is best parked in an open space.</p>
+<h3>Hitch the trailer</h3>
+<p>For a stock Day Bell at the origin, place <b>Delivery-trailer</b> at (−1.043, 0, 0) m without rotating it. The drawbar meets the rear hub on the brake side. The prop foot is down. See <a href="Plans/Fleet.csv">Fleet positions</a> for a complete example.</p></div>
+</section>
+
+<section class="chapter" id="service">
+<div class="kicker">05 &nbsp; / &nbsp; Workshop</div><h2>Keep the hands on the job</h2>
+<div class="split"><div>
+<figure><img src="Guide/Service-1.jpg" alt="The two figures, stool, repair stand and cycle on their mat">
+<figcaption>First Ring uses seven roots for the mat and the service group. Move them together to preserve the contacts.</figcaption></figure>
+<div class="double" style="margin-top:15px"><img src="Guide/Detail-Press.jpg" alt="Mae touching the red lever with her index finger"><img src="Guide/Detail-Axle-under.jpg" alt="Otis holding the socket handle at the rear hub"></div>
+</div><div><h3>Move the whole repair</h3>
+<p>In <a href="Scenes/First-Ring.blend">First Ring</a>, select the root Empties for <b>Repair-mat, Service-Bell, Post-stand, Shop-stool, Socket-ratchet, Mae</b> and <b>Otis</b>. These are IDs 5–11 in <a href="Plans/First-Ring.csv">the plan</a>. Parent them to a new Empty using Keep Transform, then move the new parent.</p>
+<p>The mat is 3 × 2.04 m. Its top is at 0.024 m. The service cycle’s root is 0.239 m above that. The socket centre sits 0.115 m toward −Y and 0.350 m up from the cycle root. The lift clamps the seatpost. Otis and the stool share a root position.</p>
+<p>Service Bell is a worn copy of Day Bell with no centre stand. It is included in the assembled scenes. Keep it in place for this pose. A regenerated frame may move the mudguard, tool and bell away from the hands.</p>
+<h3>Set up the truing jig</h3>
+<p>Place a <b>Beech-bench</b>. Put the <b>Truing-jig</b> on the top at Z = 0.914 m. Give <b>Service-wheel</b> the same X, Y and yaw as the jig, with Z = 1.025 m. Its axle fits between the two fork ends. Use the wheel mesh pivot to turn it.</p>
+<aside class="note">Both characters are fixed poses. The Blender hand meshes have named selection groups for the palm, forearm, nails and five digits. There are no bones, clips or grip constraints. The GLBs carry the posed surfaces.</aside></div>
+</div></section>
+<section class="chapter" id="rooms">
+<div class="kicker">06 &nbsp; / &nbsp; Buildings</div><h2>Lift off the roofs</h2>
+<div class="split"><div>
+<p>Each shop has a floor, four walls, framed glazing, a furnished ground floor, an open public entrance and a closed rear door. The ground-floor surface is 0.094 m above the pavement. Doors are fixed in their pictured positions. The clock tower and roof monitors are architectural features.</p>
+<h3>See the floor plan</h3>
+<p>In a native scene, switch off <code>84 | Roofs and pendants</code> in the Outliner. Hide <code>85 | Furniture</code> to clear the fitted rooms. For a final render, also disable the camera icon for each hidden collection or exclude it from the View Layer.</p>
+<p>In a single appended building or GLB, hide the mesh children starting with <code>Roof ·</code> or <code>Room ·</code>. The main glazing and door glazing have their own layers. A shelter is open at the sides.</p>
+<figure><img src="Guide/Open-Bay-room.jpg" alt="The repair shop opened from above, showing the interior workspace"></figure>
+</div>
+<div><div class="double">
+<figure><img src="Guide/Cycle-Works-Open.jpg" alt="Cycle Works workbench, jig, tyre bins and parts shelves"><figcaption><b>Cycle Works · 9 × 6 m</b><br>Roller bay, wheel jig and workbench.</figcaption></figure>
+<figure><img src="Guide/Ferry-Hire-Open.jpg" alt="Ferry Hire counter, key tags and helmet rack"><figcaption><b>Ferry Hire · 6 × 6 m</b><br>Keys, helmets and a hire counter.</figcaption></figure>
+<figure><img src="Guide/Colour-Lab-Open.jpg" alt="Colour Lab bench, frame rail, swatches and paint cart"><figcaption><b>Colour Lab · 6 × 6 m</b><br>Paint cart, swatches and drying rail.</figcaption></figure>
+<figure><img src="Guide/Route-Club-Open.jpg" alt="Tea tables and map library inside the Route Club"><figcaption><b>Route Club · 6 × 6 m</b><br>Map library and tea tables.</figcaption></figure>
+</div><h3>Place a building</h3>
+<p>Use the front left corner of its plot, with the street side facing −Y. Roof edges and entrance ramps sit inside the stated plot. Keep the building root at pavement Z = 0. To turn a 9 × 6 m plot through +90° and keep its southwest corner at (0, 0), place the root at (6, 0, 0) m. The footprint becomes 6 × 9 m.</p>
+</div></div></section>
+<section class="chapter" id="streets">
+<div class="kicker">07 &nbsp; / &nbsp; 3 m construction grid</div><h2>Change the route</h2>
+<div class="double"><figure><a href="Plans.html#Test-Loop"><img src="Guide/Map-Test-Loop.jpg" alt="Top view of the practice track, four shops and road ring"></a><figcaption><b>Test Loop</b> · 294 placements · <a href="Plans.html#Test-Loop">Inspect the map</a></figcaption></figure>
+<figure><a href="Plans.html#Hire-Row"><img src="Guide/Map-Hire-Row.jpg" alt="Top view of the through-cycle lane, shelters and shops"></a><figcaption><b>Hire Row</b> · 322 placements · <a href="Plans.html#Hire-Row">Inspect the map</a></figcaption></figure></div>
+<div class="split" style="margin-top:24px"><div><h3>Lay the block</h3>
+<p>Both scenes cover X and Y from −9 to 36 m. The inner court runs from 0 to 27 m. A 3 m pavement surrounds it, followed by a 6 m road. Each corner takes one 6 × 6 m junction and one 3 × 3 m corner pavement. Use <b>Road-3x6</b> across X, or turn it +90° for a north–south street.</p>
+<p>All ground roots sit at Z = 0. The asphalt is 0.132 m below this datum. The main lane tops sit at +0.008 m, and the south and north kerb ramps taper down to street level. Continue a lane with a 3 m straight, keeping the stripes on top. Put the stencil root at +0.008 m.</p>
+<h3>Build a 15 × 9 m loop</h3>
+<ol><li>Place five by three court tiles on the grid, starting at the origin.</li><li>Place <b>Loop-end</b> at (0, 0, 0) m. Add <b>Loop-pair</b> at (6, 0, 0) m.</li><li>Turn the second <b>Loop-end</b> by 180° around Z. Its root goes at (15, 9, 0) m. The open sides meet the two straight strips.</li><li>Add a pair every 3 m to lengthen both sides together. Shift the far end by the same distance. Zero pairs make a 12 × 9 m ring. Four pairs make a 24 × 9 m loop.</li></ol>
+</div><div><h3>Join a previously built town</h3>
+<p>Both new blocks work on their own. Quayside and Market Day are separate products. For the same 3 m datum as their original block scenes, keep the west block in place.</p>
+<ol><li>Open the west block in Blender and save a separate working copy.</li>
+<li>Choose <b>File → Append</b>. Open <code>Scenes/Test-Loop.blend</code> or <code>Scenes/Hire-Row.blend</code> in this kit, then <b>Collection → JOIN | Wheelhouse east</b>.</li>
+<li>The collection is already shifted +39 m along X. It omits the two west junctions and eleven west street strips. Keep the west block’s street. The combined footprint is 84 × 45 m.</li></ol>
+<p><b>Manual GLB assembly</b> uses the same offsets. In the incoming Wheelhouse scene remove root IDs 82, 148 and 150–160 with all their children. Move the remaining roots together +39 m along X. Preserve the original scene origins and unit scale. A plain 45 m offset leaves two parallel road strips.</p>
+<aside class="note">Use the 39 m spacing only when sharing one road. The append shortcut works for one new block immediately east of an origin-aligned west block. Recheck any filled corners when building a larger grid. A through-lane across a kerb needs a ramp at each end.</aside>
+<div class="actions"><a class="pill" href="Plans.html">Pick on the plan ↗</a><a href="Plans/Test-Loop.csv">Test Loop CSV</a></div>
+</div></div></section>
+<section class="chapter" id="files">
+<div class="kicker">08 &nbsp; / &nbsp; Delivery</div><h2>Files, compatibility and rights</h2>
+<div class="split"><div>
+<div class="table-scroll"><table><thead><tr><th>Path</th><th>Contents</th></tr></thead><tbody>
+<tr><td>Scenes/</td><td>Six editable Blender scenes with cameras, lights and a backdrop.</td></tr>
+<tr><td>GLB/</td><td>Six scene GLBs. Selectable roots and material groups.</td></tr>
+<tr><td>GLB/Parts/</td><td>80 local-origin GLBs in nine categories.</td></tr>
+<tr><td>Plans/</td><td>Six placement CSVs plus a <a href="Plans/Catalogue.csv">module index</a>. Actual bounds, plot sizes and scene transforms are listed separately.</td></tr>
+<tr><td>Add-on/</td><td>Optional <a href="Add-on/wheelhouse.py">wheelhouse.py</a> and its <a href="Add-on/GPL-3.0-or-later.txt">GPL licence</a>.</td></tr>
+<tr><td>Guide/</td><td>Local illustrations, catalogue previews and page styles. Keep this folder with the four HTML pages.</td></tr>
+<tr><td><a href="FILES.csv">FILES.csv</a></td><td>All other files, sizes in bytes and SHA-256 hashes.</td></tr>
+</tbody></table></div>
+<p class="micro">Tested with Blender 5.0.1 and desktop Chrome 159 on macOS. The HTML tools run from local files. Drawing a 3D preview requires WebGL 2. For a browser that blocks local scripts, use the Blender or GLB files directly.</p>
+</div>
+<div><h3>Interchange</h3>
+<p>The GLBs use glTF 2.0 in metres with Y up. The placement tables use Blender’s Z-up space. For a direct glTF import, the same position is (X, Z, −Y) and Blender yaw maps to rotation about +Y. Keep custom properties when possible.</p>
+<p>The native files include the full procedural material finish and a <code>90 | Studio</code> collection. Hide it when placing a scene in another project. GLBs use base colours, metallic and roughness values, alpha and optional clearcoat or emissive strength. Lighting, camera, backdrop and procedural grain stay in the Blender files. Window appearance depends on alpha handling in your viewer.</p>
+<p>These are static scene assets. The pack has no rig, collision meshes, UV texture atlas, gameplay logic or engine-specific project. The two dense layouts contain about 1.33 and 1.48 million placed triangles. Use individual modules for a lighter scene.</p>
+<h3>Use in finished work</h3>
+<p>You can use the art in personal and commercial finished projects, including games, renders and animation. Do not resell the assets separately or distribute the source files. See the <a href="ART-LICENCE.txt">art licence</a>. The optional add-on uses <a href="Add-on/GPL-3.0-or-later.txt">GPL-3.0-or-later</a>. The <a href="STUDIO-SOFTWARE.txt">local interface code</a> has separate MIT terms.</p></div></div>
+</section>
+</main>

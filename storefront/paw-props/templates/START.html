@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' file:; script-src 'unsafe-inline'; font-src data:; img-src 'self' file: data:">
+<title>Paw Island · Animated Cat Props</title>
+<style>__PAJAMA__
+__STYLE__</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="START.html">__MARK__Pajama Miniatures</a>
+  <div class="links"><a href="index.json">File index</a><a class="inkLink" href="GUIDE.html">Quick guide <span aria-hidden="true">↗</span></a></div>
+</header>
+<main>
+  <section class="intro">
+    <div class="copy">
+      <p class="eyebrow">100 ANIMATED CAT PROPS &nbsp; / &nbsp; 10 THEMES</p>
+      <h1>Paw Island<span>.</span></h1>
+      <p class="lede">A hundred little mechanisms for curious paws. Open a prop to find its motion, controls and editable model.</p>
+    </div>
+    <div class="picks">
+      <a href="#097" aria-label="Open Fish Crane"><img src="Preview/097-HarbourCrane.jpg" alt="Fish basket hanging from a working dockside crane"><b>097</b></a>
+      <a href="#042" aria-label="Open Scallop Nest"><img src="Preview/042-ShellPod.jpg" alt="Shell-shaped nest with a folding hood"><b>042</b></a>
+      <a href="#098" aria-label="Open Cat Carousel"><img src="Preview/098-Carousel.jpg" alt="Striped carousel with two fish seats"><b>098</b></a>
+    </div>
+  </section>
+  <noscript><p>Enable local JavaScript to filter and inspect the props. You can also open the <a href="GUIDE.html">guide</a> or <a href="CONTACT.html">illustrated index</a>.</p></noscript>
+  <div class="rule"></div>
+  <section class="bar" aria-label="Catalogue filters">
+    <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 15 L22 22" stroke="currentColor" stroke-width="2.5"/></svg><input id="query" aria-label="Search props" type="search" placeholder="Find a prop, action or ID" autocomplete="off"></label>
+    <select id="group" aria-label="Theme"><option value="">All 10 themes</option></select>
+    <button class="rope" id="rope" type="button" aria-pressed="false">Rope sockets <span>11</span></button>
+    <div class="switch" role="group" aria-label="Image view"><button type="button" id="face" aria-pressed="true">Front</button><button type="button" id="rear" aria-pressed="false">Lite back</button></div>
+  </section>
+  <div class="status"><strong id="amount" aria-live="polite"></strong><button id="reset" hidden type="button">Clear filters</button><a href="CONTACT.html">Print sheets ↗</a></div>
+  <div id="models"></div>
+  <div id="empty" hidden><p>No matches. Try “fish”, “bell” or “097”.</p><button class="primary" type="button">Show all props</button></div>
+</main>
+<footer><a href="GUIDE.html">Assembly guide</a><a href="Guide/Lines.json">Rope map</a><a href="Guide/Anchors.json">Anchors</a><a href="Library/Paw-Island.blend" download>Blender library</a><a href="Generator/README.md">Rebuild</a><a href="SOURCES.txt">Sources</a><a href="#top">Back to top ↑</a></footer>
+<dialog id="inspector" aria-labelledby="title">
+ <div class="bar2"><div class="pager">
+   <button type="button" id="prev" aria-label="Previous model">←</button>
+   <strong id="clipNo"></strong>
+   <button type="button" id="next" aria-label="Next model">→</button>
+  </div><a href="GUIDE.html#manual">How to pose</a><button type="button" id="close" autofocus aria-label="Close"><span aria-hidden="true">×</span></button>
+ </div>
+ <div id="detail"></div>
+</dialog>
+<script id="data" type="application/json">__STOCK__</script>
+<script>__JS__</script>
+</body></html>

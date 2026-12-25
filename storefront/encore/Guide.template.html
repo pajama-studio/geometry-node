@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file:; media-src 'self' file:; script-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>One More Turn · A miniature acting study</title>
+<style>
+:root{color-scheme:light;--ink:#153e36;--rust:#9b3e28;--pale:#faf6eb;--quiet:#4d6459;--line:#c8c9b7;--gold:#ffc568}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--pale);color:var(--ink);margin:0;font:16px/1.55 "Avenir Next",Avenir,system-ui,sans-serif}
+body>div,body>footer{width:min(92%,1390px);margin:auto}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:"Iowan Old Style",Palatino,Georgia,serif;letter-spacing:-.045em;font-weight:600;text-wrap:balance;line-height:1.05}
+h1{font-size:clamp(3.1rem,6.6vw,7rem)}h2{font-size:clamp(2rem,3.45vw,4rem);margin:.32em 0 .6em}h3{font-size:1.75rem;margin:.3em 0 .45em}p{max-width:68ch}
+a{color:inherit;text-underline-offset:.27em;text-decoration-thickness:1px}a:hover{color:var(--rust)}a:focus-visible,button:focus-visible,select:focus-visible,video:focus-visible{outline:3px solid #1e7776;outline-offset:3px}
+mark{background:transparent;color:var(--rust)}b,strong{font-weight:650}
+small,.tag,legend,nav,figcaption,dt{font-size:.78rem;line-height:1.5;font-weight:650;letter-spacing:.115em;text-transform:uppercase}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:1.45rem 0;border-bottom:1px solid var(--ink)}
+nav>div{display:flex;align-items:center;gap:.8rem}nav svg{width:43px;height:43px;flex-shrink:0}nav a{text-decoration:none}nav a+a{margin-left:.65rem}
+header{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;align-items:end;padding:3rem 0 2.2rem}
+header h1{margin:.13em 0 0}header p{font-size:clamp(1rem,1.37vw,1.3rem);padding-bottom:.15em}
+.tag{color:var(--rust)}section{margin:4.5rem 0;padding-top:2.1rem;border-top:1px solid var(--ink)}section#screen{border:0;padding:0;margin:0}
+[hidden]{display:none!important}.stage{background:#14372f;display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,27%);align-items:center}
+video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#102923;object-fit:contain}
+.takes{padding:clamp(16px,2vw,36px);color:var(--pale)}
+.takes h2{color:var(--gold);font-size:clamp(1.8rem,2.4vw,3rem);letter-spacing:-.037em;margin:.08em 0 .38em}.takes p{font-size:.93rem;margin:1em 0}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:.75rem}
+button,select,.action{background:none;color:inherit;font:inherit;border:1px solid currentColor;border-radius:4px;padding:.62em .67em;line-height:1.35;cursor:pointer;min-height:44px}
+select{color:var(--ink);background:var(--pale);min-width:5.5em}button:hover,.action:hover{background:#f7d08a;color:var(--ink);border-color:var(--ink)}
+button[aria-pressed="true"]{color:var(--ink);background:var(--gold);border-color:var(--gold);font-weight:700}.status{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:.94em 0 .52em;font-size:.88rem}
+#frame{font-variant-numeric:tabular-nums;color:var(--gold);white-space:nowrap}.control{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:.9rem}
+.controls-label{font-size:.83rem}.control button{flex:1}.control button:first-of-type,.control button:nth-of-type(2){font-size:1rem;min-width:43px;padding:.45em}
+.cues{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin-top:.9rem}
+.cues button{text-align:left;display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:baseline;border-color:var(--line);font-size:.96rem}
+.cues b{font-variant-numeric:tabular-nums;color:var(--rust);font-size:.86em}.note{font-size:.91rem;color:var(--quiet);margin-top:1.1em}
+.filmfiles{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:1rem}
+.filmfiles a+a{margin-left:.9rem}.two,.three{display:grid;gap:clamp(1.2rem,3vw,3rem);grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.start{max-width:56ch;font-size:1.1rem;margin-bottom:1.5rem}
+figure img{width:100%;height:auto;display:block;border-radius:3px}figcaption{font-size:.73rem;color:var(--quiet);padding-top:.7em}
+.block{display:flex;flex-direction:column;gap:.8rem;align-items:flex-start}.block h3{margin:0}
+.action{display:inline-block;text-decoration:none;background:var(--ink);color:var(--pale);padding:.73em 1.04em;font-weight:600}
+.list{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.spread{margin-top:2rem}.three p{font-size:.95rem}.three h3{margin-top:1rem}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.files{width:100%;border-collapse:collapse;margin-top:1.5rem;line-height:1.55}.files td,.files th{border-top:1px solid var(--line);padding:1rem .65rem 1rem 0;text-align:left;vertical-align:top}
+.files th{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;font-weight:700}.files td:first-child{font-weight:650;min-width:19%}.files td:last-child{font-variant-numeric:tabular-nums;min-width:28%}.files td:nth-child(2){width:19%}
+.notes li{padding:.38em 0}.notes{padding-left:1.18rem;margin:.5em 0}footer{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:1em;justify-content:space-between;padding:1.8rem 0 3rem}
+@media(max-width:1160px){.stage{grid-template-columns:1fr}.takes{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding:1.5rem}.takes p{margin:.45em 0}.cues{grid-template-columns:repeat(3,1fr)}.keys{margin-top:0}}
+@media(max-width:800px){header,.two,.gallery,.three{grid-template-columns:1fr}nav{gap:.8rem;flex-wrap:wrap}nav>div{gap:.7rem}nav a+a{margin:0}.three article{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:center}.three h3{margin-top:.1rem}.takes{grid-template-columns:1fr;gap:.75rem}.cues{grid-template-columns:1fr 1fr}.files th{display:none}.files,.files tbody,.files td,.files tr{width:100%!important;display:block}.files tr{padding:.78rem 0;border-top:1px solid var(--line)}.files td{padding:.15rem 0;border:none}.files td:nth-child(2){color:var(--rust);font-size:.85rem}.files td:last-child{color:var(--quiet);font-size:.91rem}.files td:last-child:before{content:"Position   ";font-weight:600}.filmfiles a+a{margin:0}.filmfiles>div{display:flex;gap:.9rem;flex-wrap:wrap}header{padding:2rem 0 1.6rem;gap:1.26rem}section{margin:3.4rem 0}}
+@media(max-width:580px){.three article{display:block}.three h3{margin-top:.5rem}.takes{padding:1.1rem}.cues button{gap:4px;display:block;min-height:54px;font-size:.9rem}.cues b{display:block}.status{font-size:.8rem}.control{gap:5px}.action{padding:.65rem .73rem;font-size:.95rem}.filmfiles{font-size:.88rem}.tag,nav{font-size:.72rem}nav>div{max-width:100%;flex-wrap:wrap;gap:.58rem}h1{font-size:clamp(2.9rem,12.8vw,4.2rem)}.control select{font-size:.88rem}.status{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="top">
+<nav aria-label="Chapter links"><div>
+<svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="23" fill="#153e36"/><g fill="none" stroke="#ffe9b7" stroke-width="2.3"><circle cx="25" cy="25" r="15"/><path d="M10 25h30M25 10v30M14 14l22 22M14 36l22-22"/></g><circle cx="25" cy="25" r="6" fill="#d55c3c"/></svg>
+<span>Pajama Miniatures</span></div><div><a href="#screen">Watch</a><a href="#edit">Edit</a><a href="#parts">Rebuild</a><a href="#sound">Sound</a><a href="#use">Use</a></div></nav>
+<header>
+<div><div class="tag">Town at Work &nbsp; / &nbsp; Acting study</div><h1>One More Turn</h1></div>
+<p>Mabel steadies a tray of blocks. Sam watches Biscuit spin the paddle wheel, then tries the same move with a boot.</p>
+</header>
+<main>
+<section id="screen" aria-label="Film and performance controls">
+<div class="stage">
+<video controls playsinline loop preload="metadata" id="player" width="1920" height="1080" poster="Stills/Boot.jpg" src="Film/One-More-Turn.mp4" aria-label="Short film with camera cuts">Open the MP4 links below.</video>
+<div class="takes">
+<div><small>9 seconds · 24 fps</small><h2>A little copycat</h2>
+<p>Watch the paw, then check the boot. Switch views to catch the reaction that happens outside the close-up.</p></div>
+<div data-js hidden><div class="keys" role="group" aria-label="Camera">
+<button type="button" data-angle="edit" aria-pressed="true">Film cut</button>
+<button type="button" data-angle="wide" aria-pressed="false">Wide view</button></div>
+<div class="status"><span id="screen-status">The landing</span><span id="frame">001 / 216</span></div>
+<div class="control">
+<button id="back" aria-label="Previous frame" title="Previous frame">−1</button>
+<button id="forward" aria-label="Next frame" title="Next frame">+1</button>
+<button id="again">Replay</button>
+<select id="rate" aria-label="Playback speed"><option value="1">1×</option><option value="0.5">½×</option><option value="0.25">¼×</option></select>
+</div></div></div>
+</div>
+<div data-js hidden class="cues" role="group" aria-label="Pause on a story beat">
+<button data-frame="19" aria-label="Ears first"><b>019</b> Ears first</button>
+<button data-frame="43" aria-label="First spin"><b>043</b> First spin</button>
+<button data-frame="57" aria-label="Save the blocks"><b>057</b> Save the blocks</button>
+<button data-frame="85" aria-label="Did you see that?"><b>085</b> Did you see that?</button>
+<button data-frame="106" aria-label="A small pause"><b>106</b> A small pause</button>
+<button data-frame="122" aria-label="Another push"><b>122</b> Another push</button>
+<button data-frame="145" aria-label="One boot"><b>145</b> One boot</button>
+<button data-frame="159" aria-label="Caught"><b>159</b> Caught</button>
+<button data-frame="178" aria-label="Across the boat"><b>178</b> Across the boat</button>
+<button data-frame="191" aria-label="Last turn"><b>191</b> Last turn</button>
+</div>
+<p class="note" hidden id="fallback">If the movie does not play here, open either MP4 below in your video player.</p>
+<div class="filmfiles"><span>Each cue pauses at a frame. Both films have sound, with no dialogue.</span><div><a href="Film/One-More-Turn.mp4">Open film</a><a href="Film/The-Landing.mp4">Open wide view</a></div></div>
+</section>
+<section id="edit">
+<div class="tag">01 &nbsp; / &nbsp; Native scene</div>
+<h2>Change the performance</h2>
+<div class="two">
+<div class="block">
+<p class="start">Extract the whole folder. Open <b>One-More-Turn.blend</b> in Blender 5.0.1 and press Space. You need no plug-in or other character pack.</p>
+<p>Use the scene menu at the top right. <b>01 | The Landing</b> holds one wide shot. <b>02 | One More Turn</b> switches between five cameras. Both scenes share the same three rigs and models. Edit a pose once to change both views.</p>
+<p>The timeline plays frames 1–216. Frame 217 returns to the starting pose. The last wheel key is two revolutions from the first. The blend contains no audio track.</p>
+<div class="list"><a class="action" href="One-More-Turn.blend" download>Blender scene</a><a href="Pose-notes.txt">Pose notes</a></div>
+</div>
+<figure><a href="Stills/Glance.jpg"><img src="Stills/Glance.jpg" width="1440" height="810" alt="Mabel looks over the blocks and catches Sam joining in."></a><figcaption>Frame 159 &nbsp; / &nbsp; A shared look</figcaption></figure>
+</div>
+<div class="three spread">
+<article><figure><img src="Stills/Tray.jpg" width="1440" height="810" alt="Mabel checks a tray while Sam looks down."></figure><div><h3>Keep a tray level</h3><p>In Pose Mode, enable Bones in Overlays. Mabel and Sam each have 57 deform joints and 11 additional controls. Both arms use IK. Move <b>Carry</b> to guide both wrists and the load together. Their expressions are fixed.</p></div></article>
+<article><figure><img src="Stills/Touch.jpg" width="1440" height="810" alt="Biscuit touches the dark rim of the paddle wheel."></figure><div><h3>Touch the rim</h3><p>Biscuit has a separate 25-bone seated rig. Try <b>Look</b>, an ear or a blink. The reach and wheel are keyed together at frames 40–45 and 122–125. Keep the last Reach joint and Mitten together. There is no live contact solver.</p></div></article>
+<article><figure><img src="Stills/Step.jpg" width="1440" height="810" alt="Sam balances on one boot behind the boat."></figure><div><h3>Shift the weight</h3><p>Start near frame 145. Keep the supporting foot in place. Use <b>Hips</b> to move the weight, <b>Foot.IK.R</b> to adjust the raised boot and <b>Knee.pole.R</b> to steer the bend. Check the boot at landing after any change.</p></div></article>
+</div>
+</section>
+<section id="parts">
+<div class="tag">02 &nbsp; / &nbsp; Portable scene</div>
+<h2>Take just the pieces you need</h2>
+<div class="two">
+<div><p class="start">Open the assembled GLB for the complete animation. Or import the five individual pieces and play their clips from time zero at the same speed.</p>
+<div class="list"><a class="action" href="GLB/One-More-Turn.glb" download>Assembled GLB</a><a href="Positions.csv">Position table</a></div></div>
+<div><p>All positions below are in metres, in Blender’s Z-up axes. After importing a piece into an empty scene, set its top-level object's location to the listed values and turn it around world Z. Leave its imported scale in place. A common shift for the cat and boat preserves the two contacts.</p></div>
+</div>
+<table class="files">
+<thead><tr><th>Individual file</th><th>Rig</th><th>Take</th><th>Blender X, Y, Z &nbsp; / &nbsp; Z turn</th></tr></thead><tbody>
+__TABLE__
+</tbody></table>
+<p class="note">The GLBs contain base materials, skinned joints and sampled motion for moving parts. In a glTF viewer, +Y is up. Positions.csv includes the matching glTF coordinates. Lighting, cameras, procedural surface texture, control bones and sound stay separate. Your viewer must support multiple skins and animation for the complete scene. The independent models are intended for direct use, outside the original fitting room.</p>
+</section>
+<section id="sound">
+<div class="tag">03 &nbsp; / &nbsp; Sound</div>
+<h2>Listen for the second tap</h2>
+<div class="two">
+<div><p>Layer the three stems from the start of the shot, or use the finished mix by itself. Each stereo WAV lasts exactly nine seconds at 48 kHz. In a 24 fps video timeline, place its start at frame 1.</p>
+<div class="list"><a class="action" href="Sound/One-More-Turn.wav">Open stereo mix</a></div></div>
+<div><p><b>Stems</b></p><ul class="notes"><li><a href="Sound/Cove.wav">Cove</a> carries the water under the jetty.</li><li><a href="Sound/Wood-and-Wheel.wav">Wood and wheel</a> follows each spoke, the tray and the boot landing.</li><li><a href="Sound/Bell-and-Cloth.wav">Bell and cloth</a> adds the collar and the rustle of sleeves.</li></ul></div></div>
+</section>
+<section id="use">
+<div class="tag">04 &nbsp; / &nbsp; Compatibility and rights</div>
+<h2>Before you share a project</h2>
+<div class="two"><div><h3>Playback</h3><p>Tested in Blender 5.0.1. These files do not include engine-specific controllers, retargeting or a walk cycle. The cat is designed for its seated take. Keep all subfolders together for this offline page. Use a current desktop browser with local H.264 and AAC playback, or open the two movies directly.</p></div>
+<div><h3>Use in finished work</h3><p>Personal and commercial finished projects are allowed. Keep the source assets private. Standalone resale and source sharing are prohibited. See the <a href="ART-LICENCE.txt">art licence</a>. The optional <a href="Player.js">player script</a> uses a <a href="SOFTWARE-GPL-3.0-or-later.txt">separate GPL licence</a>.</p></div></div>
+</section>
+</main>
+</div>
+<footer><small>One More Turn &nbsp; / &nbsp; Edition 1.0.0 &nbsp; / &nbsp; Pajama Miniatures</small><a href="#top">Back to the top</a></footer>
+<script src="Player.js"></script>
+</body></html>

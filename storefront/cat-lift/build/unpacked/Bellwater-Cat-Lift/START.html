@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Cat lift · Bellwater workshop</title>
+<style>
+:root{--bg:#f4f3ed;--paper:#fffef8;--ink:#121212;--second:#4e4b55;--accent:#6f3db4;--dark:#5c2f9d;--lime:#c4db22;--line:#dedbd2}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1210px;margin:auto;padding:0 clamp(16px,4vw,48px) 36px}
+h1,h2,h3,p,figure{margin:0}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:23px 0 16px;border-bottom:2px solid}
+.name{font-weight:820;font-size:19px;letter-spacing:-.035em;display:flex;gap:10px;align-items:center}
+.type,figcaption,footer,.num{font:600 12px/1.4 ui-monospace,"SFMono-Regular",monospace;letter-spacing:.067em;text-transform:uppercase}
+header .type,figcaption,footer{color:var(--second)}
+.hero{display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:clamp(20px,4vw,52px);margin:36px 0 47px}
+h1{font-size:clamp(58px,7vw,94px);letter-spacing:-.057em;line-height:1;margin:0 0 .23em;font-weight:805}
+h1 span,.num{color:var(--accent)}
+.lead{font-size:clamp(17px,1.53vw,21px);line-height:1.39;letter-spacing:-.019em;max-width:49ch}
+img,video{display:block;width:100%;height:auto;border:1px solid var(--ink);border-radius:9px;background:#e9e7df;object-fit:contain}
+video{aspect-ratio:864/992}
+figcaption{padding:10px 0 0;line-height:1.5;letter-spacing:.015em;text-transform:none}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+a{font-weight:650;text-decoration:underline;text-underline-offset:.18em;color:var(--accent)}
+a:hover{color:var(--dark)}
+a:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.links a{font-size:14px;font-weight:740;letter-spacing:-.018em;text-decoration:none;color:var(--ink);padding:10px 14px;border:1.6px solid var(--ink);border-radius:7px;background:var(--paper)}
+.links a:first-child{background:var(--lime);box-shadow:0 2px 0 var(--ink)}
+.links a:hover{color:var(--paper);background:var(--accent)}
+h2{font-size:clamp(29px,3.6vw,43px);letter-spacing:-.055em;line-height:1.1}
+h3{font-size:22px;line-height:1.18;letter-spacing:-.035em;margin:8px 0 10px}
+.rule{border-top:2px solid;margin:35px 0 19px;padding-top:22px}
+.steps{display:grid;gap:32px;grid-template-columns:repeat(3,1fr)}
+p+p{margin-top:11px}
+article p,details p,.aside{color:var(--second);font-size:15px}
+code,pre{font:600 .9em/1.55 ui-monospace,"SFMono-Regular",Consolas,monospace;overflow-wrap:anywhere;color:var(--ink)}
+.code{display:block;margin:9px 0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:12px 14px;border-left:3px solid var(--accent)}
+.sheet{display:grid;grid-template-columns:.87fr 1.13fr;gap:clamp(20px,3vw,38px);align-items:start;margin-top:32px}
+details{border-top:1px solid var(--line);background:var(--paper);padding:0 18px}
+summary{font-size:18px;padding:16px 0;cursor:pointer;font-weight:740;letter-spacing:-.025em}
+summary:hover,details[open] summary{color:var(--accent)}
+details>div{padding:0 0 19px}
+dl{display:grid;grid-template-columns:minmax(75px,1fr) auto;font-size:14px;gap:6px 10px;margin:0 0 12px}
+dd{margin:0;font-variant-numeric:tabular-nums;text-align:right}
+dt{font-weight:640}
+footer{margin:40px 0 0;padding-top:16px;border-top:1px solid var(--ink);font-size:11px;letter-spacing:.03em}
+@media(max-width:800px){main{max-width:620px}.steps,.hero,.sheet{grid-template-columns:1fr}.steps{gap:24px}.hero{margin:24px 0 29px}header{gap:8px}.hero .story{grid-row:1}.links{margin-bottom:21px}.sheet{margin-top:25px}.sheet figure{order:2}header .type{font-size:11px}video{max-height:76svh}summary{font-size:17px}.links a{padding:9px 12px}.rule{margin-top:28px}}
+</style>
+<main>
+<header><div class="name">
+<svg aria-hidden="true" width="34" height="27" viewBox="0 0 34 27"><rect x="1.5" y="2.5" width="31" height="22" rx="4" fill="#c4db22" stroke="#121212" stroke-width="2"/><path d="M3 5l14 11L31 5" fill="none" stroke="#121212" stroke-width="2" stroke-linejoin="round"/><circle cx="17" cy="15.5" r="3.6" fill="#6f3db4" stroke="#121212" stroke-width="1.4"/></svg>Bellwater workshop</div>
+<div class="type">Mini World &nbsp; / &nbsp; Backyard prop &nbsp; 01</div></header>
+<section class="hero">
+<figure><video controls playsinline muted preload="metadata" width="864" height="992" poster="Preview/Boarding.png" src="Preview/LiftOnce.mp4" aria-label="Pip rides up in the wicker basket. The counterweight descends, then the ladder changes from rolled to open."></video>
+<figcaption><a href="Preview/LiftOnce.mp4">Watch the mechanism</a> · 4.5 s ride + a separate ladder switch</figcaption></figure>
+<div class="story">
+<h1>Cat lift<span>.</span></h1>
+<p class="lead">Pip rides in the basket. Boots catches the red loop with one paw. Once Pip reaches the loft, a tug on the brass ring lets down the ladder for Boots.</p>
+<div class="links">
+<a href="Model/Bellwater-Cat-Lift.glb" download>Lift GLB ↓</a>
+<a href="Model/Ladder-Down.glb" download>Open ladder ↓</a>
+<a href="Model/Bellwater-Cat-Lift.blend" download>Blender source ↓</a>
+</div>
+<figure><a href="Preview/Imported-Partners.png"><img alt="The ginger cat stands inside the low wicker sill as a black and white cat reaches the vermilion loop." src="Preview/Imported-Partners.png" width="1740" height="1116"></a>
+<figcaption>Actual mesh at 34 mm of pull. Cats are shown for scale only.</figcaption></figure>
+</div>
+</section>
+<div class="row rule"><h2>Place one lift</h2><a href="Model/anchors.json">Node map &amp; dimensions ↗</a></div>
+<section class="steps">
+<article><span class="num">01 / Yard</span><h3>Set the landing</h3>
+<p>Place <code>BellwaterLift</code> at ground level. In GLB, +Y points up, +Z faces the yard and −Z faces the loft. One unit is one metre. Align the rear landing to <code>LoftEdge</code> and the left return to <code>ShelfEdge</code>.</p>
+<p>Parent the rider’s foot origin to <code>Passenger</code>. Allow a short hop over the dipped rim. The Pip fit test cleared both lips with the paws 0.252 m above the lower yard or 0.156 m above the upper floor.</p></article>
+<article><span class="num">02 / Release</span><h3>Play one ride</h3>
+<p>Use a paw probe near <code>PawTarget</code>. A 0.125 m reach radius covers the sampled grip. Play <code>LiftOnce</code> once on the main assembly. Hold the last frame. The cord pulls 68 mm, the brake lifts and the basket rises 2.40 m.</p>
+<p>The passenger reaches the loft at 3.875 s. The brake settles before the clip ends. Detach the rider while preserving world position. Scrub backward to lower the basket.</p></article>
+<article><span class="num">03 / Loft</span><h3>Swap the ladder</h3>
+<p>Use <code>LadderPull</code> as the release point. Hide <code>LadderRolled</code>. Add the open ladder under <code>LadderSocket</code> with zero local translation, identity rotation and unit scale. Use <code>FootStep</code> to locate the bottom rung.</p>
+<p>Keep just one state visible. The switch is discrete. Your level supplies the loft, collision shapes, paw input and climbing.</p></article>
+</section>
+<section class="sheet">
+<figure><a href="Preview/Imported-Loft.png"><img alt="The basket is at the nominal loft height and the eleven-rung ladder hangs on the left." src="Preview/Imported-Loft.png" loading="lazy" width="1680" height="1900"></a>
+<figcaption>Loft stop · 11 rungs at 215 mm centres · <a href="Preview/Imported-Through.png">See the rolled state</a></figcaption></figure>
+<div>
+<details open><summary>Clearances and fixed points</summary><div>
+<dl>
+<dt>Outer envelope</dt><dd>3.244 × 3.986 × 1.300 m</dd>
+<dt>Basket floor</dt><dd>0.096 → 2.496 m</dd>
+<dt>Loft edge</dt><dd>0, 2.496, −0.630 m</dd>
+<dt>Left shelf edge</dt><dd>−1.321, 2.496, −0.481 m</dd>
+<dt>Lower rung</dt><dd>0.154 m above ground</dd>
+</dl>
+<p>Dimensions follow GLB X, Y, Z. The outer bounds include the left shelf, moving basket and right weight. Reserve a little space on all sides. The shelf and loft markers stay fixed when travel changes.</p>
+</div></details>
+<details open><summary>Pose in Blender</summary><div>
+<p>Open the source in Blender 5.0.1 and press Space. On <code>BellwaterLift</code>, use Object Properties → Custom Properties. Set <code>Travel</code> between 0 and 2.47 m and toggle <code>Unroll</code> for the ladder. The scene uses Z up and −Y toward the yard.</p>
+<p>To pose by hand, unlink <code>LiftOnce</code> in the Action Editor first. Set <code>Release</code> to 1 before raising <code>Progress</code> from 0 to 1. Return <code>Release</code> to 0 at a stop. The editable file contains both ladder states and 17 simple drivers.</p>
+</div></details>
+<details><summary>Set a custom rise in GLB</summary><div>
+<p>Use local transforms with the clip stopped. Keep the authored axes, origins and other channels unchanged. Let <code>d</code> be current rise in metres (0–2.47) and <code>s</code> the pull (0–0.068). Rotations use radians.</p>
+<pre class="code">Basket.y          = d
+Counterweight.y   = 3.218 − d
+PulleyLoad.rotZ   = −d / 0.182
+PulleyReturn.rotZ = −d / 0.182
+LoadLine.scaleY   = 2.737 − d
+BalanceLine.scaleY = 0.568 + d
+Brake.rotZ        = asin(s / 0.381)
+PullKnot.x        = 1.222 − √(0.381² − s²)
+PullKnot.y        = 0.282 − s</pre>
+<p>The two line segments point down from their top pivots to <code>LoadEnd</code> and <code>BalanceEnd</code>. Release the brake before moving. If you need another landing height, set the deck to 0.096 + target rise and refit the side shelf and ladder in the source.</p>
+</div></details>
+<details><summary>Mini World files and checks</summary><div>
+<p>Use either the standard pair above or the smaller game payloads. The two <code>.mw</code> files contain gzip-compressed GLBs with meshopt and quantized attributes. Decompress once. Preserve the named parents above the quantized meshes.</p>
+<div class="links"><a href="Integration/bellwater-cat-lift.mw" download>Lift · 166 KiB ↓</a><a href="Integration/ladder-down.mw" download>Ladder · 11 KiB ↓</a></div>
+<p>30,216 visible triangles with the ladder rolled. 28,936 with it down. All surface colours are carried in the meshes. No external images or scripts are needed. <a href="Checks/Verification.json">Read the local checks</a>.</p>
+</div></details>
+</div>
+</section>
+<footer><span>Pajama Miniatures &nbsp; / &nbsp; Bellwater</span><span>Local prototype &nbsp; · &nbsp; Metres &nbsp; · &nbsp; Version 01</span></footer>
+</main></html>

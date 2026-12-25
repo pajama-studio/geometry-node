@@ -1,0 +1,80 @@
+<div class="intro">
+ <div><span class="micro">Beacon Atlas · Editions 001–100</span><h1>A visitor’s guide</h1></div>
+ <p>Start with the whole island or take just one light. The numbers in the viewer, model names, Blender collections and chart all match.</p>
+</div>
+<figure>
+ <img class="cityplate" src="Guide/Whole-island.jpg" width="1500" height="1040" alt="Daylight over the two ridges and sheltered harbour of Beacon Hill">
+ <figcaption>Beacon Hill · 100 lighthouse designs and 79 town buildings, plus two small buildings on the passenger wharf. The water base measures 451 × 386 m.</figcaption>
+</figure>
+<section class="guided">
+ <div><span class="micro">01 · Start here</span><h2>Choose a light</h2>
+  <ol>
+   <li>Extract the complete ZIP. Leave <code>START.html</code>, <code>Guide</code> and the model folders together. No server or add-on is required.</li>
+   <li>Open <a href="START.html#explore">Explore</a>. Pick a tower on the island, or enter <strong>002</strong> to find Cranberry Sound. Switch between <strong>Solo</strong> and <strong>In town</strong> to compare the building with its surroundings.</li>
+   <li>Choose <strong>Save 002 GLB</strong> for a local copy, or open <a download href="Lighthouses/002-Cranberry-Sound.glb">the file itself</a>. Each model has a separate file.</li>
+  </ol>
+  <p>The <a href="START.html#catalogue">catalogue</a> includes 100 lights in 19 architectural families. The Harbour tab adds 50 pieces, including plant sizes and rock variations. Filter the towers by family and street, or search by the name of a reference station.</p>
+  <div class="guidebar"><a class="button" href="START.html#town/002">Visit Cranberry Sound</a> <a href="Guide/Gallery.html">Still gallery</a> <a href="Models.csv">Model list</a></div>
+ </div>
+ <figure>
+  <img src="Guide/Cranberry-at-dusk.jpg" width="1050" height="830" alt="Light 002 with a glass lantern, a striped masonry tower and a short passage to the cottage">
+  <figcaption>002 · Cranberry Sound, Cottage Bend. Use the moon button in Explore for a simplified evening preview.</figcaption>
+  <details><summary>More views of the town</summary><p><a href="Guide/Island-panorama.jpg">Across the ridges</a> · <a href="Guide/Across-the-bay.jpg">The landing</a> · <a href="Guide/On-the-ridge.jpg">Crown Walk</a> · <a href="Guide/Thumbnail.jpg">A lantern up close</a> · <a href="Guide/Beacon-Hill-map.jpg">Unmarked aerial</a></p></details>
+  <details><summary>Camera and keyboard</summary><p>Drag to orbit. Shift-drag or right-drag to pan. Scroll or pinch to zoom. The map faces north and dragging pans it. Press <strong>0</strong> to refit, <strong>+</strong> or <strong>−</strong> to zoom, <strong>D</strong> to change light and <strong>S</strong> to isolate a selected tower. The arrow keys step through results. Escape returns to the full island.</p></details>
+ </figure>
+</section>
+<section class="guided">
+ <figure>
+  <a href="Guide/Chart.html"><img src="Guide/Numbered-map.jpg" width="2740" height="2410" alt="North-up island chart with all 100 light numbers"></a>
+  <figcaption>Click the chart for the full-size numbered map. Numbers open the corresponding station.</figcaption>
+ </figure>
+ <div><span class="micro">02 · The island</span><h2>Climb from pier to ridge</h2>
+  <p>Start at <a href="START.html#town/012">012 Fig Pier</a> on the west jetty, pass <a href="START.html#town/086">086 Town Clock</a> near the landing and head up to <a href="START.html#town/003">003 Kite Point</a> on the high ridge. Foundations rise from 1.56 to 66.30 m above water.</p>
+  <p>The town has ten districts. The two jetties share a waterfront district. Eleven primary streets and jetties are joined by 20 connecting routes, including 12 stepped climbs. The 169 short land approaches meet cut foundations. Ten waterside stations use decks.</p>
+  <p>Find the location, light height and heading for each tower in <a href="Placements.csv">Placements.csv</a>. The island is fictional. Its arrangement and proportions are designed for a compact miniature scene.</p>
+  <div class="guidebar"><a class="button" href="Guide/Chart.html">Open numbered chart</a><a download href="Beacon-Hill.glb">Island GLB</a></div>
+ </div>
+</section>
+<section class="guided">
+ <div><span class="micro">03 · Blender</span><h2>Use the editable collection</h2>
+  <p>Open <a href="Blender/Beacon-Hill.blend" download>Beacon-Hill.blend</a>. At frame <strong>1</strong> the town is sunlit. Set the timeline to frame <strong>2</strong> for blue hour. Press <strong>F12</strong> for the camera render. Solid viewport colours are only a layout preview. The two frames change light and material settings, with no character or vehicle motion.</p>
+  <ol>
+   <li>In the Outliner, expand an <strong>01</strong> district collection. Select the numbered parent empty, such as <code>002-Cranberry-Sound</code>, and use <strong>Numpad .</strong> to centre it. Leave the camera with <strong>Numpad 0</strong> if needed.</li>
+   <li>Move or rotate that parent to take the complete lighthouse and its evening light. Its stone or timber landing is separate in <strong>02 | Plots</strong>. Search for <code>Pad 2</code>. Move the landing too if you are relocating the full site.</li>
+   <li>Expand the root to select a roof, gallery, lantern, optic or other layer. Use Edit Mode for the underlying solids. A layer can contain several connected or intersecting solids. Shared housing and planting meshes can be made single-user before changing a single copy.</li>
+  </ol>
+ </div>
+ <figure><img src="Guide/The-steps.jpg" width="1150" height="787" alt="Switching from the waterfront to steep stair routes between the houses">
+  <figcaption>The pads, roads, stairs and vegetation are separate pieces. Terrain does not recut itself if a building moves.</figcaption>
+  <details><summary>Place a library model at the origin</summary><p>Add the extracted <code>Blender</code> directory as an asset library in Preferences → File Paths → Asset Libraries. In a 3D Viewport, use <strong>Shift S → Cursor to World Origin</strong>. Drag the collection asset from the Asset Browser into the scene, then press <strong>Alt G</strong> on the new instance to clear its location. The saved collection offset places its root at the world origin. For an editable copy, use <strong>Object → Apply → Make Instances Real</strong> with hierarchy preserved, or open the source file directly.</p></details>
+ </figure>
+</section>
+<section class="guided">
+ <figure>
+  <img src="Guide/First-lights.jpg" width="1500" height="1040" alt="The same island at blue hour with warm optics and lit windows">
+  <figcaption>Blue hour, frame 2. The camera, lighting, backdrop and glow are included in the Blender town. The GLB includes the meshes and materials without the studio rig.</figcaption>
+ </figure>
+ <div><span class="micro">04 · Interchange</span><h2>Use it in your own town</h2>
+  <p>One scene unit represents one metre. In Blender, Z is up and the main model frontage generally faces local −Y. Some attached houses face sideways. In the exported GLB, Y is up and the equivalent forward direction is +Z. Apply axis conversion only once.</p>
+  <p>Standalone towers are centred on the lantern axis at grade, including those with an offset house. Houses and street furniture use pavement level. Boat and wharf origins use the waterline. Trees and rocks extend below their placement point to meet the ground. Imported meshes use separate named material slots.</p>
+  <p>For a simple harbour scene, import <a download href="Harbour/H23-Passenger-Wharf.glb">H23</a> at the origin in Blender, add <a download href="Harbour/H20-Long-Ferry.glb">H20</a> at <code>(4.13, −30.858, 0)</code> and turn it <code>−0.344°</code> about Z. Place <a download href="Lighthouses/086-Town-Clock.glb">086</a> on level ground at the back. Use a plane at Z = 0 as water.</p>
+ </div>
+</section>
+<section class="guided">
+ <div><span class="micro">05 · Contents</span><h2>What to open</h2>
+  <ul>
+   <li><a download href="Blender/Beacon-Hill.blend">Beacon-Hill.blend</a> and <a download href="Beacon-Hill.glb">Beacon-Hill.glb</a> contain the complete assembled town. Start with the single models on a modest graphics device.</li>
+   <li><a download href="Blender/Lighthouses.blend">Lighthouses.blend</a> contains 100 marked collections. <code>Lighthouses/</code> includes 100 GLBs with local origins.</li>
+   <li><a download href="Blender/Harbour.blend">Harbour.blend</a> and <code>Harbour/</code> contain 16 buildings, six boats, one passenger wharf, 15 plants in five size sets, six rocks and six pieces of street furniture.</li>
+   <li><a href="Models.csv">Models.csv</a>, <a href="Placements.csv">Placements.csv</a> and <a href="Files.txt">Files.txt</a> cover geometry, transforms and relative paths.</li>
+  </ul>
+  <p>The full GLB draws 1,564,848 triangles with shared meshes. Individual towers range from 3,844 to 14,384 triangles. All numbers describe this edition.</p>
+ </div>
+ <div><span class="micro">06 · Scope</span><h2>Compatibility and rights</h2>
+  <p>The native files were saved and reopened in Blender 5.0.1. GLB files use static glTF 2.0 meshes with simple colours, transparent panels and emissive optics. Appearance depends on lighting, alpha handling and exposure in the target renderer. No texture files, UV atlas, game project, physics, collision shapes, walkable interiors, rigs or LOD chain are included.</p>
+  <p>Windows use shallow, glazed surface details. Lanterns enclose a modelled optic. The buildings are exterior miniatures. Architectural parts recur across families. The shapes, colours and proportions are interpretations of real stations. Reference links open external photo records with their own credits and terms. No source photographs are included.</p>
+  <p>Artwork may be used in personal and commercial finished projects. Do not resell, redistribute or share the source assets. See <a href="ART-LICENCE.txt">art terms</a> and <a href="SOFTWARE-LICENCE.txt">the separate viewer code licence</a>.</p>
+  <details><summary>If the 3D view does not start</summary><p>Extract the whole archive. Open <code>START.html</code> in a current desktop browser with JavaScript, WebGL 2 and gzip DecompressionStream support. A file preview inside a ZIP or cloud drive may block local scripts. Use the <a href="Guide/Gallery.html">still gallery</a>, <a href="Guide/Instructions.html">static guide</a>, <a href="Guide/Chart.html">numbered chart</a> and <a href="Models.csv">model index</a> if 3D is unavailable. The preview is position-quantized and uses simplified shading. The GLBs retain full exported precision.</p></details>
+ </div>
+</section>
+<footer class="footnote"><span>Beacon Atlas · Version 1.0.0 · Pajama Miniatures</span><a href="START.html#explore">Back to the island ↑</a></footer>

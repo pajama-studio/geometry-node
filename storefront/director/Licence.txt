@@ -1,0 +1,26 @@
+TOWN AT WORK    /    STUDIO                                      PAJAMA MINIATURES
+
+ART ASSET LICENCE
+
+You may use and edit the art assets in finished personal and commercial
+projects, including games, films, animations and rendered images.
+
+You may not resell the assets on their own or share source assets. This
+includes redistributing characters, models, motions, scenes, artwork, audio
+or preview films on their own or in another asset pack. The same terms
+cover the art data inside the local viewers and models you export with
+the software.
+
+The original art licences accompany each collection.
+
+    Town-at-Work/ART-LICENCE.txt
+    Duets/ART-LICENCE.txt
+    One-More-Turn/ART-LICENCE.txt
+
+SOFTWARE
+
+The restrictions above apply to the art assets. They do not restrict the
+rights granted by the software licence. The add-ons, viewing and assembly
+code, including the program code in START.html and In-Motion/Index.html,
+are licensed separately under GPL-3.0-or-later. The editable source is
+included. For the full licence text, see Director/GPL-3.0-or-later.txt.

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: blob:; connect-src 'none'; img-src 'self' file: blob: data:; style-src 'self' file: 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Lakeside Life | Town builder</title>
+<link rel="stylesheet" href="layout.css">
+<script src="atlas.js" defer></script>
+<script src="scene.js" defer></script>
+<script src="viewer.js" defer></script>
+<script src="studio.js" defer></script>
+</head>
+<body>
+<header><div class="wrap topline">
+<a class="brand" href="../START.html">
+<svg viewBox="0 0 50 50" aria-hidden="true" width="41" height="41"><circle cx="25" cy="25" r="24" fill="#194d45"/><path d="M12 28V19L20 12 28 19V28M17 28V22H23V28M26 17H34L40 22V28M12 33Q16 30 21 33T30 33T39 33M16 38Q21 35 26 38T35 38" fill="none" stroke="#ffedc9" stroke-width="2"/><circle cx="33" cy="11" r="3.4" fill="#f2b36a"/></svg>
+<span>Lakeside Life<small>Pajama Miniatures</small></span></a>
+<nav><a href="../START.html#catalogue">All 400 parts</a><a href="../START.html#building">Quick guide ↗</a></nav>
+</div></header>
+<main class="wrap">
+<div class="lead">
+ <div><div class="eyebrow">Lakeside Life &nbsp; / &nbsp; 01</div><h1>Town builder</h1></div>
+ <div class="source"><div><strong id="fileLabel">Open Catalogue.glb for 3D and export</strong><small id="fileNote">Choose it from the Library folder. Files stay on this device.</small></div>
+ <button class="fill" id="load">Choose file</button><input type="file" id="catalog" accept=".glb" hidden></div>
+</div>
+<noscript>This part of the kit needs JavaScript. The thirteen native scenes and GLB assets open independently.</noscript>
+<div class="workspace">
+<section class="preview" aria-label="Preview">
+ <div class="bar"><strong id="previewTitle">Lakeside Town</strong>
+  <div class="pills" aria-label="Preview type"><button id="plan" aria-pressed="true">Plan</button><button id="model" aria-pressed="false">3D view</button></div>
+ </div>
+ <div class="board" id="board">
+   <div class="sheet" id="sheet">
+    <div class="compass" id="north" aria-label="North is up">N <span>↑</span></div>
+    <div id="grid" role="group" aria-label="Street plan, north up"></div>
+    <div id="trayImages" aria-label="Selected parts" hidden></div>
+    <div class="still" id="still" hidden><img id="stillImage" alt=""><span id="stillNote"></span></div>
+   </div>
+   <div id="viewer" hidden>
+     <canvas id="canvas" tabindex="0" aria-label="3D preview. Drag to orbit, shift-drag to pan, wheel or plus and minus to zoom. Home resets the view."></canvas>
+     <div id="viewTools"><button id="fitView">Reset</button><button id="top">Top</button>
+       <button title="Zoom out" aria-label="Zoom out" id="out">−</button><button title="Zoom in" aria-label="Zoom in" id="in">+</button></div>
+   </div>
+   <p id="busy" hidden aria-live="polite">Preparing the preview…</p>
+ </div>
+ <div class="foot"><span id="hint">Select a district on the map.</span><strong id="bounds"></strong></div>
+</section>
+<aside aria-label="Build settings">
+ <div class="modes" id="modes" aria-label="Assembly type">
+   <button data-mode="town" aria-pressed="true">Town</button>
+   <button data-mode="sets">Scene</button>
+   <button data-mode="rooms">Building</button>
+   <button data-mode="part">Part</button>
+   <button data-mode="tray" id="trayMode" hidden>Tray</button>
+ </div>
+ <div class="controls">
+  <div id="townPane">
+   <div class="presets" aria-label="Starting plans"><button data-preset="1">One block</button><button data-preset="2">Four</button><button data-preset="3" aria-pressed="true">Nine</button></div>
+   <div class="split"><label>Columns<select id="columns"><option>1</option><option>2</option><option selected>3</option></select></label>
+    <label>Rows<select id="rows"><option>1</option><option>2</option><option selected>3</option></select></label></div>
+   <div class="current">
+    <div class="fieldrow"><label for="district" id="plotName">District A1</label>
+       <select id="slot" aria-label="Selected plot"></select></div>
+    <select id="district"></select>
+    <div class="rotate"><span id="facing">South</span><button id="turnLeft" title="Turn counterclockwise" aria-label="Turn district counterclockwise">↶ 90°</button><button id="turnRight" title="Turn clockwise" aria-label="Turn district clockwise">↷ 90°</button></div>
+   </div>
+   <label for="code">Plan code</label>
+   <div class="code"><input id="code" type="text" spellcheck="false" autocomplete="off" autocapitalize="characters" maxlength="28"><button id="apply">Use</button><button id="copy">Copy</button></div>
+   <p id="codeHint">Paste into the Blender panel or keep the code for later.</p>
+  </div>
+  <div id="trayPane" hidden>
+    <strong id="trayLabel">Your selection</strong>
+    <p class="annotation">Each part is a separate root at its original size. Small objects sit in front of tall ones. Switch to 3D for the measured layout.</p>
+    <a id="editTray" href="../START.html#catalogue">Edit selection in the catalogue ↗</a>
+    <label for="trayTurn">Rotate the whole tray</label>
+    <select id="trayTurn"><option value="0">Original</option><option value="1">90°</option><option value="2">180°</option><option value="3">270°</option></select>
+  </div>
+  <div id="piecePane" hidden>
+   <div id="filterGroup" hidden><label for="search">Find a part</label>
+     <input type="search" id="search" placeholder="Try hotel, clock or glass" autocomplete="off"></div>
+   <label for="asset" id="assetLabel">Choose a scene</label>
+   <select id="asset"></select>
+   <p class="annotation" id="explanation"></p>
+   <label for="turn">Rotation</label><select id="turn"><option value="0">Original</option><option value="1">90°</option><option value="2">180°</option><option value="3">270°</option></select>
+  </div>
+  <div class="options">
+   <label for="cut">Building view</label>
+   <select id="cut"><option value="whole">Complete</option><option value="open">Roofs off</option><option value="ground">Roofs off + inn lobby</option></select>
+   <div id="separation" hidden>
+    <div class="stepLabel"><label for="lift">Separate levels</label><output for="lift" id="liftValue">0 m</output></div>
+    <input type="range" id="lift" value="0" min="0" max="6" step="0.25" aria-describedby="liftNote">
+    <div class="stepLabel"><small id="liftNote">Spacing in the 3D view and export</small><button id="restore" type="button">Reassemble</button></div>
+   </div>
+   <div class="checks"><label id="peopleGroup"><input id="figures" type="checkbox" checked>Figures</label>
+    <label id="carsGroup"><input id="traffic" type="checkbox" checked>Road traffic</label></div>
+  </div>
+  <div class="exports"><button class="fill" id="save">Export GLB</button><button id="manifest">Save CSV</button></div>
+  <div class="note" id="message" role="status" aria-live="polite"></div>
+ </div>
+</aside></div>
+<section id="numbers" aria-label="Scene information">
+ <div><small>Placed parts</small><strong id="nParts"></strong></div>
+ <div><small>Distinct models</small><strong id="nKinds"></strong></div>
+ <div><small>Figures</small><strong id="nPeople"></strong></div>
+ <div><small>Drawn triangles</small><strong id="nDrawn"></strong></div>
+ <div><small>Stored triangles</small><strong id="nStored"></strong></div>
+</section>
+<details id="how"><summary>Using the builder and saving your work</summary>
+<div><p>Choose a preset, then select a plot by clicking its map tile or using the plot list. Change the district and quarter turn. Smaller grids keep the southwest corner. A custom plan code stores the street layout only. Keep a copy before you close the page.</p>
+<p>Choose the original <b>Library / Catalogue.glb</b> once per visit. You can drag it onto this page. Use <b>3D view</b> to inspect real geometry. Drag to orbit, Shift-drag to pan, and scroll to zoom. The map and stills are orientation references from the complete scenes. View settings change 3D and export.</p>
+<p><b>Export GLB</b> saves the visible layers as a static model with repeated meshes shared. Cropped layers are omitted. <b>Save CSV</b> lists Blender placements in metres. No page state is saved automatically. A GLB uses the glTF axes and has no studio lights. Glass sorting and colour vary by viewer.</p>
+<p>For a furnished assembly choose <b>Building</b> and <b>Complete</b>. Drag <b>Separate levels</b> to lift the roof. At the inn the bedrooms and their furniture rise by one interval, and the roof rises by two. The GLB keeps these static offsets. Choose <b>Reassemble</b> for the original fit. Changing the view or leaving Building resets the spacing.</p>
+<p>The <b>Tray</b> tab appears when you open a selection from <a href="../START.html#catalogue">the catalogue</a>. Click a thumbnail to inspect one part. Return to the Tray tab to export the complete selection. The GLB is a display layout with real dimensions. It includes all the selected figures.</p>
+<p>If your browser cannot display WebGL 2, use the map and exporter or open the ready-made files in the package. Try one district first on a slower device. The modelling tool runs locally with JavaScript enabled.</p></div>
+</details>
+<footer><span>PAJAMA MINIATURES &nbsp; / &nbsp; LAKESIDE LIFE 1.0.2</span><a href="../START.html">Back to the guide ↑</a></footer>
+</main></body></html>

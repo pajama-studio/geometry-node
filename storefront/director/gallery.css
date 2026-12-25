@@ -1,0 +1,19 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+#scene-grid [hidden]{display:none!important}
+.gallery-filter{display:grid;grid-template-columns:auto minmax(15ch,31em) auto 1fr;gap:12px;align-items:center;margin:20px 0 31px}
+.gallery-filter label{font-size:16px;font-weight:680}
+#pairSearch{min-width:0;padding:.61em .86em;background:transparent;border:1px solid var(--edge);border-radius:6px;color:var(--ink);font:inherit;line-height:1.35}
+#pairCount{font-size:14px;justify-self:end}
+#clearSearch{font-weight:600}
+#scene-grid article .links{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 12px}
+#scene-grid article a{white-space:nowrap}
+@media(max-width:900px){
+.gallery-filter{grid-template-columns:1fr auto;gap:8px 12px}
+.gallery-filter label{grid-area:1 / 1}#pairCount{grid-area:1 / 2;text-align:right}
+#pairSearch{grid-area:2 / 1}#clearSearch{grid-area:2 / 2}
+}
+@media(max-width:580px){
+.gallery-filter{grid-template-columns:minmax(0,1fr) auto}
+.gallery-filter label{grid-column:1 / -1}#pairCount{grid-area:3 / 1 / 4 / -1;justify-self:start;text-align:left}
+}
+

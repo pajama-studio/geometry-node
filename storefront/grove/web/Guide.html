@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field guide · Bellwater Grove</title>
+<link rel="icon" href="seed.svg">
+<link rel="stylesheet" href="Pajama.css">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header><div><a href="../START.html" class="identity"><img src="seed.svg" alt="">Bellwater Grove<span>.</span></a><nav><a href="#trees">Atlas</a><a href="#files">Files</a><a class="action" href="../START.html">Open editor ↗</a></nav></div></header>
+<main>
+<section class="hero">
+<div><p class="kicker">Pajama Miniatures &nbsp; / &nbsp; Field guide 1.0</p>
+<h1>Plant your <br>first tree<span>.</span></h1>
+<p>Begin with a red apple by the path. Try a shorter tree, change the leaf colour and compare three levels of detail from one camera.</p>
+<a class="action" href="../START.html#013">Try Red Apple ↗</a><a class="plain" href="../Blender/Bellwater-Grove.blend">Open the garden</a></div>
+<a class="pool" href="Plates/pool.webp"><img src="Plates/pool.webp" alt="The included reading pool, twelve trees, paths and bench at a three-quarter angle"></a>
+</section>
+<div class="chapters"><a href="#browser">01 &nbsp; Edit</a><a href="#choose">02 &nbsp; Choose a level</a><a href="#native">03 &nbsp; Plant &amp; animate</a><a href="#trees">04 &nbsp; Find a tree</a><a href="#files">05 &nbsp; Files &amp; terms</a></div>
+<section id="browser">
+<div class="pair"><div>
+<p class="kicker">01 &nbsp; / &nbsp; Local editor</p>
+<h2>A smaller apple tree<span>.</span></h2>
+<ol>
+<li>Extract the full download. Keep the guide folder next to <a href="../START.html#013">START.html</a> and open it in a desktop browser. Search for <b>013</b>.</li>
+<li>Move <b>Height</b> to about 3.0 m and <b>Crown width</b> to about 2.6 m. Both sliders cover 50–150% of the original size. Crown width scales the whole tree horizontally, including the trunk.</li>
+<li>Try <b>Honey</b>. Only the foliage changes colour. The apples retain their red skin. Click <b>Reset</b> to restore this tree.</li>
+<li>Choose <b>Save Near GLB</b> for one file or <b>Save all three levels</b> for the current tree as a ZIP. That ZIP includes three GLBs, the asset licence and a settings record called <b>Planting.json</b>.</li>
+</ol>
+</div><figure><a href="Plates/editor.webp"><img src="Plates/editor.webp" alt="The editor with Red Apple selected and its measurements on the right"></a><figcaption>Drag to orbit and scroll to zoom. Click the view for arrow keys and + or −. Use <b>Fit view</b> to return to the original camera.</figcaption></figure></div>
+<aside>Changes stay in this tab until you reload it. Save the tree before leaving. Exported GLBs contain the still geometry, colours and wind data. Preview breeze changes only the live display.</aside>
+</section>
+<section id="choose">
+<div class="pair reverse">
+<figure><a href="Plates/levels.webp"><img loading="lazy" src="Plates/levels.webp" alt="Red Apple, Blue Spruce and Weeping Willow in matching views at all three levels"></a><figcaption>Same view within each row. The nearest files keep extra detail around veins, blossoms, fruit and bark.</figcaption></figure>
+<div><p class="kicker">02 &nbsp; / &nbsp; Detail levels</p>
+<h2>Keep one tree visible<span>.</span></h2>
+<p>Each number has separate Near, Mid and Far files. Use <b>Compare</b> in the editor to study all three. In your own scene, place one level at the soil line. Replace it with another level at the same transform when the camera moves away.</p>
+<table><thead><tr><th>013</th><th>Triangles</th><th>Try it for</th></tr></thead>
+<tbody><tr><td><a href="../GLB/Near/013.glb">Near</a></td><td>21,972</td><td>A close-up</td></tr>
+<tr><td><a href="../GLB/Mid/013.glb">Mid</a></td><td data-count="Mid">MID_COUNT</td><td>A garden</td></tr>
+<tr><td><a href="../GLB/Far/013.glb">Far</a></td><td data-count="Far">FAR_COUNT</td><td>A distant row</td></tr></tbody></table>
+<p>Never stack levels. Coincident surfaces can flicker. Set your own distance or screen-size rules. The files have separate vertex layouts. Use a discrete swap, and avoid interpolating vertices by index.</p>
+<p>Units are metres. The centre of the root base is the placement reference. Use the same position, rotation and scale for all levels. glTF uses Y up. Blender converts the model to Z up.</p>
+</div></div>
+</section>
+<section id="native">
+<div class="intro"><div><p class="kicker">03 &nbsp; / &nbsp; Blender</p><h2>By the reading pool<span>.</span></h2></div><p>Open <a href="../Blender/Bellwater-Grove.blend">Bellwater-Grove.blend</a> and play frames 1–192 at 24 fps for an eight-second breeze. Pause on frame 95 to study the planting.</p></div>
+<div class="triptych">
+<figure><a href="Plates/bench.webp"><img loading="lazy" src="Plates/bench.webp" alt="The bench, book and fruit trees in the sample garden"></a><figcaption>The pool scene includes twelve linked plantings and a bench with an open book.</figcaption></figure>
+<div>
+<h3>Place a different tree</h3>
+<p>Switch the scene selector to <b>02 | Tree library</b>. Select a numbered tree in the Outliner and copy it. Switch to <b>01 | Reading pool</b>, paste and move it to the path. Set Z to 0 at the soil line or −0.004 m to match the shallow planting in the example. Keep its base clear of the paved strip.</p>
+<p>For a reusable library, add the <b>Blender</b> folder as an Asset Library under Preferences → File Paths. Leave the catalogue text file beside the source. Use the Asset Browser to drag a tree into your own project.</p>
+</div>
+<div>
+<h3>Control the motion</h3>
+<p>In <b>Grove breeze</b>, raise Strength from 0 to 0.8. Try Phase near 1.4 on the next tree. Heading is in radians. Leave Height at its original value when scaling the whole object. Set Strength to 0 for a still pose.</p>
+<p>The pool trees share mesh data with the library. Make the object data single-user for independent edits. The <b>Wood</b> and <b>Leaves</b> groups aid selection. Flower and fruit groups appear where present. Edit <b>Color</b> to re-paint an area.</p>
+</div></div>
+<details><summary>Wind channels and materials</summary>
+<p>Each standalone tree has a single indexed mesh with a double-sided rough material and linear vertex colours in <code>COLOR_0</code>. Use both faces and vertex colours in your renderer. A grey or black tree often means the receiving material ignores the colour attribute. Use Material Preview or Rendered view in Blender. The subtle procedural grain, light and shadows in the native file depend on the renderer.</p>
+<p><code>_FLEX</code> is a float3. X is the tree class 4, Y is a normalized wind weight and Z is a detail tier (0, 1 or 2). <code>_BUD</code> contains the three local offsets in metres from a growth anchor. Subtract this vector from a position to recover its anchor. A tier of zero keeps the point in place during thinning. The optional attributes are for custom shaders. Some importers ignore them. They do not create motion by themselves.</p>
+<p>The native <b>Wind</b> vertex group is a paintable reference. The supplied modifier computes a continuous field from position and height. The browser preview, the native animation and a shader in a game may move differently. There is no armature, collision hull, baked action or engine-specific LOD setup.</p>
+</details>
+</section>
+<section id="trees">
+<div class="intro"><div><p class="kicker">04 &nbsp; / &nbsp; Atlas</p><h2>Ten walks through the grove<span>.</span></h2></div><p>Open a family below to inspect its first tree. For heights, widths, leaf parts, face counts and file paths, use the <a download href="../Tree-list.csv">plant list</a>. The forms are stylized interpretations.</p></div>
+<div class="families">FAMILY_LINKS</div>
+<figure class="large"><a href="Plates/atlas.webp"><img loading="lazy" src="Plates/atlas.webp" alt="All one hundred trees in ten rows, labelled by name and family"></a><figcaption>Click the sheet to see all names at full size. Each portrait is framed separately. The trees are shown at their actual scale in the editable scene.</figcaption></figure>
+<div class="profiles">
+<figure><a href="Plates/pine.webp"><img loading="lazy" src="Plates/pine.webp" alt="The flattened, wind-trained branches of a Huangshan Pine"></a><figcaption><a href="../START.html#077">077 &nbsp; Huangshan Pine</a> &nbsp; Turn the tree until you can see daylight under the wide branches. Use one beside a low wall.</figcaption></figure>
+<figure><a href="Plates/palm.webp"><img loading="lazy" src="Plates/palm.webp" alt="An upward view of curved palm fronds with individually shaped leaflets"></a><figcaption><a href="../START.html#083">083 &nbsp; Date Palm</a> &nbsp; Look up between the arching fronds. Leave about 4.3 metres across for a crown this size.</figcaption></figure>
+</div>
+<figure class="large"><a href="Plates/detail.webp"><img loading="lazy" src="Plates/detail.webp" alt="Modelled petals, apple stems, leaf folds and blue spruce needles"></a><figcaption>Leaves, needles and the individual blades of compound foliage contribute to the Near leaf count. Flowers and fruit are separate. Thin leaves are open, two-sided sheets. Neighbouring foliage may touch. These meshes are intended for screen use.</figcaption></figure>
+<figure class="large"><a href="Plates/editor-levels.webp"><img loading="lazy" src="Plates/editor-levels.webp" alt="Side by side view of the three mesh levels in the local editor"></a><figcaption>In <a href="../START.html#013">Compare</a>, turn the view to check the canopy from above and below. Choose a lighter file for a background row of trees. Test the switch at the distance you plan to use.</figcaption></figure>
+</section>
+<section id="files">
+<div class="pair"><div>
+<p class="kicker">05 &nbsp; / &nbsp; Download</p>
+<h2>Inside the folder<span>.</span></h2>
+<dl>
+<dt><a href="../START.html">START.html</a> + Guide/</dt><dd>Offline editor, models for the preview, local fonts, portraits, this guide and illustrations. Keep this folder intact.</dd>
+<dt>Blender/</dt><dd>Native library, catalogue, preview images, materials and one garden scene. The library contains 100 Near models. Use the GLBs for Mid and Far.</dd>
+<dt>GLB/</dt><dd>Three named folders with 001.glb to 100.glb in each. Every tree is independent. See <a href="../Tree-list.csv">Tree-list.csv</a> for per-file costs.</dd>
+<dt><a href="../Examples/Reading-Pool.glb">Examples/Reading-Pool.glb</a></dt><dd>The garden at rest, with no native cameras, lights or animation. This is the 301st GLB.</dd>
+<dt><a href="../Files.sha256">Files.sha256</a></dt><dd>Relative paths and checksums of all other delivered files.</dd>
+</dl></div>
+<div><h3>Compatibility</h3>
+<p>The native scene was saved and reopened in Blender 5.0.1. The GLBs use glTF 2.0 with no required decoder extension. Test materials and performance in your renderer, especially if placing many copies. These are detailed miniature trees. The nearest models range from 4,680 to 53,612 triangles.</p>
+<p>The editor was tested locally in desktop Chromium with WebGL 2, JavaScript, file downloads and DecompressionStream enabled. It needs no account, server or network. If a local-file restriction prevents rendering, use the numbered GLBs directly. The guide and native scene work independently.</p>
+<h3>Using the work</h3>
+<p>Use and modify the artwork for personal and commercial finished projects. Credit is optional. Keep source files private. Standalone resale or sharing of assets, including modified copies, is prohibited. See <a href="../ART-LICENCE.txt">Art licence</a> and <a href="../SOFTWARE-LICENCE.txt">Software licence</a>. Font notices are <a href="FONT-LICENCES.txt">included here</a>.</p></div></div>
+</section>
+<footer><b>Pajama Miniatures · Bellwater Grove 1.0.0</b><a class="action" href="../START.html">Back to the editor ↗</a></footer>
+</main>
+</body></html>

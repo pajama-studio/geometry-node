@@ -1,0 +1,42 @@
+// Batch both independent geometric tests across a model so other applications keep the CPU.
+const queue=[]
+function inspect(T,scene,meta){
+ const {b,objects,faces}=flatten(T,scene),hash=sha(b),id=hash.slice(0,24),base=path.join(dest,id)
+ const prior=results.get(id)
+ if(!prior) {
+  fs.writeFileSync(base+'.flat',b)
+  results.set(id,{hash,done:false})
+ }else if(prior.hash!==hash)throw Error("ID collision")
+ queue.push({hash,id,base,objects,faces,meta})
+}
+function commit(){
+ const ids=[...new Set(queue.filter(x=>!results.get(x.id).done).map(x=>x.id))]
+ if(ids.length){
+  const input=ids.join('\n')+'\n'
+  execFileSync(scan,[dest,dest],{input,maxBuffer:4e6})
+  const report=execFileSync(repeat,[dest],{input,encoding:'utf8',maxBuffer:4e6}).trim().split('\n')
+  if(report.length!==ids.length)throw Error("Repeat count")
+  report.forEach((line,i)=>{
+   const [id,...rest]=line.split(','),base=path.join(dest,id)
+   if(ids[i]!==id)throw Error('Mismatch in batch order '+id)
+   const exact=rest.map(Number),a=fs.readFileSync(base+'.counts','utf8').trim().split(',').map(Number)
+   const original=queue.find(x=>x.id===id)
+   if(a.length!==27||a[0]!==exact[0]||a[0]!==original.faces||a[3]<exact[1]||a[7]<exact[2])throw Error('Inconsistent count '+id)
+   const res={faces:a[0],zero:a[1],tiny:a[2],bitSame:exact[1],bitOpposite:exact[2],repeatedCorner:exact[3]}
+   series.forEach((k,j)=>{res[k]=a[3+4*j];res[k+'Area']=a[4+4*j]})
+   results.set(id,{hash:original.hash,done:true,...res})
+   fs.unlinkSync(base+'.flat')
+   if(!series.some(k=>res[k])&&!res.zero)for(const suffix of ['.counts','.csv'])fs.unlinkSync(base+suffix)
+  })
+ }
+ for (const {id,meta,base,objects,faces} of queue){
+  const {done,...res}=results.get(id)
+  if(!done||faces!==res.faces)throw Error("Missing result "+id)
+  if(series.some(k=>res[k])||res.zero){
+   write(base+'-'+out.length+'.objects.json',objects)
+   console.log('CANDIDATE',meta.file,meta.seconds,id,series.map(k=>res[k]).join('/'))
+  }
+  out.push({id,objectFile:id+'-'+out.length+'.objects.json',...meta,...res})
+ }
+ queue.length=0
+}

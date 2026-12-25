@@ -1,0 +1,14 @@
+{
+  "name": "tidemarch-private-build",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Rebuild and verify the miniature town and its local viewer",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "esbuild": "0.27.3",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.62.1",
+    "sharp": "0.34.5",
+    "three": "0.180.0"
+  }
+}

@@ -1,0 +1,21 @@
+FIRST PLAY   /   WHITEBOX KIT   /   1.0.0
+ART ASSET LICENCE
+Copyright 2026 Pajama Miniatures
+
+You may use and modify the art assets in finished personal and commercial
+projects. These projects may include games, rendered images and animation.
+You may use the assets in a private prototype and in compiled games or
+playtest builds where they are part of your project.
+
+You may not resell the assets on their own or share the source assets.
+This includes distributing the models or animations in another asset
+library, public project repository or editable template.
+
+This licence covers the meshes, rigs, animations, materials, course
+designs, art assets used in the Godot project, renders and screenshots.
+The controller, interface and guide software have separate terms in
+SOFTWARE.txt. The optional Blender add-on has its own GPL licence in
+Transfer/GPL-3.0-or-later.txt. The art restrictions do not apply to
+that software.
+
+Any external motion you import remains subject to its own terms.

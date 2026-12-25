@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wheelhouse · Pajama Miniatures · Local review</title>
+<style>
+:root{--cream:#f8f5eb;--pine:#173f3a;--sage:#425f55;--hair:#bfcaac;--clay:#964119;--yellow:#ffc873;--book:"Iowan Old Style",Georgia,serif;--mono:Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--pine);font:17px/1.58 "Avenir Next",system-ui,sans-serif}header,main,footer{max-width:1440px;margin:auto;padding:0 clamp(20px,5vw,82px)}
+h1,h2,h3,p,ul,figure{margin:0}a{color:inherit;text-underline-offset:4px}
+.top,.brand,nav,.pills,.modal-bar,.foot,.caption,.headline{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.top{padding:21px 0;border-bottom:1px solid var(--hair)}
+.brand{justify-content:flex-start;font:600 25px var(--book);gap:11px;letter-spacing:-.5px}
+.brand svg{width:55px;height:36px}nav{font-size:15px;gap:24px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.mono,.eyebrow,small,.tagline{font:600 12px/1.45 var(--mono);letter-spacing:1.1px;text-transform:uppercase}
+.eyebrow{color:var(--clay)}small{color:var(--sage);font-size:11px}
+.hero{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(22px,4.8vw,66px);align-items:center;padding:clamp(32px,5vw,68px) 0}
+h1,h2,h3{font-family:var(--book);font-weight:500;line-height:1.03;letter-spacing:-.033em;text-wrap:balance}
+h1{margin:13px 0 9px;font-size:clamp(51px,7.25vw,110px);letter-spacing:-.058em}
+h2{font-size:clamp(37px,4.1vw,69px)}
+.hero h2{font-size:clamp(25px,2.75vw,44px);line-height:1.15;color:var(--sage)}
+.desk p{max-width:40ch;font-size:clamp(16px,1.5vw,22px);margin:26px 0 31px}
+.price{font:500 29px var(--book);border-top:1px solid var(--hair);padding-top:15px}
+.price span{font:500 16px system-ui;margin-left:14px;color:var(--sage)}
+img,video{display:block;width:100%;height:auto}
+.poster img,.film video,.hero img{border-radius:6px}
+.film{display:grid;grid-template-columns:1fr .4fr;gap:4vw;align-items:center;margin-bottom:70px}
+.film h2{margin:12px 0 21px;font-size:clamp(35px,3.8vw,67px)}
+.film p{font-size:17px;color:var(--sage)}
+section{scroll-margin:20px}
+.headline{padding:30px 0;border-top:1px solid var(--hair)}
+.headline small{color:var(--clay)}
+button{font:inherit;color:inherit;padding:0;background:none;border:none;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #d28229;outline-offset:3px}
+.pills{gap:10px;justify-content:flex-start;margin:0 0 27px}
+.pills button{border:1px solid var(--hair);padding:8px 16px;border-radius:4px;font-size:15px;line-height:1.42}
+.pills button[aria-pressed=true],.pills button:hover{color:var(--cream);background:var(--pine);border-color:var(--pine)}
+#gallery{display:grid;gap:25px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#gallery button{text-align:left}
+#gallery figure{display:flex;flex-direction:column;gap:9px}
+#gallery img{background:#ecebdd;aspect-ratio:1.27;object-fit:contain;border-radius:5px}
+#gallery figcaption{font:500 22px var(--book);letter-spacing:-.25px}
+#gallery figcaption small{margin-right:11px}
+#gallery button:hover img{box-shadow:0 0 0 3px #b5c0ae}
+#copy{margin:70px 0 34px;border-top:1px solid var(--hair);padding:44px 0 29px;display:grid;grid-template-columns:.46fr 1fr;gap:6vw}
+#copy h2{font-size:clamp(27px,2.65vw,41px);margin:34px 0 15px;line-height:1.1}
+#copy h3{font-size:clamp(33px,3.5vw,56px);margin:12px 0 32px}
+#copy p,#copy li{max-width:68ch}
+#copy p+p{margin-top:14px}#copy li+li{margin-top:10px}#copy ul{padding-left:22px}
+#copy em{font-size:14px;color:var(--sage)}
+.foot{padding:26px 0 40px;border-top:1px solid var(--hair)}
+dialog{padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;border:0;background:#112824;color:var(--cream)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:17px;padding:18px 3vw 25px}
+dialog img{object-fit:contain;width:100%;height:100%}
+dialog button,dialog a{border:1px solid #738981;padding:5px 16px;border-radius:5px;font-size:15px;min-height:36px;text-decoration:none}
+.caption{gap:8px}.caption p{max-width:68ch}.caption span{color:var(--yellow)}
+.modal-bar{justify-content:flex-end;gap:11px}.modal-bar span{margin-right:auto}.modal-bar button:hover{background:#3d6259}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(max-width:960px){.film,.hero{grid-template-columns:1fr 1fr}.hero .desk p{margin:17px 0}.price span{display:block;font-size:14px;margin:5px 0}.film{grid-template-columns:1fr}.film>div{grid-row:1}.film h2{margin:8px 0 12px}#gallery{grid-template-columns:1fr 1fr}.hero{gap:25px}#copy{display:block}#copy>div:first-child{display:none}}
+@media(max-width:690px){.hero{grid-template-columns:1fr}.hero h1{font-size:clamp(44px,13.9vw,90px)}.hero .price{display:flex;align-items:center;gap:11px;flex-wrap:wrap}.film{margin-bottom:30px}.top{gap:14px}nav{font-size:14px;gap:16px}.brand{font-size:22px}#gallery{grid-template-columns:1fr}.pills button{padding:6px 10px}.headline{gap:11px;padding:21px 0}.modal-bar span{display:none}.caption p{font-size:14px;line-height:1.4}.caption a{padding:4px 8px}#copy{padding-top:24px;margin:40px 0 0}}
+</style></head>
+<body>
+<header><div class="top">
+<div class="brand">%%MARK%% Pajama Miniatures</div>
+<nav>%%TOUR_NAV%%<a href="#plates">Images</a><a href="#copy">Product copy</a><span class="eyebrow">Local preview</span></nav></div></header>
+<main><section class="hero">
+<div class="desk"><div class="eyebrow">Lakeside Collection &nbsp; / &nbsp; No. 006</div>
+<h1>Wheelhouse</h1><h2>Lakeside Cycle Works</h2>
+<p>A bike to customise, a workshop to open and two town blocks to explore. Start with one model or use all 80.</p>
+<div class="price">US$5<span>Blender · GLB · Offline cycle builder</span></div>
+</div>
+<figure><img src="Media/01-Itch-cover-1260x1000.png" alt="Mae and Otis at the bicycle repair stand"></figure>
+</section>
+%%TOUR%%
+<section id="plates"><div class="headline"><h2>Inside the kit</h2><small id="visible">30 images</small></div>
+<div class="pills" aria-label="Show images by subject">%%GROUPS%%</div>
+<div id="gallery">%%PHOTOS%%</div></section>
+<section id="copy"><div><div class="eyebrow">Product copy</div><h3>%%TITLE%%</h3><figure class="poster"><img loading="lazy" src="Media/04-Open-Bay.jpg" alt="Cycle Works in its own square yard"></figure></div>
+<div>%%BODY%%</div>
+</section></main>
+<footer><div class="foot"><small>Wheelhouse &nbsp; · &nbsp; 006 &nbsp; / &nbsp; 1.0.0</small><small>Local review &nbsp; · &nbsp; No sales connection</small><a href="#">Back to top ↑</a></div></footer>
+<dialog aria-label="Inspect a model image"><div class="modal-bar"><span class="mono" id="position"></span><button id="prev">← Prev</button><button id="next">Next →</button><button id="close">Close</button></div>
+<img id="display" alt="Selected gallery image"><div class="caption"><p id="caption"></p><a id="large" href="Media/04-Open-Bay.jpg" target="_blank" rel="noopener">Full image ↗</a></div></dialog>
+<script>
+'use strict';
+const id=n=>document.getElementById(n);
+const chips=[...document.querySelectorAll('.pills button')],all=[...document.querySelectorAll('#gallery button')];
+const box=document.querySelector('dialog');
+let active=all,i=0;
+for(const chip of chips)chip.onclick=()=>{
+ const key=chip.textContent;
+ for(const b of chips)b.setAttribute('aria-pressed',b===chip);
+ for(const item of all)item.hidden=key!=='All'&&item.dataset.topic!==key;
+ active=all.filter(n=>!n.hidden);
+ id('visible').textContent=active.length+' images';
+};
+function show(index){
+ i=(index+active.length)%active.length;
+ const thumb=active[i].querySelector('img');
+ id('large').href=thumb.src;id('display').src=thumb.src;id('display').alt=thumb.alt;
+ id('position').textContent=(i+1)+' / '+active.length;
+ id('caption').textContent=thumb.alt;
+ if(!box.open)box.showModal();
+}
+for(const entry of all)entry.onclick=()=>show(active.indexOf(entry));
+id('next').onclick=()=>show(i+1);
+id('prev').onclick=()=>show(i-1);
+id('close').onclick=()=>box.close();
+box.onkeydown=e=>{if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)};
+</script></body></html>

@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "ref": "NC3",
+  "local": "Barber Cape",
+  "reference": "Cape Hatteras Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Cape_hatteras_lighthouse_img_0529.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Dark spiral, octagonal two-tone plinth and high lantern."
+ },
+ {
+  "id": 2,
+  "ref": "ME63",
+  "local": "Cranberry Sound",
+  "reference": "West Quoddy Head Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:West_Quoddy_Head_Light_%28Lubec%2C_ME%29.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Narrow red courses, crimson crown and a low connection to the house."
+ },
+ {
+  "id": 3,
+  "ref": "NC4",
+  "local": "Kite Point",
+  "reference": "Cape Lookout Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Cape_Lookout_Lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Full-height diamond daymark on a lean pale tower."
+ },
+ {
+  "id": 4,
+  "ref": "ME64",
+  "local": "Thimble Rock",
+  "reference": "Whaleback Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:WhalebackLight2007.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Honey-grey stone courses, wide foot and black watch room."
+ },
+ {
+  "id": 5,
+  "ref": "FL37",
+  "local": "Twistwater",
+  "reference": "St. Augustine Light (New)",
+  "photo": "https://commons.wikimedia.org/wiki/File:StAugustineLighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Reverse light spiral with a red gallery under a dark lantern."
+ },
+ {
+  "id": 6,
+  "ref": "NC2",
+  "local": "Black Ribbon",
+  "reference": "Bodie Island Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Bodie_Island_Lighthouse%2C_July_2007.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Five contrasting bands and a low white entry."
+ },
+ {
+  "id": 7,
+  "ref": "NJ2",
+  "local": "Poppy Inlet",
+  "reference": "Barnegat Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:OldBarneyLight.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "A two-part tower with a deep red upper half."
+ },
+ {
+  "id": 8,
+  "ref": "FL29",
+  "local": "Ember Rise",
+  "reference": "Ponce de Leon Inlet Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Ponce_Inlet_Lighthouse_01.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Tall exposed red brick with small pale lintels and an iron gallery."
+ },
+ {
+  "id": 9,
+  "ref": "ME49",
+  "local": "Corinth Quay",
+  "reference": "Portland Breakwater Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Portland_ME_-_Bug_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Close-set classical brackets and a heavy white cornice."
+ },
+ {
+  "id": 10,
+  "ref": "ME11",
+  "local": "Rosehip Cottage",
+  "reference": "Cape Neddick Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Cape-Neddick-Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "White round shaft and a glazed link to a red-roofed cottage."
+ },
+ {
+  "id": 11,
+  "ref": "ME35",
+  "local": "Oilcan Bank",
+  "reference": "Lubec Channel Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Lubec_Channel_Lighthouse_Maine.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Black cylindrical base and two projecting watch decks."
+ },
+ {
+  "id": 12,
+  "ref": "MD10",
+  "local": "Fig Pier",
+  "reference": "Drum Point Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Drum_Point_Light_Dec_08.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maryland",
+  "cue": "Stilt house, red hip roof and a glazed upper lantern."
+ },
+ {
+  "id": 13,
+  "ref": "MI35",
+  "local": "Red Warehouse",
+  "reference": "Holland Harbor Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Holland_MI_-_Holland_Harbor_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Gabled red warehouse and its square tower."
+ },
+ {
+  "id": 14,
+  "ref": "MI7",
+  "local": "Two Shoals",
+  "reference": "Big Sable Point Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Big_Sable_Point_Lighthouse2.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "White ironwork interrupted by a broad dark belt."
+ },
+ {
+  "id": 15,
+  "ref": "FL1",
+  "local": "Needle Reef",
+  "reference": "Alligator Reef Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Alligator-reef-lh.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Pale skeletal piers built over a dark foot with a narrow core."
+ },
+ {
+  "id": 16,
+  "ref": "MD22",
+  "local": "Cherry Saucer",
+  "reference": "Seven Foot Knoll Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Seven_Foot_Knoll_Light.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maryland",
+  "cue": "A red circular keeper room lifted on spidery piles."
+ },
+ {
+  "id": 17,
+  "ref": "MI24",
+  "local": "Alder Channel",
+  "reference": "Grand Island East Channel Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Grand_Island_East_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Boarded signal house and projecting square tower."
+ },
+ {
+  "id": 18,
+  "ref": "NJ6",
+  "local": "Brick Cottage",
+  "reference": "East Point (Maurice River) Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Maurice_River_lighthouse%2C_Heislerville%2C_NJ_-_East_Point_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "An iron lantern perched on a low brick gable."
+ },
+ {
+  "id": 19,
+  "ref": "NC16",
+  "local": "Swallow Pier",
+  "reference": "Roanoke Marshes Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Roanoke_marshes_light.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Cross-braced pile dwelling with an overhanging deck."
+ },
+ {
+  "id": 20,
+  "ref": "MI10",
+  "local": "Paper Kite",
+  "reference": "Charlevoix South Pier Light Station",
+  "photo": "https://commons.wikimedia.org/wiki/File:CharlevoixLight.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "A flared square shaft rising from a lower open frame."
+ },
+ {
+  "id": 21,
+  "ref": "ME3",
+  "local": "Mousecliff",
+  "reference": "Bass Harbor Head Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Bass_harbor_head_light_20041002_123635_1.1504x1000.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "A low lantern beside the gable of a pale keeper home."
+ },
+ {
+  "id": 22,
+  "ref": "ME13",
+  "local": "Plover Rock",
+  "reference": "Cuckolds Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Cuckolds_Lighthouse_Maine1975.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "A low round shelter with a pronounced conical roof."
+ },
+ {
+  "id": 23,
+  "ref": "ME17",
+  "local": "Little Ferry",
+  "reference": "Doubling Point Range Lights",
+  "photo": "https://commons.wikimedia.org/wiki/File:Doubling_Point_Range_Lights_Maine.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Small white octagon with a dark cap above a landing."
+ },
+ {
+  "id": 24,
+  "ref": "ME20",
+  "local": "Gull House",
+  "reference": "Egg Rock Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Egg_Rock_Lighthouse_Maine.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Raised square watch room above a two-storey station."
+ },
+ {
+  "id": 25,
+  "ref": "ME24",
+  "local": "Tern Caisson",
+  "reference": "Goose Rocks Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Goose_Rocks_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "A pale lantern and tapered white drum on a black base."
+ },
+ {
+  "id": 26,
+  "ref": "ME28",
+  "local": "Covered Walk",
+  "reference": "Hendricks Head Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Hendricks_Head_Lighthouse_ME.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Low connecting roof and a short octagonal lantern turret."
+ },
+ {
+  "id": 27,
+  "ref": "ME41",
+  "local": "Outer Bar",
+  "reference": "Mount Desert Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Mount_Desert_%28Rock%29_Lighthouse_%281892_version%29_Maine.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Dark granite beside a long two-storey keeper wing."
+ },
+ {
+  "id": 28,
+  "ref": "ME45",
+  "local": "White Apple",
+  "reference": "Pemaquid Point Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Preston-pemaquid-lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Broad white foot, a low door shed and black lantern."
+ },
+ {
+  "id": 29,
+  "ref": "ME55",
+  "local": "Breakwater Inn",
+  "reference": "Rockland Harbor Breakwater Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Rockland_Harbor_Breakwater_Light_Maine.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Wide roof, two storeys and a small central tower."
+ },
+ {
+  "id": 30,
+  "ref": "ME59",
+  "local": "Dipper",
+  "reference": "Spring Point Ledge Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Spring_Point_Ledge_Lighthouse.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Stepped cylinder on a caisson and a dark watch band."
+ },
+ {
+  "id": 31,
+  "ref": "ME66",
+  "local": "Last Mill",
+  "reference": "Whitlocks Mill Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Whitlocks_mill_light.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maine",
+  "cue": "Short upper cylinder and round external walk."
+ },
+ {
+  "id": 32,
+  "ref": "MD1",
+  "local": "Shell Bank",
+  "reference": "Baltimore Harbor Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:BaltimoreLight.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maryland",
+  "cue": "A square pale pilot house over a broad round drum."
+ },
+ {
+  "id": 33,
+  "ref": "MD5",
+  "local": "Sugarloaf",
+  "reference": "Concord Point Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Havre_De_Grace_Maryland_Lighthouse_600.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maryland",
+  "cue": "Steep pale limewash with a narrow dark cap."
+ },
+ {
+  "id": 34,
+  "ref": "MD8",
+  "local": "Liquorice",
+  "reference": "Craighill Channel Upper Range Front Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Craighill_Cutoff_Front_Light.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maryland",
+  "cue": "Compact black and cream banding above a heavy apron."
+ },
+ {
+  "id": 35,
+  "ref": "MD21",
+  "local": "Scallop Shoal",
+  "reference": "Sandy Point Shoal Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Sandy_Point_Shoal_Light_MD1.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Maryland",
+  "cue": "Red square chamber and light roof rising from a rusty base."
+ },
+ {
+  "id": 36,
+  "ref": "NC1",
+  "local": "Fossil Point",
+  "reference": "Bald Head Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Old_Baldy_Lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Bare pale masonry on a tapered polygon shaft."
+ },
+ {
+  "id": 37,
+  "ref": "NC6",
+  "local": "Cinnamon Dune",
+  "reference": "Currituck Beach Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Currituck_lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Warm brickwork beneath a thin black balcony."
+ },
+ {
+  "id": 38,
+  "ref": "NC12",
+  "local": "Three Horizons",
+  "reference": "Oak Island Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Oak_Island_Lighthouse_Walkway.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Almost parallel walls with three long tonal bands."
+ },
+ {
+  "id": 39,
+  "ref": "NC13",
+  "local": "Heron Lawn",
+  "reference": "Ocracoke Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Ocracoke_island_lighthouse_img_0478.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "A short white gallery on unusually tapered masonry."
+ },
+ {
+  "id": 40,
+  "ref": "NC17",
+  "local": "Front Porch",
+  "reference": "Roanoke River Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Roanoke_River_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_North_Carolina",
+  "cue": "Square light over a low gabled veranda."
+ },
+ {
+  "id": 41,
+  "ref": "NJ5",
+  "local": "Buoy Lane",
+  "reference": "Conover Beacon",
+  "photo": "https://commons.wikimedia.org/wiki/File:Conover_Beacon_November_2013.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "Striped central core inside iron diagonal bracing."
+ },
+ {
+  "id": 42,
+  "ref": "NJ8",
+  "local": "Charcoal Range",
+  "reference": "Finns Point Range Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Finns_Point_October_2013.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "Narrow graphite lattice rising to a high lantern."
+ },
+ {
+  "id": 43,
+  "ref": "NJ12",
+  "local": "Red Cast",
+  "reference": "Miah Maull Shoal Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:MIAH_MAUL_SHOAL_LIGHTHOUSE%2C_CUMBERLAND_COUNTY%2C_NJ.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "A red iron sparkplug with an outward-flaring base."
+ },
+ {
+  "id": 44,
+  "ref": "NJ14",
+  "local": "Robin Shoal",
+  "reference": "Robbins Reef Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Robbinsreef2003.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "Two contrasting cylindrical levels with a small warm cap."
+ },
+ {
+  "id": 45,
+  "ref": "NJ16",
+  "local": "White Hook",
+  "reference": "Sandy Hook Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:SH_Light_crop.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "Pale facets behind a small red-roofed wing."
+ },
+ {
+  "id": 46,
+  "ref": "NJ18",
+  "local": "Copper Kettle",
+  "reference": "Ship John Shoal Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Ship_john_shoal_light.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_New_Jersey",
+  "cue": "Faceted roof with tiny dormers above a deep base."
+ },
+ {
+  "id": 47,
+  "ref": "FL4",
+  "local": "Amber Keys",
+  "reference": "American Shoal Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Americanshoal.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Iron piles gathered around a raised shelter in the lower third."
+ },
+ {
+  "id": 48,
+  "ref": "FL7",
+  "local": "Night Crossing",
+  "reference": "Cape Canaveral Light (New)",
+  "photo": "https://commons.wikimedia.org/wiki/File:Intelsat_IV-F5_Launch_-_GPN-2000-000639.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Seven broad courses, low vestibule and a watch above."
+ },
+ {
+  "id": 49,
+  "ref": "FL8",
+  "local": "Long White",
+  "reference": "Cape Florida Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Bill_Baggs_SP_Cape_Florida_Lighthouse04.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "A slender white tower beneath a pronounced dark balcony."
+ },
+ {
+  "id": 50,
+  "ref": "FL14",
+  "local": "Oyster Rack",
+  "reference": "Crooked River Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Carrabelle_lths04.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Split red and white ironwork, wider at the ground."
+ },
+ {
+  "id": 51,
+  "ref": "FL18",
+  "local": "Shrimping Ground",
+  "reference": "Fowey Rocks Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Fowey_Lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Double bracing and a light shelter in the dark frame."
+ },
+ {
+  "id": 52,
+  "ref": "FL20",
+  "local": "Sunwire",
+  "reference": "Gasparilla Island Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Boca_Grande_Entrance_Rear_Range_%28Gasperilla_Island_Lighthouse%29_%2816309903274%29.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Fine pale supports taper toward a pale balcony."
+ },
+ {
+  "id": 53,
+  "ref": "FL22",
+  "local": "Coral Trees",
+  "reference": "Jupiter Inlet Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Jupiter_Lighthouse.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "A coral-painted shaft, dark top and low ancillary roof."
+ },
+ {
+  "id": 54,
+  "ref": "FL28",
+  "local": "Pitch Pine",
+  "reference": "Pensacola Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:NAS_Pensacola%3Bvt15.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Short white lower segment beneath a tall black column."
+ },
+ {
+  "id": 55,
+  "ref": "FL30",
+  "local": "Veranda Bay",
+  "reference": "Port Boca Grande Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Gasparilla_Island_SP_lighthouse02.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "A wide shelter with a run of pale porch columns."
+ },
+ {
+  "id": 56,
+  "ref": "FL34",
+  "local": "Salt Wire",
+  "reference": "Sanibel Island Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:SanibelIslLight.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Central stair tube surrounded by dark tapered iron legs."
+ },
+ {
+  "id": 57,
+  "ref": "FL35",
+  "local": "Sunset Key",
+  "reference": "Sombrero Key Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:USCGSombrero_key_1971_sm.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "Copper-coloured frame and a pale lantern."
+ },
+ {
+  "id": 58,
+  "ref": "FL42",
+  "local": "Sea Oats",
+  "reference": "St. Marks Light (New)",
+  "photo": "https://commons.wikimedia.org/wiki/File:St-marks-lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Florida",
+  "cue": "A pale round tower close beside the keeper buildings."
+ },
+ {
+  "id": 59,
+  "ref": "MI1",
+  "local": "Garnet Pier",
+  "reference": "Alpena Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Lighthouse_at_Alpena_MI_2005-09.jpeg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "A vermilion lantern over an open pier frame."
+ },
+ {
+  "id": 60,
+  "ref": "MI6",
+  "local": "Red Library",
+  "reference": "Big Bay Point Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Bigbaypoint.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Tall square lookout over a dark red double house."
+ },
+ {
+  "id": 61,
+  "ref": "MI14",
+  "local": "White Freighter",
+  "reference": "DeTour Reef Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:DeTour_Reef_Light_Station_-_Michigan.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Slim square watch near the centre of a broad marine platform."
+ },
+ {
+  "id": 62,
+  "ref": "MI16",
+  "local": "Ember Station",
+  "reference": "Eagle Harbor Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:EagleHarbor.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Tall ochre corner turret with a charcoal cap over brick eaves."
+ },
+ {
+  "id": 63,
+  "ref": "MI22",
+  "local": "Apple Shed",
+  "reference": "Grand Haven South Pierhead Entrance Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:GrandHavenFrontLight.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Little black cap nested in the ridge of a bright boatshed."
+ },
+ {
+  "id": 64,
+  "ref": "MI28",
+  "local": "Sparrow Windows",
+  "reference": "Grand Traverse Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:The_Grand_Traverse_Lighthouse_on_Lake_Michigan.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Tall windows, shallow roof pitch and red trim over the gable."
+ },
+ {
+  "id": 65,
+  "ref": "MI43",
+  "local": "Shale Head",
+  "reference": "Ludington Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Ludington_North_Breakwater_Light.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "A stocky taper with a pronounced square foot, high dark deck."
+ },
+ {
+  "id": 66,
+  "ref": "MI58",
+  "local": "Copper Nail",
+  "reference": "Muskegon Breakwater Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:MuskegonBreakwaterLight.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Very narrow pier marker with an angular flared base."
+ },
+ {
+  "id": 67,
+  "ref": "MI65",
+  "local": "Checker Ferry",
+  "reference": "Poe Reef Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Poe_Reef_Light.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Contrasting upper and lower square sections on a wide caisson."
+ },
+ {
+  "id": 68,
+  "ref": "MI69",
+  "local": "The Collector",
+  "reference": "Port Austin Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Portaustinreef2.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Rust-coloured square tower with keeper rooms at its foot."
+ },
+ {
+  "id": 69,
+  "ref": "MI76",
+  "local": "Coal Barge",
+  "reference": "Round Island Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:USCGRoundIslandStIgnace.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "A rectangular lantern tower rising beside a pale gable."
+ },
+ {
+  "id": 70,
+  "ref": "MI100",
+  "local": "Civic Torch",
+  "reference": "William Livingstone Memorial Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Livingstone_lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Michigan",
+  "cue": "Pale upright piers frame long narrow shadows."
+ },
+ {
+  "id": 71,
+  "ref": "CA1",
+  "local": "Limestone Yard",
+  "reference": "Alcatraz Island Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Alcatraz_lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Angular stone tower set beside warm two-storey buildings."
+ },
+ {
+  "id": 72,
+  "ref": "CA14",
+  "local": "Fluted Wharf",
+  "reference": "Los Angeles Harbor Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Angels_Gate_light_crop.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Deep vertical black recesses punctuate a pale stepped tower."
+ },
+ {
+  "id": 73,
+  "ref": "CA24",
+  "local": "Ruby Bay",
+  "reference": "Point Cabrillo Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Point_Cabrillo_Lighthouse%2C_on_an_early_morning_in_February.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Square signal shaft tight against a red roof."
+ },
+ {
+  "id": 74,
+  "ref": "CA5",
+  "local": "Granite Cottage",
+  "reference": "Battery Point Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Battery_Point_Lighthouse%2C_Crescent_City.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Flagstone cottage, two stacks and red-pitched roof."
+ },
+ {
+  "id": 75,
+  "ref": "CA27",
+  "local": "Overlook House",
+  "reference": "Point Fermin Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Pointfermin.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Veranda and high square lantern above a deep gable."
+ },
+ {
+  "id": 76,
+  "ref": "CA33",
+  "local": "Low Steps",
+  "reference": "Point Reyes Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Point_Reyes_Lighthouse_in_December_2019.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Short tower with a bright folded cap by a store building."
+ },
+ {
+  "id": 77,
+  "ref": "CA44",
+  "local": "Swell Rock",
+  "reference": "St. George Reef Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Stgeorgereef.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_California",
+  "cue": "Deep rounded base below a blocky white upper tower."
+ },
+ {
+  "id": 78,
+  "ref": "WA15",
+  "local": "Portico",
+  "reference": "Mukilteo Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Mukilteo_Lighthouse_01.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Washington_(state)",
+  "cue": "Pale harbour house and short tower under a red hat."
+ },
+ {
+  "id": 79,
+  "ref": "EN10",
+  "local": "Long Legs",
+  "reference": "Burnham-on-Sea Low Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Burnham_low_light_geograph-498963-by-Steve--F.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Raised board daymark with a straight red vertical stripe."
+ },
+ {
+  "id": 80,
+  "ref": "EN19",
+  "local": "Sandstone Column",
+  "reference": "Pharos Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:PharosFwdJun2004.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Smooth sandstone shaft on a stepped base below a petite gallery."
+ },
+ {
+  "id": 81,
+  "ref": "EN20",
+  "local": "Bathing Pavilion",
+  "reference": "Beach Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Fleetwood_lower_lighthouse_-_geograph.org.uk_-_1081893.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "A pavilion base, a square walk and a separate raised lookout."
+ },
+ {
+  "id": 82,
+  "ref": "EN28",
+  "local": "Kipper Stairs",
+  "reference": "Herd Groyne Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Phare_Herd_Groyne_South_Shields_South_Tyneside_7.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Red square marker standing over tall splayed legs."
+ },
+ {
+  "id": 83,
+  "ref": "EN50",
+  "local": "Cage Point",
+  "reference": "Peninnis Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Lighthouse_at_Peninnis_Head%2C_St._Mary%27s_-_geograph.org.uk_-_325789.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Dark open framework below a short white head."
+ },
+ {
+  "id": 84,
+  "ref": "EN57",
+  "local": "Orange Drop",
+  "reference": "Ramsgate West Pier Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Ramsgate_Harbour_Lighthouse.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "A buoy-shaped white column and a vivid orange-red crown."
+ },
+ {
+  "id": 85,
+  "ref": "EN58",
+  "local": "Chalk Layers",
+  "reference": "Roker Pier lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Roker_North_pier_lighthouse._-_geograph.org.uk_-_496521.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Cream and rust masonry, narrowing in alternating courses."
+ },
+ {
+  "id": 86,
+  "ref": "EN69",
+  "local": "Town Clock",
+  "reference": "Teignmouth Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Teignmouth_lighthouse_%280044%29.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Stone time tower with a blue metal lookout."
+ },
+ {
+  "id": 87,
+  "ref": "EN94",
+  "local": "Storm Rack",
+  "reference": "Dovercourt High Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Tall_lighthouse_-_geograph.org.uk_-_539381.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "Tall black posts lifting a pale square lantern."
+ },
+ {
+  "id": 88,
+  "ref": "EN107",
+  "local": "Harbour Lookout",
+  "reference": "Harwich High Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:High_Lighthouse%2C_Harwich_-_geograph.org.uk_-_539191.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_England",
+  "cue": "A pronounced waist balcony above a brown octagonal foot."
+ },
+ {
+  "id": 89,
+  "ref": "FR5",
+  "local": "Pink Quarry",
+  "reference": "Ploumanac'h Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:France_Cotes_d_Armor_Cote_de_granit_rose_12.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_France",
+  "cue": "Blocky pink granite corners and a castle crown."
+ },
+ {
+  "id": 90,
+  "ref": "FR26",
+  "local": "Pilots Square",
+  "reference": "Phare de Roscoff",
+  "photo": "https://commons.wikimedia.org/wiki/File:Phare_de_Roscoff.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_France",
+  "cue": "A square white shaft with dark machicolations at its crown."
+ },
+ {
+  "id": 91,
+  "ref": "FR32",
+  "local": "Tide Palace",
+  "reference": "Cordouan Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Cordouan_2010_mar%C3%A9e_basse.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_France",
+  "cue": "Ornamental tiered stonework rising from a broad circular plinth."
+ },
+ {
+  "id": 92,
+  "ref": "FR40",
+  "local": "Salt Wedge",
+  "reference": "L'Armendèche Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Phare_Armandeche.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_France",
+  "cue": "A tall planar white wedge with long vertical shadow slots."
+ },
+ {
+  "id": 93,
+  "ref": "NL4",
+  "local": "Currant Frame",
+  "reference": "Stavoren Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Vuurtoren_Stavoren_13.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_the_Netherlands",
+  "cue": "Red open steelwork under a glass lantern with a red finial."
+ },
+ {
+  "id": 94,
+  "ref": "NL5",
+  "local": "Old Warehouse",
+  "reference": "Brandaris",
+  "photo": "https://commons.wikimedia.org/wiki/File:Brandaris_vuurtoren_Terschelling_01.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_the_Netherlands",
+  "cue": "A massive square tan tower with a small cap and pale band courses."
+ },
+ {
+  "id": 95,
+  "ref": "NL17",
+  "local": "Peppermint Strand",
+  "reference": "Westerlichttoren (Westenschouwen)",
+  "photo": "https://commons.wikimedia.org/wiki/File:Westerlichttoren.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_the_Netherlands",
+  "cue": "A broad red spiral, matching roof and a red gallery."
+ },
+ {
+  "id": 96,
+  "ref": "NL18",
+  "local": "The Belfry",
+  "reference": "Tall lighthouse of Westkapelle",
+  "photo": "https://commons.wikimedia.org/wiki/File:Leuchtturm_Westkapelle_1.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_the_Netherlands",
+  "cue": "Square historic belfry, paired high niches and a red beacon."
+ },
+ {
+  "id": 97,
+  "ref": "NL30",
+  "local": "Scarlet Dune",
+  "reference": "Scheveningen Lighthouse",
+  "photo": "https://commons.wikimedia.org/wiki/File:Vuurtoren_Scheveningen.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_the_Netherlands",
+  "cue": "Red metal facets with a white gallery rim and green crown."
+ },
+ {
+  "id": 98,
+  "ref": "CN4",
+  "local": "Berry House",
+  "reference": "Cape Bonavista Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:NLE_Bonavista2_tango7174.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Canada",
+  "cue": "Striking vertical red stripes across a multi-storey house."
+ },
+ {
+  "id": 99,
+  "ref": "CN9",
+  "local": "Raspberry Edge",
+  "reference": "Heart's Content Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:NL_2010-04-25_14-43-18_%284553040194%29.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Canada",
+  "cue": "A slim striped column with a snowy cap and muted red deck."
+ },
+ {
+  "id": 100,
+  "ref": "CN16",
+  "local": "Rosestone",
+  "reference": "Rose Blanche Light",
+  "photo": "https://commons.wikimedia.org/wiki/File:Rose_Blanche_Lighthouse_-_2012.JPG",
+  "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Canada",
+  "cue": "A compact granite keeper home joined to a square watch."
+ }
+]

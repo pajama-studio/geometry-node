@@ -1,0 +1,10 @@
+SHOP CATS | ART ASSET LICENCE
+Pajama Miniatures • Edition 1.0.0
+
+You have a non-exclusive licence to use and edit the art supplied in this download in personal and commercial finished projects. You may sell games, films, illustrations and other finished works you make with these assets. Credit is welcome and optional.
+
+Do not resell, publish, sublicense or share source assets as reusable files, on their own or in a collection. This includes the models, scenes, rig and motion data, textures, previews, embedded model data and edited variants. Distribute only the assets needed by your finished project as part of its build. Products intended to supply reusable versions of these assets are outside this licence.
+
+This licence grants rights only to art included in the edition you obtained. The free edition covers Pip and the mug. It does not grant access to any other cat. The full edition includes the same Pip model.
+
+Where a marketplace requires its own standard licence, that licence applies as required by that marketplace. Software and fonts are licensed separately. See SOFTWARE-LICENCE.txt and Studio/FONT-LICENCES.txt.

@@ -1,0 +1,14 @@
+{
+  "name": "longwind-route-source",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Studio tools for the Longwind miniatures. Local files only.",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "esbuild": "0.27.3",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.62.1",
+    "sharp": "0.34.5",
+    "three": "0.180.0"
+  }
+}

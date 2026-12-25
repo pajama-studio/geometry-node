@@ -1,0 +1,16 @@
+ONE MORE TURN   /   PAJAMA MINIATURES   /   1.0.0
+
+ART ASSET LICENCE
+
+You may use these art assets in finished personal and commercial projects,
+including games, films, animations and rendered images. You may edit
+the assets for those projects.
+
+You may not resell the assets on their own or share the source assets.
+This includes redistributing models, scenes, sound effects, animation
+tracks or preview footage as standalone files or in another asset pack.
+
+The licence above applies to art assets only. The optional Player.js file
+is separate software released under GPL-3.0-or-later. Source is included
+next to START.html. See SOFTWARE-GPL-3.0-or-later.txt. The restrictions
+on the art assets do not limit the rights granted under that licence.

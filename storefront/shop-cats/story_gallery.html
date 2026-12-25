@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#f4f3ed">
+ <title>A day with Shop Cats · Pajama Miniatures</title>
+ <link rel="icon" href="Gallery/mark.svg">
+ <link rel="stylesheet" href="Gallery/Pajama.css">
+ <link rel="stylesheet" href="Gallery/gallery.css">
+ <link rel="preload" as="image" href="<!-- FIRST -->">
+ <script defer src="Gallery/stills.js"></script>
+ <script defer src="Gallery/gallery.js"></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.2 20 12 7 19.8Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="page">
+<header>
+ <div class="brand"><img src="Gallery/mark.svg" alt="" width="28" height="28"><span>PAJAMA MINIATURES</span></div>
+ <h1>A day with Shop Cats<span>.</span></h1>
+ <button class="pill primary" id="whole"><svg aria-hidden="true"><use href="#play"/></svg>Watch the film<span class="duration">0:27</span></button>
+</header>
+<noscript>This gallery needs JavaScript to switch scenes. <a href="Media/Boards/00-A-Day-with-Shop-Cats.jpg">See all seven moments</a> or <a href="Media/A-Day-with-Shop-Cats.mp4">watch the film</a>.</noscript>
+<main>
+ <div class="spread">
+  <div id="hero">
+   <button class="open" id="full" aria-label="Enlarge the main picture"><img id="heroImg" src="<!-- FIRST -->" alt="Pip presses a bell while Soot waits by the bowl."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+   <video id="moment" playsinline muted loop preload="metadata" aria-label="Silent clip" hidden></video>
+   <button class="pill" id="hold" hidden>Back to still</button>
+  </div>
+  <aside aria-label="The story">
+   <div class="meta"><span id="clock"></span><span class="step" id="step"></span><button id="prev" type="button" class="round left" aria-label="Previous story"><svg aria-hidden="true"><use href="#arrow"/></svg></button><button id="next" type="button" class="round" aria-label="Next story"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+   <div class="copy" aria-live="polite" aria-atomic="true"><h2 id="title"></h2><p id="phrase"></p></div>
+   <div class="actions">
+    <button class="pill black" id="go"><svg aria-hidden="true"><use id="goIcon" href="#play"/></svg><span id="goLabel">Play moment</span></button>
+    <button class="link" type="button" id="closer" hidden>Slow motion</button>
+    <a id="storyCard" href="Media/Boards/01-Breakfast.jpg" class="link">Story card <span aria-hidden="true">↗</span></a>
+   </div>
+   <div class="insets" id="insets"></div>
+  </aside>
+ </div>
+ <nav aria-label="Seven moments" id="list"></nav>
+ <section class="details">
+  <div><p class="tag">In this scene</p><h3 id="actors"></h3><p id="moves"></p></div>
+  <div><p class="tag">Look closer</p><p id="notice"></p></div>
+  <div class="assets"><p class="tag">Open files</p><div><a class="link" id="clip" href="Media/Clips/01-Breakfast.mp4">MP4</a><a class="link" id="gif" href="Media/GIF/01-Breakfast.gif">GIF</a><a class="link" id="photo" href="Media/Stills/01a-Breakfast-Bell.jpg">Full photo</a></div></div>
+ </section>
+</main>
+<footer>
+ <p>These pictures use cats and actions from Shop Cats. The download includes the five original scenes. The new sets and prop motion were staged for this gallery.</p>
+ <div><a class="link" href="Media/Boards/00-A-Day-with-Shop-Cats.jpg">All seven in one picture</a><a class="link" href="Gallery/Captions.txt">Captions</a></div>
+</footer>
+</div>
+<dialog id="focus" aria-labelledby="focusTitle">
+ <div class="bar"><strong id="focusTitle"></strong><button class="round" id="done" aria-label="Close viewer" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+ <div class="screen">
+  <img id="photoBig" alt="" hidden>
+  <video id="film" playsinline controls preload="none" hidden aria-label="Seven stories in sequence with on-screen captions"></video>
+ </div>
+ <div class="bar last"><button id="earlier" class="round left" aria-label="Previous photo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  <a id="movingPhoto" class="link" href="Media/Close-ups/01-Pip-and-the-Bell.gif" hidden>Open GIF ↗</a>
+  <a class="link" href="Media/A-Day-with-Shop-Cats.mp4" id="direct">Open file</a>
+  <button id="later" class="round" aria-label="Next photo"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+</dialog>
+</body>
+</html>

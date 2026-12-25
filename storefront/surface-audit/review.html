@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>铃湾 | 建筑、树木与 LOD 检查</title>
+<link rel="stylesheet" href="Evidence/Pajama.css">
+<style>
+*{box-sizing:border-box}body{background:var(--bg-100);color:var(--ink);margin:0;font:650 16px/1.66 var(--font-sans),"PingFang SC",sans-serif}a{color:var(--accent);font-weight:830;text-underline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.17;letter-spacing:-.03em}h1{font-size:clamp(35px,4.65vw,71px)}h2{font-size:clamp(27px,3.3vw,48px);margin:14px 0 12px}h3{font-size:22px;margin:17px 0 10px}.dot{color:var(--accent)}main,header>div{width:min(93%,1380px);margin:auto}header{border-bottom:2px solid;background:var(--bg-200)}header>div,.row,nav,.links,footer,.pager,.call{display:flex;gap:21px;align-items:center;flex-wrap:wrap}header>div,footer,.row,.pager{justify-content:space-between}header>div{padding:20px 0}header b{font-weight:1000;font-size:22px}header b:before{content:"";display:inline-block;width:14px;height:14px;background:var(--brand-lime);border-radius:50%;border:2px solid;vertical-align:-1px;margin-right:10px}
+nav a{font-size:15px}small,.minor,figcaption,footer{color:var(--text-secondary);font-size:14px}section,footer{border-top:2px solid;padding:45px 0}.hero{padding:52px 0;border:0;display:grid;grid-template-columns:46% 50%;gap:4%;align-items:center}.hero p{font-size:18px;margin:20px 0 26px}.mono,td:nth-child(n+3),.pager,.label{font-family:var(--font-mono);font-variant-numeric:tabular-nums}.label{font-size:14px;letter-spacing:.04em;color:var(--accent);text-transform:uppercase;display:block;margin-bottom:12px}button,input,select,.primary{color:var(--ink);background:var(--bg-200);font:760 15px var(--font-sans),system-ui;border:1px solid var(--border-300);padding:10px 14px;border-radius:10px;min-height:46px;cursor:pointer}button:hover,select:hover{border-color:var(--accent)}.primary{display:inline-block;background:var(--brand-lime);color:var(--ink);border:2px solid;box-shadow:0 3px var(--ink);padding:13px 22px;font-weight:920;text-decoration:none}.primary:hover{box-shadow:0 1px var(--ink);transform:translateY(2px)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid;border-radius:16px;overflow:hidden;margin-bottom:48px;background:var(--bg-200)}.stats>div{padding:26px;border-left:1px solid var(--border-200)}.stats>div:first-child{border:0}.stats strong{display:block;font-weight:1000;font-size:clamp(32px,3.6vw,57px);letter-spacing:-.04em;line-height:1.25}.stats strong em{color:var(--accent);font-size:.72em;white-space:nowrap;font-style:normal}.stats p{font-size:14px;color:var(--text-secondary)}
+img{display:block;width:100%;height:auto;border:1px solid var(--border-200);border-radius:14px}figcaption{margin-top:9px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:25px 0 0}.wrap{max-width:100%;overflow-x:auto}table{background:var(--bg-200);width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 13px;text-align:right;border-bottom:1px solid var(--border-100)}th{white-space:nowrap;background:var(--ink);color:var(--bg-100);font-weight:760}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}td{font-weight:620;white-space:nowrap}.problem{color:var(--accent);font-weight:900;background:var(--accent-muted)}.explain{display:grid;grid-template-columns:1fr 1fr;gap:38px;max-width:1150px;margin:25px 0}
+.bar{display:flex;gap:11px;flex-wrap:wrap;align-items:end;margin:26px 0 16px}.bar label{display:flex;flex-direction:column;gap:5px;font-size:14px}.grow{flex:1;min-width:220px}input{cursor:text}.legend{padding:16px 22px;border-left:5px solid var(--accent);background:var(--bg-200);margin:14px 0 20px;font-weight:620}#results td:first-child{min-width:208px;max-width:340px;white-space:normal;overflow-wrap:anywhere}#results small{display:block;margin-top:3px;font-size:12px}.pager{font-size:14px;gap:12px;margin:20px 0}.pager button:disabled{opacity:.4;cursor:default}.links{gap:13px 24px;margin-top:24px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tabs button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}.tabs button{min-height:38px;padding:6px 13px}footer{padding:26px 0 42px}#photo{margin:24px auto 0;max-width:1050px}#photo img{max-height:720px;object-fit:contain;background:var(--bg-200)}#slots{margin-top:23px}#count{margin:14px 0 8px}
+@media(max-width:990px){.hero,.grid,.explain{grid-template-columns:1fr;gap:24px}.stats{grid-template-columns:repeat(2,1fr)}.stats>div{padding:17px;border-bottom:1px solid var(--border-200)}.stats>div:first-child{border-bottom:1px solid var(--border-200)}.stats>div:nth-child(3){border-left:none}.hero{padding:35px 0}.hero p{font-size:16px}.hero img{max-width:680px}.stats{margin-bottom:35px}.explain{gap:12px}nav{gap:12px}.label{font-size:12px}section{padding:32px 0}}
+@media(max-width:510px){.stats{grid-template-columns:1fr 1fr}.stats>div{padding:12px 9px}.stats strong{font-size:27px}.stats p{font-size:12px}.hero{gap:18px}nav{gap:16px}header>div{padding:12px 0;gap:8px}.bar label{width:100%;min-width:0}.bar input,.bar select{width:100%}.pager{font-size:12px;gap:6px}button,input,select,.primary{padding:10px 13px}.explain{margin:12px 0}.tabs button{font-size:13px}.legend{font-size:14px;padding:14px}}
+.filterline{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin:16px 0}
+.filterline label{display:flex;gap:8px;align-items:center;font-size:15px}.filterline input{width:19px;min-width:0;height:19px;accent-color:#6f3db4;padding:0;margin:0}
+tr.alt td{background:#eee7fa}tr.alt td:first-child{box-shadow:inset 4px 0 0 #6f3db4}
+.wrap td:first-child small{white-space:normal;overflow-wrap:anywhere;line-height:1.3}td:first-child{font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #6f3db4;outline-offset:3px}.links a{overflow-wrap:anywhere} #results code{font-size:13px}
+@media(max-width:460px){.stats strong,.stats strong em{font-size:clamp(18px,5.45vw,24px)}.stats strong{overflow-wrap:normal}.call{flex-wrap:wrap}nav{flex-wrap:wrap}h1{line-height:1.18}#query{max-width:100%}}
+.hero h1{white-space:nowrap;line-height:1.18;font-size:clamp(28px,4vw,47px)}
+@media(max-width:990px){.hero h1{font-size:clamp(22px,8.8vw,50px)}}
+.filterline [hidden]{display:none}
+</style></head><body>
+<header><div><b>Pajama Miniatures<span class="dot">.</span></b><nav><a href="#findings">问题</a><a href="#records">查模型</a><a href="#views">画面对照</a><a href="#handoff">交接</a></nav></div></header>
+<main>
+<section class="hero"><div>
+<span class="label">Bellwater &nbsp; / &nbsp; Surface review &nbsp; / &nbsp; 2026.12.21</span>
+<h1>建筑与树木重面检查<span class="dot">。</span></h1>
+<p>检查了游戏模型、长风原新建筑、树木和素材库。图中斜线是穿过车站的铁轨。将站房挪到轨道北侧后，近景和远景都留出约 1.32 米。</p>
+<div class="call"><a class="primary" href="#records">按模型和 LOD 查找 ↓</a><a href="Evidence/Breakdown/Game-by-level.csv" download>下载逐项对照</a></div></div>
+<figure><a href="Evidence/Station/Near.jpg"><img src="Evidence/Station/Near.jpg" alt="原车站压在铁轨上，修正后台阶朝向轨道，行李架退到线外"></a><figcaption>旧铁路 · 近景模型俯视投影　<a href="Evidence/Station/Far.jpg">查看远景</a></figcaption></figure>
+</section>
+<div class="stats">
+<div><small>同向完全重合</small><strong>1,449 <em>→ 0</em></strong><p>游戏的 479 个静态模型层级</p></div>
+<div><small>反向完全重合</small><strong>14,687 <em>→ 0</em></strong><p>包括原本背靠背的接缝</p></div>
+<div><small>绘制顺序影响的像素</small><strong>94,869 <em>→ 89</em></strong><p>10 个重点模型，每个 4 个视角</p></div>
+<div><small>新版树木重面</small><strong>0 <em>/ 3,000</em></strong><p>300 件独立文件和 2,700 项游戏静态与风动样本</p></div>
+</div>
+<section id="findings">
+<span class="label">01 &nbsp; / &nbsp; Diagnosis</span><h2>尚存的风险<span class="dot">。</span></h2>
+<p class="legend">校验完成的是独立修正副本。没有覆盖游戏项目、服务器或已售原包。相同平面的局部交叠、隐藏接缝和近距离平行面仍有保留。下表数值为三角形对数，多个细分面可能来自同一个接合处。</p>
+<div class="wrap" tabindex="0" aria-label="检查结果汇总"><table id="summary"><thead><tr><th>资料</th><th>模型层级 / 样本</th><th>完全同向</th><th>完全反向</th><th>局部同向</th><th>局部反向</th><th>近同向</th><th>近反向</th><th>零面积</th></tr></thead><tbody></tbody></table></div>
+<div class="explain"><div><h3>一层模型，一次绘制</h3><p>游戏中有 215 个近远景双层模型、42 个共用层和 7 个原生模型。树木另有三档。对距离阈值反复进出，实际检查对象数量、几何切换及释放。每次只绘制当前一档。不要把不同档位堆在同一原点同时显示。</p></div>
+<div><h3>怎样判断闪烁</h3><p>先比较三角面的三个顶点和朝向，再计算相交面积。两面共边不计重面。容易误判的位置再看颜色、材质和法线差别，并交换绘制顺序。台阶底面贴在路面上与两片不同色的重叠雨棚分开处理。</p></div></div></section>
+<section id="records"><div class="row"><div>
+<span class="label">02 &nbsp; / &nbsp; Model index</span><h2>逐件检查<span class="dot">。</span></h2></div><a class="primary" href="Evidence/Breakdown/All-tests.csv" download>下载全部 CSV ↓</a></div>
+<p>按英文物件名、文件名、分组或模型编号查找。例如 <b>Stand-Tea</b>、<b>tower50</b>、<b>013.glb</b> 或 <b>works/2,-2</b>。</p>
+<div class="tabs" id="quick"><button data-set="game">游戏原件</button><button data-set="candidate">修正副本</button><button data-set="mainland">长风原</button><button data-set="inland">长风原修正</button><button data-set="grove">树木独立包</button><button data-set="field">游戏树木</button><button data-set="field-motion">风动树木</button><button data-set="assets">素材库</button></div>
+<div class="bar">
+<label class="grow">模型或路径<input type="search" id="query" autocomplete="off" placeholder="输入模型名或编号"></label>
+<label>查验范围<select id="dataset"></select></label>
+<label>层级<select id="lod"><option value="">所有层级</option><option>Near</option><option>Mid</option><option>Far</option><option>Shared</option><option value="Native">Native</option><option value="Motion">Motion</option><option>Source</option><option>Test</option><option>Repaired</option><option>Generated</option><option>Garden</option><option>Library</option><option>Rest</option></select></label>
+<label>筛查条件<select id="flag"><option value="">全部记录</option><option value="same">同向完全重合</option><option value="exact">完全重合，含反向</option><option value="partial">局部共面</option><option value="parallel">近重面</option><option value="color">可测颜色差异</option><option value="zero">零面积</option></select></label>
+<button id="reset">重置</button></div>
+<div class="filterline"><label><input id="paired" type="checkbox"> 逐件对照原件与修正值</label><button id="export">导出筛选结果 ↓</button></div>
+<p id="count" class="minor" role="status"></p>
+<div class="wrap" tabindex="0" aria-label="逐条模型数据，可横向滚动"><table id="results"><thead><tr><th>物件 / 文件</th><th>层级</th><th>三角面</th><th>同向</th><th>反向</th><th>局部同向</th><th>局部反向</th><th>近同向</th><th>近反向</th><th>零面积</th><th>颜色差异</th></tr></thead><tbody></tbody></table></div>
+<div class="pager"><button id="previous">← 上一页</button><span id="position"></span><button id="next">下一页 →</button></div>
+<p class="minor">颜色差异是九个固定视角的等深采样中，颜色相差至少 2/255 的像素总数。仅适用于游戏的静态模型。上方的绘制顺序测试采用另一组实测画面，计量单位与判定条件不同。</p></section>
+<section id="views"><span class="label">03 &nbsp; / &nbsp; Visual checks</span><h2>交换绘制顺序<span class="dot">。</span></h2>
+<p>同一网格、同一相机，先后顺序调转。紫色标出任一颜色通道变化超过 5/255 的像素。点图可打开原尺寸。</p>
+<div class="tabs" id="photos"></div>
+<figure id="photo"><a id="large"><img id="chosen" alt="原顺序、反向绘制和差异像素"></a><figcaption id="caption"></figcaption></figure>
+</section>
+<section id="handoff">
+<span class="label">04 &nbsp; / &nbsp; Handoff</span><h2>修正文件与边界<span class="dot">。</span></h2>
+<div class="explain"><div><h3>游戏接入</h3><p>修正副本使用原文件名。207 个游戏文件对应 232 个资源名。已验证 714 次后台传输。必须同时核对二进制、注册表和输入哈希。长风原、港口地基和茶屋花架使用独立补丁。详细步骤在交接说明中。</p></div>
+<div><h3>保留的接缝</h3><p>素材库 2,072 个源文件中有 51 个含同向完全重面，分别生成了独立修正文件。另有四份旅店修正版消除了因坐标精度导致的退化面。背面接触和独立实体保留。投影测试不代表各引擎都不会出现闪烁。</p></div></div>
+<div class="links"><a class="primary" href="Review.md">查看交接说明 ↗</a><a href="Evidence/Breakdown/Remaining.csv">残余清单</a><a href="Evidence/Breakdown/Static-repairs.csv">素材对照</a><a href="Candidates/Mini-World/packet-checks.json">游戏文件映射</a><a href="Candidates/Longwind/Country-structures.patch">长风原补丁</a><a href="Evidence/Tea-House-Lane/Near-comparison.jpg">茶屋花架</a><a href="Evidence/Station/Far.jpg">车站远景</a><a href="Evidence/Breakdown/Quayside-precision.json">旅店黄铜件</a><a href="Evidence/Breakdown/Worker-transport.json">解码实测</a><a href="Evidence/Results.json">实测数据</a><a href="Game-overlay.zip" download>游戏集成候选包 ↓</a><a href="Source/README.md">GLB 检查脚本</a></div>
+</section>
+<footer><span>PAJAMA MINIATURES　／　内部查验 · 2026.12.21 多伦多</span><a href="Evidence/FONT-LICENCES.txt">字体许可</a></footer></main>
+<script src="Evidence/data.js"></script><script src="Evidence/inspect.js"></script>
+</body></html>

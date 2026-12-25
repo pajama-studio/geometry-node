@@ -1,0 +1,12 @@
+BOARDWALK | ART ASSET LICENCE
+Pajama Miniatures • 1.0.0
+
+A purchase gives you a non-exclusive licence to use and modify this collection in personal and commercial finished projects. You may sell the games, films, illustrations, videos and other finished works you create with it. Credit is appreciated and optional.
+
+Do not sell, publish, sublicense or share the source assets as reusable files, alone or in a collection. This restriction includes edited copies, the scenes, mesh and texture data, illustrations, vector templates, previews, animations, embedded model caches and art exported from the workshop. Distribute only the assets needed by your finished work within its build. A project whose main purpose is to give people reusable source assets is outside this licence.
+
+Your original artwork stays yours. Use only images you have permission to use. Adding your artwork to a board does not transfer ownership of the underlying model.
+
+This licence covers the art, models and scenes. The interactive workshop program and bundled fonts have their own licences. See SOFTWARE-LICENCE.txt and Guide/FONT-LICENCES.txt.
+
+Where the marketplace requires its own standard licence, that licence applies to the purchase as required by the marketplace.

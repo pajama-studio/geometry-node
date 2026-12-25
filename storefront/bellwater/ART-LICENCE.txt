@@ -1,0 +1,17 @@
+BELLWATER   /   LAKESIDE FIRE & RESCUE   /   1.0.0
+ART ASSET LICENCE
+Copyright 2026 Pajama Miniatures
+
+You may use the art assets in finished personal and commercial projects.
+These projects may include rendered images, animation and games.
+
+You may not resell the assets on their own or share the source assets.
+This includes distributing the source models in another asset pack.
+The same terms apply to the art embedded in Fleet Studio and to the model
+files it exports.
+
+Software has separate terms. The optional Bellwater add-on is licensed
+under GPL-3.0-or-later. Its licence is in Add-on/GPL-3.0-or-later.txt.
+The local viewer, export interface and guide scripts are covered by
+STUDIO-SOFTWARE.txt. The art restrictions do not apply to that software.
+

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Town at Work · The cast in motion</title>
+<style>
+:root{--ink:#193d36;--light:#f9f5eb;--russet:#8d4023;--dim:#49625b;--line:#c9c5b7;--rule:#32594b;--cream:#fffdf6;--serif:"Iowan Old Style",Georgia,"Times New Roman",serif;--sans:"Avenir Next","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--light);font-family:var(--sans);font-size:16px;line-height:1.4}
+main{width:min(1420px,94%);margin:0 auto 48px}
+header,footer,.buttons,.pick,.meta,.switch,.bar,.selectors{display:flex;align-items:center;gap:1em}
+header,footer,.pick,.meta{justify-content:space-between}
+header{padding:19px 0;border-bottom:1.5px solid var(--ink)}
+header div{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.mark{color:var(--russet);text-transform:uppercase;letter-spacing:.16em;font-weight:800;font-size:12px}
+.wordmark{font-family:var(--serif);font-size:26px;font-weight:bold;letter-spacing:-.04em}
+.dot{height:5px;width:5px;background:var(--russet);border-radius:50%}
+a{color:var(--ink);text-underline-offset:4px}
+a:hover{color:var(--russet)}
+button,input,select{font:inherit;color:inherit}
+button,.btn,select,input[type=search]{border:1px solid var(--line);background:transparent;padding:.57em .92em;border-radius:6px}
+button,.btn,select{cursor:pointer;font-weight:650}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #bc672b;outline-offset:3px}
+button:hover,.btn:hover{border-color:var(--ink);background:#eee9db}
+button[aria-pressed=true],button.active,.primary{color:var(--cream);background:var(--ink);border-color:var(--ink)}
+button[disabled]{opacity:.45;cursor:default}
+.btn{text-decoration:none;font-size:14px;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:bold;text-transform:uppercase;color:var(--russet)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);line-height:1.07;text-wrap:balance}
+h1{font-size:clamp(34px,4vw,58px);letter-spacing:-.04em}
+h2{font-size:clamp(28px,3vw,42px);letter-spacing:-.025em}
+h3{font-size:clamp(25px,2.5vw,36px)}
+.pick{margin:26px 0 20px}
+.pick div p{margin-bottom:5px}
+.buttons,.switch,.bar{gap:7px}
+.buttons button{font-weight:600;white-space:nowrap}
+.buttons select{max-width:min(40vw,276px);font-size:16px}
+.viewport{position:relative;overflow:hidden;background:#e7dfd3;aspect-ratio:1920/632}
+video{display:block;max-width:none;width:100%;height:auto}
+#screen{background:#e7dfd3}
+#film{position:absolute;left:0;top:0}
+#film[hidden]{display:none}
+#wait{position:absolute;top:45%;left:3%;right:3%;text-align:center}
+#screen[aria-busy=true] #film{opacity:.05}
+#screen[aria-busy=false] #wait{display:none}
+#names{display:grid;grid-template-columns:repeat(5,1fr);background:var(--cream);border-bottom:1px solid var(--line)}
+#names button{padding:16px 4px 18px;border-radius:0;border:0;border-top:4px solid transparent;overflow-wrap:anywhere;text-align:center}
+#names button.active{color:var(--ink);background:#f1ebdc;border-top-color:var(--russet)}
+#names strong{display:block;font-family:var(--serif);line-height:1.13;font-size:clamp(17px,1.65vw,23px);margin-top:5px}
+#names .eyebrow{letter-spacing:.09em;font-size:11px}
+#names .event{display:block;line-height:1.24;font-size:clamp(12px,1.1vw,15px);margin-top:5px;font-style:italic;font-weight:500;color:var(--dim)}
+#stage.single{display:grid;grid-template-columns:minmax(240px,410px) minmax(0,1fr);background:#efe9db;align-items:center}
+#stage.single .viewport{aspect-ratio:384/632;width:100%}
+.single video{width:500%}
+#caption{padding:22px 0;display:grid;grid-template-columns:minmax(210px,32%) 1fr auto;gap:1em;align-items:center}
+#caption p{color:var(--ink);font-family:var(--serif);font-size:clamp(20px,2vw,30px);line-height:1.26}
+#caption .eyebrow{margin-bottom:8px}
+#caption small{display:block;font-size:14px;color:var(--dim);margin-top:8px}
+#caption button{justify-self:end}
+#stage.single #caption{display:flex;align-items:flex-start;flex-direction:column;padding:24px clamp(28px,6vw,92px)}
+.single #caption h3{font-size:clamp(36px,4.8vw,68px)}
+.single #caption p{max-width:31ch}
+#nextname{display:none}
+.single #nextname{display:flex;gap:8px}
+.bar{margin:14px 0;min-width:0;flex-wrap:wrap}
+.bar button,.bar select{height:42px;font-size:15px;padding:.4em .82em}
+.bar #play{min-width:80px}
+#scrub{flex:1;min-width:90px;appearance:auto;accent-color:var(--russet);cursor:ew-resize}
+output{font-variant-numeric:tabular-nums;font-size:14px;min-width:61px;text-align:center}
+#directory{margin:20px 0 36px;border-top:2px solid var(--rule);padding-top:26px}
+#search{min-width:16em;flex:1;background:var(--cream)}
+.selectors{gap:12px;flex-wrap:wrap;margin:18px 0}
+#count{font-weight:650;display:block;min-width:68px}
+#people{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 18px}
+#people button{display:flex;align-items:center;text-align:left;gap:12px;border-radius:0;border:0;border-top:1px solid var(--line);padding:10px 6px;line-height:1.22;overflow-wrap:anywhere}
+#people button.selected{background:#e7e0cf;box-shadow:inset 3px 0 var(--russet)}
+#people .num{font-weight:600;font-variant-numeric:tabular-nums;color:var(--russet);font-size:13px}
+#people small{display:block;color:var(--dim);font-size:13px;font-weight:500;margin-top:.22em}
+footer{padding-top:20px;border-top:1px solid var(--line);align-items:baseline;color:var(--dim);font-size:14px}
+footer span{max-width:84ch}
+[hidden]{display:none!important}
+@media(max-width:950px){#people{grid-template-columns:repeat(3,minmax(0,1fr))} .pick{align-items:flex-start;flex-direction:column}.buttons select{max-width:65vw}.buttons{width:100%}.buttons select{flex:1}#caption{grid-template-columns:1fr 1fr}#caption p{grid-column:1/-1;grid-row:2}#caption button{grid-column:2;grid-row:1}.single #caption{padding:24px!important}#stage.single{grid-template-columns:minmax(200px,40%) minmax(0,1fr)}}
+@media(max-width:640px){
+main{width:94%}header{padding:13px 0}.dot{display:none}header div{gap:2px;flex-direction:column;align-items:flex-start}.mark,.eyebrow{font-size:10px}.wordmark{font-size:21px}.btn{font-size:13px}.pick{margin:17px 0 12px;gap:14px}.buttons{gap:4px}.buttons button{padding:.65em;font-size:14px}.buttons select{min-width:0;max-width:100%;font-size:14px;padding:.63em .25em}.viewport{margin:0 -3.19%}#names{margin:0 -3.19%}#names .event{display:none}#names .eyebrow{font-size:9px;letter-spacing:0}#names strong{font-family:var(--sans);font-size:11px}#names button{padding:6px 2px 9px}.bar{gap:5px}.bar #scrub{order:5;min-width:75%;min-height:24px}.bar output{order:6}.bar #speed{margin-left:auto}#caption{padding:10px 0 16px;gap:10px}#caption button{font-size:14px}#caption small{font-size:12px}#stage.single{display:block}.single .viewport{max-width:50vw;margin:0 auto}.single #caption{padding:16px!important}.single #caption h3{font-size:29px}.single #caption p{font-size:19px;max-width:none}.single #caption small{margin:0}#stage.single button{font-size:14px}#people{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}#people button{font-size:14px;gap:6px}#people .num{font-size:11px}#people small{font-size:11px}#search{min-width:0;width:100%}.selectors #team{max-width:72%}.selectors{gap:8px}footer{flex-direction:column}}
+.preview-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.preview-links #paired{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+@media(max-width:540px){.preview-links{flex-direction:column;gap:4px}.preview-links a{font-size:12px;padding:.43em .55em}header{gap:5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span class="mark">Pajama Miniatures</span><span class="dot"></span><span class="wordmark">Town at Work</span></div>
+<nav class="preview-links"><a class="btn" id="paired" href="Duets/Duets.html">Try a duet</a><a class="btn" id="all" href="../Town-at-Work-All-100.mp4">Watch all 100 · 1:20</a></nav>
+</header>
+<section id="top" aria-label="Performance viewer">
+<div class="pick">
+<div><p class="eyebrow" id="chapter"></p><h1 id="title">The cast in motion</h1></div>
+<div class="buttons">
+<button type="button" id="prev" aria-label="Previous group">←</button>
+<select id="group" aria-label="Choose a group"></select>
+<button type="button" id="next" aria-label="Next group">→</button>
+<a href="#directory" class="btn">Find a role</a>
+</div>
+</div>
+<div id="stage">
+<div class="viewport" id="screen" aria-busy="true">
+<div id="wait">Opening clip…</div>
+<video id="film" playsinline muted loop preload="auto" aria-label="Performance, silent"></video>
+</div>
+<div id="inset"></div>
+</div>
+<nav id="names" aria-label="Cast in this group"></nav>
+<div class="bar">
+<button id="play" class="primary" type="button">Play</button>
+<button id="back" type="button" aria-label="Step back one frame">−1</button>
+<button id="forward" type="button" aria-label="Step forward one frame">+1</button>
+<input id="scrub" type="range" min="1" max="96" value="1" step="1" aria-label="Animation frame">
+<output id="time" for="scrub">01 / 96</output>
+<select id="speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select>
+<button id="pose" type="button">Key pose</button>
+</div>
+<div id="below">
+<div id="caption" aria-live="polite">
+<div><div class="eyebrow" id="who"></div><h3 id="story"></h3></div>
+<div><p id="note"></p><small id="tool"></small></div>
+<button id="solo" type="button">Solo view</button>
+<div id="nextname"><button id="last" type="button">← Previous</button><button id="more" type="button">Next →</button></div>
+</div>
+</div>
+</section>
+<section id="directory">
+<div class="meta"><h2>Find a moment</h2><a href="#top">Back to stage</a></div>
+<div class="selectors">
+<input type="search" id="search" autocomplete="off" placeholder="Search by job, name, prop or action" aria-label="Search cast">
+<select id="team" aria-label="Filter by team"><option value="">All teams</option></select>
+<button type="button" id="reset">Clear</button>
+<span id="count" aria-live="polite"></span>
+</div>
+<div id="people"></div>
+<p id="empty" hidden>Try another name, tool or action.</p>
+</section>
+<footer><span>Each four-second loop shows the original 24 fps character action. Select a name below the stage to read the scene. In solo view, use the arrow keys to change roles. Space plays or pauses. The frame controls inspect one pose at a time.</span><a href="#top">Back to stage ↑</a></footer>
+</main>
+<script>
+'use strict';
+const cast=__ROSTER__;
+const q=id=>document.getElementById(id),clip=q('film'),two=n=>String(n).padStart(2,'0'),three=n=>String(n).padStart(3,'0');
+const chapters=cast.filter((_,i)=>i%5===0);
+let actor=0,series=-1,single=false,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const opt=(node,value,text)=>node.add(new Option(text,value));
+const btn=(label,handler,kind='')=>{const b=document.createElement('button');b.type='button';b.className=kind;b.addEventListener('click',handler);if(label)b.textContent=label;return b};
+function label(tag,cls,str){const x=document.createElement(tag);x.className=cls;x.textContent=str;return x}
+for(const [k,c] of chapters.entries())opt(q('group'),k,three(k*5+1)+'–'+three(k*5+5)+'   '+c.team);
+for(const name of new Set(cast.map(x=>x.team)))opt(q('team'),name,name);
+function repaint(){
+ const p=cast[actor];
+ q('stage').classList.toggle('single',single);
+ q('names').hidden=single;
+ q(single?'inset':'below').append(q('caption'));
+ q('solo').textContent=single?'Show all five':'Solo view';
+ q('solo').setAttribute('aria-pressed',String(single));
+ clip.style.left=single?-100*(actor%5)+'%':'0';
+ clip.setAttribute('aria-label',single?p.job+', '+p.moment:chapters[series].team+', five people in motion');
+ q('chapter').textContent='Group '+two(series+1)+' of 20   /   '+(single?'Solo view':'Five people in motion');
+ q('title').textContent=single?p.job:p.team;
+ q('who').textContent=three(p.number)+'   /   '+p.person+'   ·   '+p.job;
+ q('paired').href='Duets/Duets.html?left='+p.number;
+ q('story').textContent=p.moment;
+ q('note').textContent=p.note;
+ q('tool').textContent=p.kit+'   ·   '+p.hand+' hand'+(p.hand==='Both'?'s':'');
+ q('group').value=String(series);
+ q('names').replaceChildren();
+ for(let i=0;i<5;i++){
+   const n=series*5+i,r=cast[n],b=btn('',()=>show(n,n===actor&&!single?true:false));
+   b.classList.toggle('active',n===actor);b.setAttribute('aria-pressed',String(n===actor));
+   b.append(label('span','eyebrow',three(r.number)+' · '+r.person),label('strong','',r.job),label('span','event',r.moment));q('names').append(b);
+ }
+ for(const b of q('people').children)b.classList.toggle('selected',Number(b.dataset.number)===p.number);
+}
+function sync(){const f=1+Math.min(95,Math.floor((clip.currentTime||0)*24+.0002));q('scrub').value=f;q('time').textContent=two(f)+' / 96'}
+function paint(){if(!clip.paused)sync();requestAnimationFrame(paint)}
+function go(flag){playing=flag;if(flag){if(clip.readyState>=2)clip.play().catch(()=>{playing=false;q('play').textContent='Play'})}else clip.pause();q('play').textContent=flag?'Pause':'Play'}
+function show(n,solo=single){
+ actor=(n+cast.length)%cast.length;single=solo;
+ const s=Math.floor(actor/5);
+ if(s!==series){
+  series=s;const key='Clips/Shift-'+two(series+1);
+  q('screen').setAttribute('aria-busy','true');q('wait').textContent='Opening clip…';
+  clip.pause();clip.poster=key+'.jpg';clip.src=key+'.mp4';clip.load();
+ }
+ repaint();
+}
+clip.addEventListener('loadeddata',()=>{q('screen').setAttribute('aria-busy','false');clip.playbackRate=Number(q('speed').value);sync();go(playing)});
+clip.addEventListener('error',()=>{q('wait').textContent='Keep the Clips folder next to this page and open it in a browser with H.264 playback.';go(false)});
+clip.addEventListener('seeked',sync);
+function seek(n){if(clip.readyState<1)return;go(false);n=((n-1+96)%96)+1;clip.currentTime=(n-1+.15)/24;sync()}
+q('speed').onchange=()=>clip.playbackRate=Number(q('speed').value);
+q('pose').onclick=()=>seek(cast[actor].frame);
+q('back').onclick=()=>seek(Number(q('scrub').value)-1);q('forward').onclick=()=>seek(Number(q('scrub').value)+1);
+q('play').onclick=()=>go(clip.paused);q('scrub').oninput=e=>seek(Number(e.target.value));
+q('solo').onclick=()=>show(actor,!single);
+q('next').onclick=()=>show(5*(series+1));q('prev').onclick=()=>show(5*(series-1));
+q('group').onchange=e=>show(5*Number(e.target.value));q('last').onclick=()=>show(actor-1,true);q('more').onclick=()=>show(actor+1,true);
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||/^(INPUT|SELECT)$/.test(e.target.tagName))return;
+ if(e.code==='Space'&&!/^(BUTTON|A)$/.test(e.target.tagName)){e.preventDefault();go(clip.paused)}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(actor+(e.key==='ArrowLeft'?-1:1))}
+ if(e.key==='Escape'&&single)show(actor,false);
+});
+function list(){
+ const words=q('search').value.toLowerCase().trim().split(/\s+/);
+ const group=q('team').value;q('people').replaceChildren();
+ for(const p of cast){
+   const subject=[p.person,p.job,p.kit,p.moment,p.note,p.team,three(p.number)].join(' ').toLowerCase();
+   if((group&&group!==p.team)||!words.every(w=>subject.includes(w)))continue;
+   const b=btn('',()=>{show(p.number-1,true);q('top').scrollIntoView({block:'start'});q('solo').focus({preventScroll:true})});
+   b.dataset.number=p.number;b.classList.toggle('selected',p.number===actor+1);
+   const info=label('span','',p.job);info.append(label('small','',p.moment));
+   b.append(label('span','num',three(p.number)),info);q('people').append(b);
+ }
+ const n=q('people').children.length;
+ q('count').textContent=n+' / '+cast.length;q('empty').hidden=!!n;
+}
+q('search').oninput=list;q('team').onchange=list;q('reset').onclick=()=>{q('team').value='';q('search').value='';list()};
+const requested=Number(new URLSearchParams(location.search).get('actor'));
+list();if(Number.isInteger(requested)&&requested>=1&&requested<=100)show(requested-1,true);else show(0);paint();
+</script>
+</body>
+</html>

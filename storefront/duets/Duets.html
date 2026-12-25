@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'self' file:; script-src 'self' file:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Duets · Town at Work · Pajama Miniatures</title>
+<link rel="stylesheet" href="Duets.css">
+<script src="Cast.js" defer></script>
+<script src="Assemble.js" defer></script>
+<script src="Motion.js" defer></script>
+<script src="Stage.js" defer></script>
+<script src="Duets.js" defer></script>
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="mark">Pajama Miniatures</span><span class="dot"></span>Town at Work</div><a href="../Index.html" id="return">← All 100 performances</a></header>
+<section class="heading">
+<div class="introduction"><p class="tag">Duets &nbsp; / &nbsp; Two characters in four seconds</p><h1 id="title">The last bar</h1><p id="story"></p></div>
+<div class="pick"><label for="scene" class="tag">Choose a scene</label><div class="row">
+<button type="button" id="prev" aria-label="Previous scene">←</button>
+<select id="scene"></select>
+<button type="button" id="next" aria-label="Next scene">→</button>
+</div></div>
+</section>
+<noscript>Open this local directory in a browser with JavaScript enabled.</noscript>
+<div class="studio">
+<section class="picture" aria-label="Motion viewer">
+<div class="switch"><div class="row"><button id="films" aria-pressed="true">Film strips</button><button id="model" disabled aria-pressed="false">3D stage</button></div>
+<p id="mode">Original camera angles</p></div>
+<div id="screen">
+<div id="strips" aria-busy="true">
+<div class="window"><video id="va" loop playsinline muted preload="auto" aria-label="Performer A"></video></div>
+<div class="window"><video id="vb" loop playsinline muted preload="auto" aria-label="Performer B"></video></div>
+<p id="wait" role="status">Opening the two clips…</p>
+</div>
+<div id="stage" hidden>
+<canvas id="gl" tabindex="0" aria-label="Paired performance. Drag to orbit, shift and drag to pan. Use the plus and minus keys to zoom."></canvas>
+<canvas id="rig" aria-hidden="true"></canvas>
+</div>
+<span class="slug" id="namea"></span><span class="slug b" id="nameb"></span>
+</div>
+<div id="camera" hidden>
+<button id="reset">Reset</button><button id="front">Front</button><button id="spin" aria-label="View from behind">Back</button>
+<select id="focus" aria-label="Follow an actor or a detail"><option value="all">Both actors</option></select>
+<button id="skeleton" aria-pressed="false">Rig</button>
+</div>
+<div class="controls">
+<div class="rail"><span id="ma"></span><span id="mb"></span><input id="scrub" min="1" max="96" value="1" type="range" step="1" aria-label="Performance frame"></div>
+<div class="transport">
+<button id="play" class="primary">Play</button><button id="back" aria-label="Back one frame">−1</button><button id="forward" aria-label="Forward one frame">+1</button>
+<output id="counter" for="scrub">01 / 96</output>
+<select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option></select>
+</div>
+<div class="cues"><button id="cuea"></button><button id="cueb"></button></div>
+</div>
+</section>
+<aside>
+<section aria-labelledby="actors">
+<div class="sub"><h2 id="actors">Cast</h2><button class="thin" id="swap">Swap places ⇄</button></div>
+<div class="cast">
+<label><span class="chip">A</span><select id="a" aria-label="Left performer"></select></label>
+<label><span class="chip b">B</span><select id="b" aria-label="Right performer"></select></label>
+</div>
+<div class="sub timebox"><label for="delay">B’s timing</label><output id="offset" for="delay"></output></div>
+<div class="delay"><button id="earlier" aria-label="One frame earlier">−</button><input type="range" id="delay" min="-36" max="36" value="0" step="1"><button id="later" aria-label="One frame later">+</button></div>
+<div class="sub"><button class="thin" id="sync">Start together</button><button class="thin" id="match">Match key poses</button></div>
+</section>
+<section class="assembly" aria-labelledby="build">
+<h2 id="build">Stage the pair</h2>
+<div class="angles">
+<label>Turn inward<select id="angle"><option value="0">0°</option><option value="24">24°</option><option value="48">48°</option></select></label>
+<label>Extra space<select id="extra"></select></label>
+</div>
+<p id="space"></p>
+<p id="how">For 3D and export, select both original GLBs from <strong>Town-at-Work / Characters</strong> or load all 100 at once. Files stay on this device.</p>
+<ul id="needs"></ul>
+<div class="row files"><button id="browse">Choose GLBs</button><input id="files" type="file" hidden multiple accept=".glb"><button id="forget" class="thin" disabled>Clear</button></div>
+<p id="status" role="status"></p>
+<button id="save" class="primary" disabled>Save animated GLB ↓</button>
+</section>
+</aside>
+</div>
+<div id="notes">
+<section>
+<p class="tag">A &nbsp; / &nbsp; <span id="storya"></span></p>
+<h3 id="linea"></h3><p id="notea"></p>
+</section>
+<section>
+<p class="tag">B &nbsp; / &nbsp; <span id="storyb"></span></p>
+<h3 id="lineb"></h3><p id="noteb"></p>
+</section>
+<section class="card">
+<p class="tag">Keep this timing</p>
+<label for="code">Copy the cue code or paste a saved one.</label>
+<div class="row"><input id="code" spellcheck="false" autocomplete="off" maxlength="37" aria-describedby="notice"><button id="use">Apply</button></div>
+<span id="notice" role="status"></span>
+</section>
+</div>
+<details>
+<summary>Watching, timing and export</summary>
+<div class="tips">
+<p><strong>Film strips</strong> show the two original takes side by side. They show the timing only. The two people keep their own camera angles. The scene titles suggest stories you could put around those performances. Extra scenery, passing animals and sounds are left to your imagination.</p>
+<p><strong>Timing</strong> is relative to A. The loop wraps around a four-second circle at 24 fps. If B arrives late, you see the end of B’s previous loop first. Choose a named cue to compare the two poses. Space plays or pauses. Left and right step through the frames.</p>
+<p><strong>3D stage</strong> uses exactly the GLB that you can save. Turn and spacing apply here. Drag to orbit, shift-drag to pan, scroll to zoom. Try a hand close-up and enable the rig overlay. WebGL 2 is needed for this view. You can still export without it.</p>
+<p><strong>Save</strong> produces two 57-joint skins in one four-second take, with equipment. Set your timeline to 24 fps and play frames 0–95 after importing in Blender. Frame 96 repeats frame 0. The walk and Blender controls stay in the original pack. The lighting, floor, camera and rig overlay are for preview.</p>
+<p><strong>Spacing</strong> reserves the full sideways reach of both actions, including props, at every source frame. An extra 12 cm or more separates the two marked ranges. The distance shown is between the two roots. New poses and in-between frames need their own contact checks.</p>
+<p><strong>Art and software</strong> have separate terms. Models and exported art follow the original art licence. Use them in finished projects. Keep source assets private. This viewer’s program code is distributed under <a href="GPL-3.0-or-later.txt">GPL-3.0-or-later</a>. See the <a href="Notes.txt">offline notes</a>.</p>
+</div>
+</details>
+<footer><span>Town at Work &nbsp; / &nbsp; Duets</span><span>100 characters &nbsp; · &nbsp; 16 scene ideas &nbsp; · &nbsp; 24 fps</span></footer>
+</main>
+</body>
+</html>

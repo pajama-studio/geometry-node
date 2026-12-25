@@ -1,0 +1,20 @@
+DUETS   /   TOWN AT WORK   /   PAJAMA MINIATURES   /   1.0.0
+
+ART ASSET LICENCE
+
+You may use the art assets in finished personal and commercial projects,
+including games, films, animations and rendered images. You may edit the
+assets for those projects.
+
+You may not resell the assets on their own or share source assets.
+This includes distributing standalone characters, models, animation
+files or scenes, or bundling them in another asset pack.
+
+The artwork includes the art in the Blender file, GLBs, stills, character
+data in People, the catalogue in Cast.js and exported models. All of that
+art is covered by the terms above.
+
+The viewer and assembly program code are separate software released under
+GPL-3.0-or-later. Their editable HTML, JavaScript and CSS source accompanies
+START.html. See GPL-3.0-or-later.txt. The restrictions on artwork do not
+affect the rights granted by the software licence.

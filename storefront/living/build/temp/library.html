@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>铃湾微缩资产库 · Pajama Miniatures</title>
+<style>
+@@PAJAMA@@
+*{box-sizing:border-box}
+body{margin:0;font:550 16px/1.55 var(--font-sans),"PingFang SC","Noto Sans SC",sans-serif;color:var(--ink);background:var(--bg-100);overflow-wrap:anywhere}
+main,footer{margin:auto;padding:0 36px;max-width:1380px}
+footer{padding-block:28px 90px;font-size:13px;color:var(--text-secondary)}
+button,input{font:inherit;color:inherit}
+a,button{font-weight:790;text-decoration:none;cursor:pointer}
+a{color:var(--accent);text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent-hover)}
+button,.key{background:var(--bg-200);border:1.35px solid var(--ink);border-radius:8px;color:var(--ink);font-size:14px;min-height:39px;padding:8px 13px;display:inline-flex;justify-content:center;align-items:center;text-decoration:none;line-height:1.24}
+button:hover,.key:hover{background:var(--bg-300);color:var(--ink)}
+.primary,.primary:hover{background:var(--brand-lime);box-shadow:0 2px var(--ink);color:var(--ink)}
+.primary:hover{transform:translateY(-1px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0} h2{font-size:22px;font-weight:900;letter-spacing:-.02em}
+small,code,.label,.counter{font:690 12px/1.5 var(--font-mono),"PingFang SC",monospace}
+.top,.bar,.brand,.links,.wrap,.bottom{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top,.bar,.wrap,.bottom{justify-content:space-between}
+.top{padding-block:24px;border-bottom:1.6px solid var(--ink)}
+.brand{font:900 13px var(--font-mono);letter-spacing:.055em;gap:9px}
+.brand i{display:inline-block;width:13px;height:13px;border:2px solid;background:var(--brand-lime);border-radius:50%}
+.top .state{display:inline-flex;align-items:center;font-size:13px;color:var(--text-secondary);font-weight:690}
+.top .state svg{width:15px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.8}
+.intro{padding:32px 0 29px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:22px}
+h1{font-size:clamp(32px,3.7vw,52px);line-height:1.17;letter-spacing:-.04em;font-weight:930}
+h1 span{color:var(--accent)}
+.intro p,.sub{font-size:15px;color:var(--text-secondary);margin-top:9px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:23px;align-items:center}
+.stats div{display:grid;gap:3px;text-align:left}
+.stats div+div{border-left:1px solid var(--bg-400);padding-left:23px}
+.stats b{font-size:30px;font-weight:940;letter-spacing:-.04em;line-height:1.2}
+.stats small{font-size:12px;color:var(--text-secondary);font-weight:610}
+.bar{padding-bottom:18px;gap:12px}
+.bar label{display:flex;align-items:center;min-width:0;padding:0 13px;background:var(--bg-200);border:1px solid var(--border-200);border-radius:10px;flex:1;max-width:440px;min-height:44px;gap:9px}
+.bar label:focus-within{outline:2px solid var(--accent)}
+.bar label svg{width:19px;flex:0 0 auto}
+.bar input{width:100%;background:none;border:0;padding:8px 0;outline:none;min-width:0}
+.tabs{display:flex;gap:5px;background:#e6e3da;border-radius:11px;padding:4px;min-width:0}
+.tabs button{gap:7px;border:0;min-height:37px;background:none;padding:7px 12px}
+.tabs button[aria-pressed=true]{background:var(--accent)}
+.tabs small{opacity:.88}
+#releaseList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+article{min-width:0;background:var(--bg-200);border:1px solid var(--border-200);border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+article img{width:100%;height:auto;display:block;border-bottom:1px solid var(--border-100);aspect-ratio:1.26;object-fit:cover}
+section>h2{margin-top:13px}
+.pad{padding:17px 19px 18px;display:flex;flex-direction:column;gap:12px;height:100%}
+.pad .identity{min-height:68px;display:grid;align-content:start;gap:6px}
+article h2{font:900 22px/1.28 var(--font-sans)}
+.pad .wrap strong{font:900 17px var(--font-mono)}
+.pad p{color:var(--text-secondary);font-size:14px}
+.pad .label{color:var(--accent);font-size:12px}
+.pad .bottom{gap:8px;margin-top:auto;padding-top:9px}
+.pad .bottom .links{gap:16px;font-size:15px}
+.pad .bottom .key{font-size:13px;padding:7px 11px;min-height:36px}
+summary{cursor:pointer;font-weight:770;font-size:14px;color:var(--accent)}
+.pad>details{border-top:1px solid var(--border-100);padding-top:12px}
+.details{overflow-wrap:anywhere;padding:10px 0 0;display:grid;gap:10px;min-width:0;font-size:14px}
+.details>p,.note{font-size:13px;color:var(--text-secondary)}
+.files{background:var(--bg-100);padding:13px;border-radius:8px;min-width:0;display:grid;gap:7px}
+.files code,.hash{font:540 11px/1.45 var(--font-mono);word-break:break-all;white-space:normal;color:#514e58}
+.files a{font-size:14px;word-break:break-word}
+.files .wrap{gap:6px}
+.files .links{gap:9px}
+.files ol{margin:0;padding-inline-start:26px}.files ul{padding:0 0 0 16px;margin:0}
+.files li{padding:3px 0}
+.recheck{text-align:left;padding:6px 11px;min-height:34px;font-size:13px;justify-self:start}
+#older>div,.box{border:1px solid var(--border-200);border-radius:13px;background:var(--bg-200);margin:12px 0 19px;min-width:0;padding:19px 23px}
+#older>div h2{margin:3px 0 8px}
+#older .past{padding:11px 0;border-top:1px solid var(--border-100);min-width:0}
+#older .past summary{font-size:15px;line-height:1.7}
+.past small{color:var(--text-secondary);font-size:12px;margin-left:12px;display:inline}
+#historyHead{padding:14px 0}
+#empty{padding:28px 16px;background:var(--bg-200);border-radius:9px}
+#hashPanel{padding:17px 20px;border-radius:12px;border:1.5px solid var(--accent);margin-bottom:19px;background:var(--bg-200)}
+#hashPanel h2{font-size:20px}
+#hashPanel p{margin:6px 0 10px}
+#verification{font-weight:760;margin:12px 0 6px;font-size:14px}
+#verification[data-status=bad]{color:#a73830}
+#verification[data-status=good]{color:#1d6f39}
+.load{margin-top:34px;border-top:1px solid var(--border-200);padding-top:22px}
+.load summary{font-size:16px}
+.load p{font-size:14px;margin:9px 0}
+footer pre{font-size:11px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(min-width:1200px){#releaseList{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1070px){#releaseList{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{gap:13px}.stats div+div{padding-left:13px}.stats b{font-size:26px}.bar label{max-width:335px}}
+@media(max-width:820px){main,footer{padding-inline:22px}.intro{grid-template-columns:1fr}.bar label{order:-1;flex-basis:100%;max-width:none}.top{padding-block:19px}.stats{gap:19px;justify-content:start}.tabs{flex:1}.tabs button{flex:1}#releaseList{gap:15px}.pad{padding:15px}.pad .bottom .links{font-size:14px;gap:10px}}
+@media(max-width:648px){#releaseList{grid-template-columns:1fr}.intro{padding:23px 0 19px;gap:18px}.top .state{font-size:11px}.top{gap:6px}.brand{font-size:11px}.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:4px}.tabs button{font-size:13px;display:grid;gap:3px;padding:7px 4px}.stats{justify-content:stretch;gap:12px}.stats div+div{padding-left:12px}.stats b{font-size:22px}.stats small{font-size:11px}.pad .identity{min-height:0}#older>div{padding:12px 14px}#older h2{font-size:18px}.past small{display:block;margin:4px 0 0 14px}main,footer{padding-inline:15px}.bar label{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+<div class="brand"><i></i>PAJAMA MINIATURES</div>
+<span class="state"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v4"/></svg>工作室私用 · 2026.12.24</span>
+</header>
+<section class="intro">
+<div><h1>铃湾微缩资产库<span>.</span></h1><p>按主题找商品、恢复云端原件，或在本机核对下载。</p></div>
+<div class="stats"><div><b id="howMany"></b><small>两店已上架</small></div><div><b id="howMuch"></b><small>原创模型</small></div><div><b id="saved"></b><small>已清理的副本</small></div></div>
+</section>
+<div class="bar">
+<div class="tabs" role="group" aria-label="筛选范围">
+<button data-kind="live" aria-pressed="true">铃湾系列 <small id="rn"></small></button>
+<button data-kind="past" aria-pressed="false">往期归档 <small id="pn"></small></button>
+<button data-kind="split" aria-pressed="false">分卷恢复 <small id="sn"></small></button>
+</div>
+<label aria-label="搜索资产"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" autocomplete="off" placeholder="搜中英文名称、编号或文件名" aria-label="搜索资产"></label>
+</div>
+<section id="hashPanel" hidden aria-label="本机校验">
+<div class="wrap"><h2 id="verifyName"></h2><button id="cancel">关闭</button></div>
+<p class="note" id="checkHelp"></p>
+<div class="links"><input type="file" id="input" hidden multiple><button id="pick" class="primary">选择本机文件</button><a id="save" class="key" hidden>保存合并的 ZIP</a></div>
+<div id="verification" role="status" aria-live="polite">等待文件</div>
+</section>
+<div id="empty" hidden>这个分类里没有匹配项。可以换个分类，或清空搜索。</div>
+<section id="releaseList" aria-label="在售套装"></section>
+<section id="historyHead" hidden><h2 id="pastTitle">往期归档</h2><p id="oldNote" class="sub"></p></section>
+<section id="older" hidden aria-label="过往云端资料"></section>
+<details class="load" id="guide"><summary>如何找回文件和核对版本</summary>
+<p>每套铃湾新作有独立的买家包和内部资料包。点「买家 ZIP」可打开 Google Drive，用原账号登录下载。要重建商品，展开卡片取回两个 ZIP 和对应清单。内部资料含源码、检查记录和店铺素材，请勿作为商品附件分发。</p>
+<p>直接使用时，把买家包解压到空文件夹，在解压后的主文件夹里打开 START.html。重建时另行解压内部包，打开 Verification/Source/README.md。保留原始目录结构，在全新的工作目录中操作。</p>
+<p>本页仅提供私有目录和校验功能。为了避免同名文件互相覆盖，新取回的版本请单独存放。</p>
+<p>往期归档按当时的备份列出。部分商品有多个版本，恢复前请对照名称和 SHA-256。标记「已清理」的条目有相同的本地副本清理记录。其他条目只列云端文件，未据此删除其他版本。</p>
+<p>分卷文件需要全部取回。保留原名，放进同一文件夹，选「校验并合并」后一起选中。浏览器会按编号核对各卷内容，确认全部匹配后才能保存完整 ZIP。若从 Drive 批量下载得到一个外层 ZIP，请先解开外层。</p>
+<p>用桌面 Chrome 打开本页。校验使用浏览器本机的 SHA-256 接口，不上传文件，也不自动联系云端。链接按归档时的权限记录，只有原账号可查看私有资料。此目录记录交付时的状态，不跟踪实时价格、销量或后续版本。</p>
+</details>
+</main>
+<footer><p id="stamp"></p><div class="links" style="margin:12px 0"><a id="cloud" target="_blank" rel="noreferrer noopener">打开铃湾系列备份</a><a href="#guide" id="help">恢复说明</a></div><details><summary>字体许可</summary><pre>@@LICENCES@@</pre></details></footer>
+<noscript>使用目录和校验工具需要在浏览器中启用 JavaScript。</noscript>
+<script type="application/json" id="manifest">@@DATA@@</script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s),manifest=JSON.parse($('manifest').textContent),{rows,archive}=manifest;
+function node(p,name,text,cls){const e=document.createElement(name);if(text!=null)e.textContent=text;if(cls)e.className=cls;p.append(e);return e}
+function link(p,caption,url,cls){const el=node(p,'a',caption,cls);el.href=url;el.target='_blank';el.rel='noreferrer noopener';return el}
+const url=f=>f.url;
+const size=b=>b>=1e6?(b/1e6).toFixed(2)+' MB':b>=1000?(b/1e3).toFixed(1)+' KB':b+' B';
+const rec=f=>({parts:[f],n:f.n,size:f.b,h:f.h});
+const counter=n=>n.toLocaleString('en-US');
+let choice=0,job=null,blobUrl='',generation=0;
+const titles=['live','past','split'];
+$('howMany').textContent=rows.length+' 套';
+$('howMuch').textContent=counter(rows.reduce((n,x)=>n+x.count,0))+' 件';
+$('saved').textContent=(manifest.bytes/1e9).toFixed(2)+' GB';
+$('rn').textContent=rows.length;$('pn').textContent=archive.length;$('sn').textContent=archive.filter(x=>x.parts.length>1).length;
+$('stamp').textContent='最近核验于 '+manifest.when+'。本次共清理 '+counter(manifest.n)+' 份本地副本，合计 '+counter(manifest.bytes)+' 字节。';
+$('cloud').href=manifest.series;
+$('help').onclick=()=>$('guide').open=true;
+function discard(){
+ generation++;
+ if(blobUrl){URL.revokeObjectURL(blobUrl);blobUrl=''}
+ $('save').hidden=true;$('save').removeAttribute('href');$('input').value='';$('pick').disabled=false
+}
+function report(s,ok){$('verification').textContent=s;$('verification').dataset.status=ok==='wait'?'wait':ok?'good':'bad'}
+function begin(group){
+ discard();job=group;
+ const multi=group.parts.length>1;
+ $('hashPanel').hidden=false;
+ $('verifyName').textContent=group.n;
+ $('input').multiple=multi;$('pick').textContent=multi?'选择全部 '+group.parts.length+' 个分卷':'选择本机文件';
+ $('checkHelp').textContent=(multi?'请选齐分卷并保留原名，文件顺序不限。完成后再保存合并文件。':'按文件内容校验，改名不影响结果。')+'预期共 '+counter(group.size)+' 字节。文件只在本机读取。';
+ report('等待文件','wait');$('hashPanel').scrollIntoView({block:'start'});$('pick').focus({preventScroll:true})
+}
+$('cancel').onclick=()=>{discard();job=null;$('hashPanel').hidden=true};
+$('pick').onclick=()=>$('input').click();
+$('input').onchange=async()=>{
+ const source=[...$('input').files];if(!source.length||!job)return;
+ const expected=job,parts=expected.parts;
+ discard();const ticket=generation;
+ $('pick').disabled=true;
+ try{
+  if(!window.crypto?.subtle)throw Error('此浏览器未提供本机校验接口，请用桌面 Chrome 打开本页。');
+  if(source.length!==parts.length)throw Error('选中了 '+source.length+' 个文件。请一次选齐 '+parts.length+' 个分卷。');
+  const staged=[];
+  for(let j=0;j<parts.length;j++){
+   const entry=parts[j],f=parts.length===1?source[0]:source.find(x=>x.name===entry.n);
+   if(!f)throw Error('缺少 '+entry.n+'，请检查分卷编号和文件名。');
+   if(f.size!==entry.b)throw Error(f.name+' 大小与归档不符，请重新下载这份文件。');
+   report('正在核对 '+(j+1)+' / '+parts.length+' · '+entry.n,'wait');
+   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('');
+   if(ticket!==generation)return;
+   if(hash!==entry.h)throw Error(entry.n+' 内容与备份不符。请保留当前文件并重新核对版本。');
+   staged.push(f)
+  }
+  if(staged.length===1){report('SHA-256 一致，文件完整。',true);return}
+  const out=new Blob(staged,{type:'application/zip'});
+  if(out.size!==expected.size)throw Error('合并后的大小不符，未生成下载。');
+  blobUrl=URL.createObjectURL(out);$('save').href=blobUrl;$('save').download=expected.n;$('save').hidden=false;
+  report('全部 '+staged.length+' 卷的 SHA-256 一致。已按编号合并，可以保存 ZIP。',true)
+ }catch(e){if(ticket===generation)report(e.message,false)}
+ finally{if(ticket===generation)$('pick').disabled=false}
+};
+function downloadable(parent,row,kind=''){
+ const box=node(parent,'div',null,'files');
+ const head=node(box,'div',null,'wrap');if(kind)node(head,'b',kind);node(head,'small',size(row.size));
+ if(row.parts.length===1)link(box,row.n,url(row.parts[0]));
+ else{
+  const list=node(box,'ol');for(const p of row.parts){const li=node(list,'li');link(li,p.n,url(p));node(li,'small',' · '+size(p.b))}
+ }
+ if(row.h)node(box,'code','SHA-256  '+row.h);
+ const btn=node(box,'button',row.parts.length===1?'本机校验':'校验并合并','recheck');btn.onclick=()=>begin(row)
+}
+function card(r){
+ const a=node($('releaseList'),'article');a.id=r.id;
+ const im=node(a,'img');im.src=r.thumb;im.alt=r.cn+' · '+r.en;im.width=480;im.height=381;
+ const b=node(a,'div',null,'pad');const top=node(b,'div',null,'wrap');
+ node(top,'span',r.id+'   /   '+r.en,'label');node(top,'strong','US$'+r.price);
+ const info=node(b,'div',null,'identity');node(info,'h2',r.cn);node(info,'p',r.c);
+ const t=node(b,'div',null,'bottom');const nav=node(t,'div',null,'links');
+ link(nav,'itch.io',r.urls[0]);link(nav,'Gumroad',r.urls[1]);link(t,'买家 ZIP ↗',url(r.parts[0]),'key primary');
+ const d=node(b,'details');node(d,'summary','备份、校验与发布回执');
+ const inside=node(d,'div',null,'details');
+ node(inside,'p',r.count+' 件独立模型 · '+r.glbs+' 份 GLB · '+r.files+' 个交付文件');node(inside,'p','解压后打开 '+r.slug.slice(5)+'/START.html');
+ link(inside,'打开本套 Drive 文件夹',r.folder);
+ for(let i=0;i<3;i++)downloadable(inside,rec(r.parts[i]),['买家版','内部资料与源码','交付清单'][i]);
+ link(inside,'查看完整发布回执',r.receiptURL);node(inside,'p','平台编号与上架时间');for(const t of r.tag)node(inside,'code',t);
+ node(inside,'p','两店取回原件与备份一致。核验记录时间为 '+r.at+'。')
+}
+function past(r,group){
+ let d=node(group,'details',null,'past'),su=node(d,'summary',r.n);
+ node(su,'small',[r.parts.length>1?r.parts.length+' 卷':'单文件',size(r.size),r.copies?'已清理 '+r.copies+' 份压缩包':r.tests?'已清理验收副本':'云端记录'].join(' · '));
+ const info=node(d,'div',null,'details');if(r.sub)node(info,'p',r.sub);if(r.savedLocations?.length){
+  const loc=node(info,'details');node(loc,'summary','查看原文件位置');for(const s of r.savedLocations)node(loc,'p',s);
+  if(r.savedLocations.some(s=>!s.endsWith('/'+r.n)))node(loc,'p','请保留能区分版本的云端文件名。');
+ }
+ if(r.tests)node(info,'p','已核对并保留 outputs/'+r.working+' 下的 '+counter(r.memberCount)+' 个文件。已清理 '+r.tests+' 套测试解压件。');
+ link(info,'打开对应 Drive 文件夹',r.dir);
+ downloadable(info,r)
+}
+function render(){
+ $('releaseList').replaceChildren();$('older').replaceChildren();
+ $('releaseList').hidden=!!choice;$('historyHead').hidden=!choice;$('older').hidden=!choice;
+ const q=$('query').value.trim().toLowerCase().split(/\s+/),filter=x=>q.every(t=>x.toLowerCase().includes(t));let n=0;
+ if(!choice){
+  for(const r of rows)if(filter([r.en,r.cn,r.slug,r.c,r.id,'US$'+r.price,...r.parts.map(p=>p.n)].join(' '))){card(r);n++}
+ }else{
+  $('pastTitle').textContent=choice===1?'往期云端归档':'分卷恢复';
+  $('oldNote').textContent=choice===1?'按原始备份目录整理。展开查看具体版本、大小和下载入口。':'先下载同一条目下的全部分卷，再点「校验并合并」。分卷请保留原名。';
+  const groups=new Map();
+  for(const a of archive){
+   if(choice===2&&a.parts.length<2)continue;
+   if(!filter([a.n,a.section,a.sub,a.working||'',...(a.savedLocations||[]),...a.parts.map(x=>x.n)].join(' ')))continue;
+   if(!groups.has(a.section)){let g=node($('older'),'div');node(g,'h2',a.section);groups.set(a.section,g)}
+   past(a,groups.get(a.section));n++
+  }
+ }
+ $('empty').hidden=n>0
+}
+for(const [i,button] of [...document.querySelectorAll('[data-kind]')].entries()){
+ button.onclick=()=>{choice=i;for(const el of document.querySelectorAll('[data-kind]'))el.setAttribute('aria-pressed',String(el===button));render()}
+}
+$('query').oninput=render;render();
+</script>
+</body></html>

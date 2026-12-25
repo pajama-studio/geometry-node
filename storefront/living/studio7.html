@@ -1,0 +1,20 @@
+  <div class="tools" id="poolControls" hidden>
+   <div class="line"><label for="pattern">Plan</label><select aria-label="Canal layout" id="pattern"></select></div>
+   <div class="field">
+    <div class="line"><b id="location"></b><output id="height"></output></div>
+    <div id="beds" class="slotgrid channel" aria-label="Canal map"></div>
+    <div class="line"><button id="hideBed" class="link">Remove</button><button id="turn" class="link">Turn around</button></div>
+    <p id="which" class="hint"></p>
+   </div>
+   <div class="line"><span id="length"></span><button class="mini" id="add">+ Section</button><button class="mini" id="take">− Section</button></div>
+  </div>
+  <style>
+   .channel{display:grid;column-gap:3px;padding:6px 4px;align-items:center}
+   .channel b{font:700 11px/1.2 var(--font-mono);padding-left:2px}
+   .channel button{padding:3px 0;min-height:31px;border-radius:5px;letter-spacing:-.045em}
+   .channel .water:not([aria-pressed=true]){color:var(--accent);border-color:var(--accent)}
+   .channel button:disabled{background:transparent;border-color:transparent}
+   .channel button[aria-pressed=true]{box-shadow:0 2px 0 var(--ink);font-weight:850}
+   #height{font-size:11px}#length{font:700 12px/1.2 var(--font-mono)}
+   #add,#take{padding-inline:6px}#which{min-height:34px}
+  </style>

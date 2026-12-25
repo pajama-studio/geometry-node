@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+#strips{display:block;background:#ede7d7}
+#strips:after{display:none}
+#fallback{width:100%;height:100%;display:block;object-fit:contain}
+#wait{top:auto;bottom:14px;padding:9px 13px;border-radius:6px;display:inline-block;background:#fffdf6de;color:var(--ink);font-size:14px;line-height:1.32}
+#paper{font-size:14px;margin-left:5px}
+#model{pointer-events:none}
+#model:disabled{opacity:.92}
+#headnote{margin:12px 0;color:var(--quiet)}
+#direct{margin:19px 0 0;padding:14px 0 0;border-top:1px solid var(--edge)}
+#direct a{font-weight:bold;display:block;margin-top:7px;font-size:15px}
+#direct .quick{font-size:14px;max-width:40em;margin-top:7px}
+#scenes{margin-top:14px;padding-top:22px;border-top:1px solid var(--ink)}
+#scenes h2{font-size:clamp(28px,4.3vw,42px)}
+#scenes .intro{max-width:760px;margin:10px 0 22px;font-size:16px}
+#scene-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 17px;padding-bottom:28px}
+#scene-grid article{min-width:0}
+#scene-grid button{width:100%;padding:0;border:0;border-radius:0;text-align:left;display:grid;gap:8px;background:none}
+#scene-grid button img{display:block;width:100%;height:auto;outline:1px solid #38280808;outline-offset:-1px}
+#scene-grid button[aria-pressed=true]{color:var(--red)}
+#scene-grid button[aria-pressed=true] img{outline:3px solid var(--red);outline-offset:-3px}
+#scene-grid button:hover{color:var(--red)}
+#scene-grid button:hover img{outline:2px solid var(--ink);outline-offset:-2px}
+#scene-grid button strong{font:700 22px/1.05 var(--serif);letter-spacing:-.023em}
+#scene-grid p,#scene-grid .solo{font-size:14px;color:var(--quiet);margin-block:5px}
+#scene-grid .links{display:flex;flex-wrap:wrap;gap:10px 18px}
+#scene-grid a{font-size:14px}
+section#help{margin:7px 0 20px}
+@media(max-width:1020px){#scene-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#scene-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.switch .row{gap:2px}#paper{font-size:13px}#mode{font-size:12px}#scene-grid button strong{font-size:20px}}
+@media(max-width:410px){#scene-grid{gap:18px 10px}#scene-grid button strong{font-size:18px}#scene-grid button .tag{font-size:10px}#scene-grid p,#scene-grid a{font-size:13px}#scene-grid .links{gap:4px 9px}}
+

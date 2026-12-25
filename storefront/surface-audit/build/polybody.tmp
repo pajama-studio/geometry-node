@@ -1,0 +1,31 @@
+ # Index adjacency captures every triangle in a planar, same-pigment panel.
+ # Reject angled edges, material boundaries, nonmanifold edges and opposite winding.
+ rowid=np.flatnonzero(ok)
+ u=ix[rowid].astype('i8');a=u.ravel();b=np.roll(u,-1,axis=1).ravel()
+ keys=(np.minimum(a,b)<<32)+np.maximum(a,b)
+ order=np.argsort(keys);ks=keys[order]
+ matches=np.flatnonzero(ks[:-1]==ks[1:])
+ e=order[matches];f=order[matches+1]
+ aa=rowid[e//3];bb=rowid[f//3]
+ # Store a face-oriented graph. Only transitive neighbours in one plane may merge.
+ fixed=v[ix[rowid],15];rgb=v[ix[rowid],8:11]
+ constant=(np.ptp(fixed,axis=1)==0)&(np.ptp(rgb,axis=1).max(1)<=4)
+ select=constant[e//3]&constant[f//3]&(planes[aa]==planes[bb])&(a[e]==b[f])&(v[ix[aa,0],7]==v[ix[bb,0],7])
+ graph=collections.defaultdict(list)
+ for j,k in zip(aa[select].tolist(),bb[select].tolist()):
+  graph[j].append(k);graph[k].append(j)
+ cells={}
+ def cell(i):
+  if i in cells:return cells[i]
+  group={i}
+  todo=[i]
+  while todo:
+   for j in graph[todo.pop()]:
+    if j not in group and j not in cells:
+     group.add(j);todo.append(j)
+  group=sorted(group)
+  u=Cell(i,group,int(planes[i]),ix,p)
+  if u.full is None or not u.full.is_valid:
+   group=[i];u=Cell(i,group,int(planes[i]),ix,p)
+  for j in group:cells[j]=u
+  return u

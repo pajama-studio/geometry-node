@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline' file:; font-src data:; base-uri 'none'; form-action 'none'">
+<title>Bellwater Post · 铃湾百景</title>
+<link rel="stylesheet" href="References/Pajama.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);font-weight:700;font-size:15px}
+button,select,input,a{font:inherit;color:inherit}
+button,select,a{cursor:pointer}
+a{text-decoration:none}
+button{background:none;padding:0;border:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1550px;padding:0 clamp(20px,4.6vw,78px);margin:auto}
+header,nav,.actions,.info,.switch,.brand,.tip,.preview .meta{display:flex;align-items:center}
+header{padding:25px 0 21px;justify-content:space-between;border-bottom:2px solid}
+.brand,.tip,.counter,.series,.order{font:700 12px/1.4 var(--font-mono);letter-spacing:.035em}
+.brand{gap:9px;font-size:11px;letter-spacing:.055em}
+.brand:before{display:block;content:"";width:10px;height:10px;border:1.5px solid;border-radius:50%;background:var(--brand-lime)}
+h1{font-size:clamp(35px,4vw,61px);line-height:1.05;font-weight:950;margin:8px 0 0;letter-spacing:-.046em}
+h1 b{color:var(--accent)}
+h1 small{font-size:47%;font-weight:700;letter-spacing:.065em;margin-left:22px;border-left:1px solid var(--border-300);padding-left:19px;display:inline-block;vertical-align:middle}
+.tip{gap:21px}
+.tip a{font:800 14px/1.2 var(--font-sans);display:flex;gap:6px;align-items:center}
+.tip a:hover{color:var(--accent)}
+svg{display:block;width:18px;height:18px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.9}
+main{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(345px,1fr);gap:clamp(24px,3.4vw,56px);align-items:start}
+.catalogue{min-width:0}
+nav{position:sticky;top:0;z-index:3;gap:12px;background:var(--bg);padding:22px 0}
+nav label,nav select,nav input,.outline{border:1.5px solid var(--border-300);border-radius:8px;background:var(--bg-card);padding:0 12px;height:43px}
+nav label{display:flex;align-items:center;flex:1;gap:9px;min-width:90px}
+nav label:focus-within{outline:2px solid var(--accent)}
+nav input{padding:0;height:100%;background:transparent;flex:1;min-width:0;width:100%;outline:none!important;border:0;font-weight:700}
+input::placeholder{color:var(--text-muted)}
+nav svg{flex:none}
+nav select{font-weight:800;max-width:43%}
+.counter{margin-left:auto;text-align:right;min-width:65px}
+.tip>span,.counter,.order{color:var(--text-muted)}
+#list{padding-bottom:45px;scroll-margin-top:84px}.outline:disabled{opacity:.34;cursor:default}
+.row{padding:1px 0 24px;scroll-margin-top:100px}
+.row h2{font-size:21px;margin:0 0 9px;font-weight:900;display:flex;gap:10px;align-items:center;letter-spacing:-.03em}
+.row h2 .order{color:var(--accent);margin-right:3px}
+.row h2 small{font-size:15px;color:var(--text-muted);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 8px}
+.tile{display:flex;flex-direction:column;gap:2px;min-width:0;align-items:center;border-radius:7px;padding:4px 3px 5px;position:relative;scroll-margin:90px}
+.tile img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;display:block;filter:drop-shadow(0 2px 1px #341b101d)}
+.tile:hover{background:var(--bg-400)}
+.tile[aria-pressed=true]{background:var(--accent);color:white}
+.tile[aria-pressed=true] .order{color:white}
+.tile .order{font-size:11px;line-height:16px;letter-spacing:.07em}
+.preview{position:sticky;top:12px;margin:23px 0 34px;border:1px solid var(--border-200);background:var(--bg-card);border-radius:15px;padding:clamp(15px,1.6vw,25px);min-width:0;overflow:hidden}
+.info{justify-content:space-between;gap:14px}
+.switch{background:var(--bg);padding:3px;border:1px solid var(--border);border-radius:8px}
+.switch button{border-radius:6px;padding:6px 13px;font-size:14px;font-weight:800;line-height:1.32}
+.switch button[aria-pressed=true]{background:var(--accent);color:white}
+.series{color:var(--accent);text-transform:uppercase;font-size:11px}
+.stage{margin:17px 0 16px;background:var(--bg);background-image:var(--work-grid);background-size:22px 22px;border:1px solid var(--border-100);border-radius:6px;display:flex;justify-content:center;align-items:center;overflow:hidden;height:min(43vh,33vw,525px);min-height:226px}
+.stage img{width:94%;height:94%;object-fit:contain;display:block;filter:drop-shadow(0 4px 3px #341b1029)}
+.stage.dark{background:var(--ink)}
+.stage.clean img{filter:none;width:100%;height:100%}
+.preview h2{margin:0 0 4px;line-height:1.1;font-weight:950;font-size:clamp(24px,2.35vw,37px);letter-spacing:-.035em}
+.preview .meta{gap:10px;flex-wrap:wrap;font-size:14px;font-weight:600;color:var(--text-muted);justify-content:space-between}
+.meta .order{font-size:11px;letter-spacing:.01em}
+.actions{gap:9px;margin-top:20px}
+.outline,.primary{display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:8px;min-height:42px}
+.outline{width:43px;padding:0}
+.outline:hover{background:var(--bg-300)}
+#ground[aria-pressed=true]{background:var(--ink);color:var(--bg-card)}
+.primary{padding:0 17px;font-weight:900;background:var(--brand-lime);border:1.5px solid var(--ink);margin-left:auto}
+.primary:hover{box-shadow:0 2px var(--ink)}
+.none{padding:20px 0;text-align:center;color:var(--text-muted)}
+.none button{font-weight:900;color:var(--accent);text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-width:1110px){.tip>span{display:none}main{grid-template-columns:minmax(0,1.27fr) minmax(333px,1fr)}.wrap{padding:0 3vw}.counter{font-size:11px;min-width:46px}.tiles{gap:6px 4px}.tip{gap:18px}}
+@media(max-width:850px){header{padding:14px 0 15px}.brand{font-size:9px}main{display:flex;flex-direction:column;gap:13px}.preview{order:-1;width:100%;margin:15px 0 0;position:relative;top:auto;display:grid;grid-template-columns:42% minmax(0,1fr);gap:10px 20px;align-items:center}.stage{height:auto;min-height:0;aspect-ratio:1.05;grid-row:1/5;grid-column:1;margin:0}.info{flex-wrap:wrap;gap:7px}.preview h2{margin:0}.actions{margin:0}.catalogue{width:100%}nav{padding:12px 0 15px}.tip>span{display:none}.tile img{max-height:130px}.switch button{font-size:13px}.preview .meta{justify-content:flex-start}.tip{gap:10px}}
+@media(max-width:655px){.wrap{padding:0 14px}h1{font-size:30px;margin-top:5px}h1 small{font-size:14px;margin-left:10px;padding-left:10px}.tip a{font-size:0;gap:0;padding:7px;display:flex;border:1px solid var(--border);border-radius:7px}.tip a svg{width:18px;height:18px}.tip{gap:0}.preview{display:flex;flex-direction:column;align-items:stretch;gap:7px;padding:13px;margin-top:12px}.preview h2{font-size:24px}.preview .meta{justify-content:space-between}.info{flex-wrap:nowrap}.stage{height:min(33svh,75vw);aspect-ratio:auto;margin:3px 0 5px}.actions{margin-top:6px}.actions button{width:38px}.primary{padding:0 12px;font-size:14px}.counter{display:none}nav{gap:8px;padding:5px 0 15px}nav select{max-width:43%;font-size:14px}nav input{font-size:16px}nav label{gap:5px;padding:0 7px}.tiles{gap:8px 4px}.tile{padding:2px 1px}.row{padding-bottom:8px}.tile .order{font-size:10px}main{gap:7px}.row h2{font-size:18px}.series{font-size:10px}.switch button{padding:6px 10px}}
+@media(max-width:380px){h1 small{display:none}.info .series{max-width:130px}.primary{font-size:13px;padding:0 8px;gap:3px}.actions{gap:6px}.series{font-size:10px}.switch button{padding:6px 8px}}
+@media(max-height:630px) and (min-width:851px){.stage{min-height:150px;height:38vh}.preview{padding:13px}.actions{margin-top:10px}.stage{margin:10px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div><div class="brand">PAJAMA MINIATURES</div><h1>Bellwater Post<b>.</b><small lang="zh-Hans">铃湾百景</small></h1></div>
+ <div class="tip"><span>10 SERIES &nbsp; / &nbsp; 100 STAMPS</span><a href="overview.jpg" target="_blank" rel="noopener" aria-label="Open full overview" title="Open full overview">Full overview <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</header>
+<main>
+ <div class="catalogue">
+  <nav aria-label="Find stamps">
+   <label><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="find" type="search" placeholder="Title or ID" aria-label="Search by English or Chinese title or number" autocomplete="off"></label>
+   <select id="filter" aria-label="Series"><option value="0">All series</option></select>
+   <span id="counter" class="counter" aria-live="polite"></span>
+  </nav>
+  <div id="list"></div>
+  <div class="none" id="none" hidden role="status">No matches. <button id="reset">Show all stamps</button></div>
+ </div>
+ <aside class="preview" aria-label="Selected artwork" id="preview">
+   <div class="info"><span class="series" id="tag"></span><div class="switch"><button id="stamp" aria-pressed="true">Stamp</button><button id="master" aria-pressed="false">Scene</button></div></div>
+   <div id="stage" class="stage"><img id="hero" width="512" height="512" alt=""></div>
+   <h2 id="en" aria-live="polite"></h2>
+   <div class="meta"><span id="cn" lang="zh-Hans"></span><span id="spec" class="order"></span></div>
+   <div class="actions">
+    <button class="outline" id="prev" title="Previous (←)" aria-label="Previous stamp"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+    <button class="outline" id="next" title="Next (→)" aria-label="Next stamp"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <button class="outline" id="ground" title="Toggle dark backing" aria-label="Dark backing" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/></svg></button>
+    <a class="primary" id="open" href="001.webp" target="_blank" rel="noopener">Open image<svg viewBox="0 0 24 24"><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6M13 3h8v8M21 3 10 14"/></svg></a>
+   </div>
+ </aside>
+</main>
+</div>
+<script id="data" type="application/json">__CATALOGUE__</script>
+<script>
+'use strict'
+const by=id=>document.getElementById(id),{index,series}=JSON.parse(by('data').textContent)
+const serial=n=>String(n).padStart(3,'0')
+const titleOf=x=>serial(x.id)+' · '+x.titleEn+' / '+x.title
+const photo=(i,clean)=>clean?'Masters/'+serial(i)+'.png':serial(i)+'.webp'
+const press=(node,state)=>node.setAttribute('aria-pressed',String(state))
+let entries=[],selected=Number(location.hash.slice(1))||1,clean=false
+series.forEach(([zh,en],i)=>by('filter').add(new Option(en+' · '+zh,i+1)))
+function pick(k,reason){
+ let x=index[k-1]
+ if(!x)return
+ selected=k
+ for(let btn of document.querySelectorAll('.tile'))press(btn,+btn.dataset.id===k)
+ by('tag').textContent=serial(k)+'   /   '+series[x.series-1][1]
+ by('en').textContent=x.titleEn
+ by('cn').textContent=x.title
+ by('hero').src=by('open').href=photo(k,clean)
+ by('hero').alt=titleOf(x)
+ by('spec').textContent=clean?'684 × 608  PNG':'512 × 512  WEBP'
+ by('stage').classList.toggle('clean',clean)
+ press(by('stamp'),!clean);press(by('master'),clean)
+ if(location.hash!=='#'+serial(k))history.replaceState(null,'','#'+serial(k))
+ if(reason==='click'&&matchMedia('(max-width:850px)').matches)by('preview').scrollIntoView({block:'start'})
+ if(reason==='arrow'&&matchMedia('(min-width:851px)').matches)document.querySelector('.tile[aria-pressed="true"]')?.scrollIntoView({block:'nearest'})
+}
+function show(again=false){
+ const query=by('find').value.toLowerCase().trim(),group=+by('filter').value
+ entries=index.filter(x=>(!group||x.series===group)&&(!query||(/^\d+$/.test(query)?x.id===+query:[titleOf(x),...series[x.series-1]].join(' ').toLowerCase().includes(query))))
+ by('counter').textContent=entries.length+' / 100'
+ by('list').replaceChildren()
+ by('none').hidden=entries.length>0
+ by('preview').style.opacity=entries.length?'1':'.44'
+ by('preview').inert=!entries.length
+ for(const id of ['prev','next'])by(id).disabled=entries.length<2
+ let prev=0,grid
+ for(let x of entries){
+   if(x.series!==prev){
+     const [cn,en]=series[x.series-1],section=document.createElement('section')
+     section.className='row'
+     section.innerHTML='<h2><span class="order">'+String(x.series).padStart(2,'0')+'</span>'+en+'<small lang="zh-Hans">'+cn+'</small></h2><div class="tiles"></div>'
+     grid=section.lastChild;prev=x.series;by('list').append(section)
+   }
+   const b=document.createElement('button');b.className='tile';b.dataset.id=x.id
+   b.title=titleOf(x);b.setAttribute('aria-label',titleOf(x))
+   b.innerHTML='<img width="128" height="128" alt="" loading="lazy" src="'+photo(x.id,false)+'"><span class="order">'+serial(x.id)+'</span>'
+   b.addEventListener('click',()=>pick(x.id,'click'));grid.append(b)
+ }
+ if(entries.length)pick(entries.some(x=>x.id===selected)?selected:entries[0].id)
+ if(again&&by('list').getBoundingClientRect().top<64)by('list').scrollIntoView({block:'start'})
+}
+function advance(delta){
+ if(!entries.length)return
+ const pos=entries.findIndex(x=>x.id===selected)
+ pick(entries[(pos+entries.length+delta)%entries.length].id,'arrow')
+}
+by('filter').onchange=()=>show(true)
+by('find').oninput=()=>show(true)
+by('reset').onclick=()=>{by('find').value='';by('filter').value='0';show(true)}
+by('stamp').onclick=()=>{clean=false;pick(selected)}
+by('master').onclick=()=>{clean=true;pick(selected)}
+by('ground').onclick=()=>press(by('ground'),by('stage').classList.toggle('dark'))
+by('prev').onclick=()=>advance(-1)
+by('next').onclick=()=>advance(1)
+addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,select,textarea'))return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();advance(e.key==='ArrowRight'?1:-1)}
+})
+addEventListener('hashchange',()=>{const n=Number(location.hash.slice(1));if(index[n-1]){selected=n;by('find').value='';by('filter').value='0';show()}})
+show()
+</script>
+</body>
+</html>

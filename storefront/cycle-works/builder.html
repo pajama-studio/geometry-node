@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Cycle Studio · Wheelhouse</title>
+<style>
+:root{--paper:#f6f3e8;--ink:#163c38;--leaf:#205b51;--teal:#226b5c;--edge:#cacdbf;--muted:#52645e;--orange:#9c421c;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--book:"Iowan Old Style","Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}html{font:16px/1.42 "Avenir Next",Avenir,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+body{margin:auto;max-width:1630px;padding:0 clamp(16px,4vw,68px) 24px}
+button,a,input,select{font:inherit;accent-color:var(--teal)}button,select{color:inherit;cursor:pointer;border:1px solid var(--edge);background:transparent;border-radius:6px;padding:8px 12px}a{color:inherit;text-underline-offset:4px}
+a:hover,button:hover:not(:disabled){color:var(--orange)}button:disabled{cursor:default;opacity:.42}
+:focus-visible{outline:3px solid #bc571c;outline-offset:4px}
+header,.row,.actions,.topline,.brand,footer,.views,.moves,.notes{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:76px;margin-bottom:24px;border-bottom:1px solid var(--edge)}
+.brand{font:600 23px var(--book);letter-spacing:-.5px}.brand svg{width:58px;height:36px}.brand small,.label,legend,h2,.index,.small{font:600 11px/1.3 var(--mono);letter-spacing:1.4px;text-transform:uppercase}
+.brand small{padding-left:14px;border-left:1px solid var(--edge);color:var(--muted)}header a,.moves button,.views button{font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,27vw,389px);gap:clamp(22px,3.2vw,54px);align-items:start}
+.stage{min-width:0}.stageTop{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.index{color:var(--orange)}h1{font:500 clamp(34px,4vw,57px)/1 var(--book);letter-spacing:-1.5px;margin:0}h2{margin:0 0 12px}
+#info{margin:10px 0 20px;color:var(--muted);font-size:15px;min-height:22px}
+.viewer{position:relative;overflow:hidden;border-radius:9px;background:#e6e5d8;border:1px solid var(--edge)}
+canvas{display:block;width:100%;height:clamp(356px,48vh,640px);touch-action:none;outline-offset:-4px;cursor:grab}
+canvas:active{cursor:grabbing}canvas:focus-visible{outline-offset:-3px}
+#fallback{position:absolute;inset:20% 10%;text-align:center;max-width:28em;margin:auto;color:var(--ink)}
+.moves,.views{justify-content:flex-start;gap:6px}.moves{position:absolute;right:12px;top:12px}.moves button{background:#f6f4e8ed;padding:5px 10px;border:1px solid #a6b5a480}
+.moves button[aria-pressed=true],.views button[aria-pressed=true]{color:white;background:var(--leaf)}
+#viewTools{flex-wrap:wrap;margin:12px 0 20px}.views button{padding:6px 11px}.hint,footer,#status,.smallHelp{font-size:13px;color:var(--muted)}
+.notes{justify-content:flex-start;gap:clamp(25px,4vw,68px);padding:14px 0 15px;border-top:1px solid var(--edge)}
+.notes b{display:block;font:500 clamp(21px,2vw,31px)/1.26 var(--book);white-space:nowrap;font-variant-numeric:tabular-nums}
+.notes .label{display:block;color:var(--muted);font-size:10px;margin-bottom:4px}
+.panel{padding-top:5px}
+fieldset{border:0;margin:0 0 22px;padding:0;min-inline-size:0}legend{width:100%;padding:0;margin-bottom:10px}.label,legend,h2{color:var(--muted)}.choices{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.choices button{font-size:14px;font-weight:600;text-align:left;display:flex;align-items:center;gap:8px;line-height:1.3;min-height:42px;padding:7px 8px}
+.choices button[aria-pressed=true]{background:#e1e7da;border-color:var(--leaf);box-shadow:inset 0 0 0 .6px var(--leaf)}
+.choices button span{font:12px var(--mono);opacity:.7}
+select{width:100%;font-size:15px;padding:10px 12px;background:#faf8ef}
+#swatches{display:flex;justify-content:space-between;align-items:center;gap:7px;padding:3px 2px}
+#swatches button{background:var(--c);aspect-ratio:1/1;width:100%;max-width:34px;padding:0;border-radius:50%;border:1px solid #163c3836}
+#swatches button[aria-pressed=true]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
+#swatches button:hover{transform:translateY(-2px)}#colour{float:right;color:var(--ink);text-transform:none;letter-spacing:0}
+.toggles{display:flex;gap:7px;justify-content:space-between;flex-wrap:wrap}.toggles label{font-size:13px;font-weight:550;cursor:pointer;display:flex;align-items:center;gap:5px}.toggles input{width:16px;height:16px;margin:0}
+.actions{justify-content:flex-start;margin:0 0 13px;gap:9px;flex-wrap:wrap}.actions button{font-size:13px;border:0;padding:4px 6px;text-decoration:underline;text-underline-offset:3px}.actions button:first-child{padding-left:0}
+#save{background:var(--ink);color:#fffef2;border:0;padding:14px 18px;width:100%;font-weight:650;display:flex;gap:14px;align-items:center;justify-content:space-between}
+#save:hover{background:var(--teal);color:#fff}#size{font:13px var(--mono);color:#c3ded4}#status{min-height:22px;line-height:1.5;margin:9px 0 10px}
+.smallHelp{padding-top:11px;border-top:1px solid var(--edge);line-height:1.65}
+footer{margin-top:25px;padding:16px 0 0;border-top:1px solid var(--edge);flex-wrap:wrap}footer .small{font-size:10px}
+@media(max-width:940px){.hint{font-size:12px}.notes{gap:19px}.notes .label{letter-spacing:.45px}.notes b{font-size:21px}}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:8px}header{height:64px;margin-bottom:18px}.brand small{display:none}.brand{font-size:21px}.brand svg{width:44px}canvas{height:clamp(238px,64vw,412px)}#info{font-size:14px;margin:6px 0 13px}.views button{padding:5px 10px}.moves{top:7px;right:7px}.moves button{font-size:12px;padding:3px 7px}.notes{gap:12px;justify-content:space-between;padding:12px 0}.notes b{font-size:20px}.notes .label{font-size:9px;letter-spacing:.15px}.hint{display:none}#viewTools{margin:9px 0 12px}.panel{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.panel>:nth-child(1),.panel>:nth-child(n+4){grid-column:1/-1}.choices{grid-template-columns:1fr 1fr 1fr}.panel fieldset{margin-bottom:18px}.toggles{justify-content:flex-start;gap:26px}.choices button{min-height:37px}footer{margin-top:14px}}
+@media(max-width:515px){.panel{display:block}#swatches button{max-width:32px}.choices{grid-template-columns:1fr 1fr}.choices button{font-size:13px}.toggles{justify-content:space-between;gap:7px}.brand{gap:6px;font-size:19px}.index{font-size:10px;letter-spacing:.4px}h1{font-size:34px}.row{gap:6px}.views{gap:5px}.views button{font-size:12px}.notes b{font-size:19px}.notes .label{font-size:8.5px}.stageTop{gap:7px}}
+@media(max-width:380px){.notes{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.notes .label{font-size:9px}.notes b{font-size:21px}.toggles label{font-size:12px}.toggles input{width:14px;height:14px}.actions{gap:4px}.actions button{font-size:12px}.brand{font-size:17px}.brand svg{width:35px}}
+</style></head><body>
+<header>
+<div class="brand"><svg viewBox="0 0 70 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="26" r="11.5"/><circle cx="55" cy="26" r="11.5"/><path d="M15 26 25 10 32 26H15M32 26 47 10 55 26M25 10H47L45 5H52M21 6H29M25 10 24 6"/><circle cx="32" cy="26" r="3" fill="#d6843c"/></svg>Wheelhouse <small>Cycle Studio</small></div>
+<a href="START.html#studio">Open guide ↗</a>
+</header>
+<main><section class="stage" aria-label="Cycle preview">
+<div class="stageTop"><h1 id="name">Cycle Studio</h1><span class="index" id="number"></span></div>
+<p id="info">Choose a frame and build your own cycle to scale.</p>
+<div class="viewer">
+<canvas id="viewport" tabindex="0" aria-label="3D preview. Drag or press arrow keys to orbit. Plus and minus change zoom. Home resets the view."></canvas>
+<div id="fallback" hidden>Preview unavailable. Enable WebGL 2 to see the model. You can still choose parts and download a GLB.</div>
+<div class="moves"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="home" aria-label="Reset camera">Fit</button></div>
+</div>
+<div id="viewTools" class="row"><div class="views"><button data-view="angle">Studio</button><button data-view="drive">Drive</button><button data-view="brake">Reverse</button><button data-view="top">Top</button></div><span class="hint">Drag to rotate · scroll to zoom</span></div>
+<div class="notes"><div><span class="label">Wheelbase</span><b id="wb">—</b></div><div><span class="label">Tyres Ø · rear / front</span><b id="diameter">—</b></div><div><span class="label">Mesh layers</span><b id="layers">—</b></div><div><span class="label">Triangles</span><b id="tris">—</b></div></div>
+</section>
+<section class="panel" aria-label="Cycle settings">
+<fieldset><legend>01 &nbsp;Frame</legend><div class="choices" id="models"></div></fieldset>
+<fieldset><legend><label for="carrier">02 &nbsp;Cargo</label></legend><select id="carrier"></select></fieldset>
+<fieldset><legend>03 &nbsp;Enamel <span id="colour"></span></legend><div id="swatches"></div></fieldset>
+<fieldset><legend>04 &nbsp;Fittings</legend><div class="toggles"><label><input type="checkbox" id="fenders">Mudguards</label><label><input type="checkbox" id="stand">Centre stand</label><label><input type="checkbox" id="bell">Bell</label></div></fieldset>
+<div class="actions"><button id="undo" disabled>Undo</button><button id="redo" disabled>Redo</button><button id="reset">Reset frame</button><button id="read">Open build</button><input type="file" id="file" accept=".glb,model/gltf-binary" hidden></div>
+<button id="save" disabled><span>Download GLB &nbsp;↓</span><span id="size"></span></button>
+<p id="status" role="status" aria-live="polite"></p>
+<div class="smallHelp">Open a GLB saved here to restore its settings. Use the <a href="START.html#addon">Blender add-on</a> to adjust reach, saddle, bars and wheels. This preview uses simplified lighting.</div>
+</section><noscript>Enable JavaScript or open a preset in GLB/Parts/Cycles.</noscript></main>
+<footer><span class="small">Pajama Miniatures &nbsp; / &nbsp; No. 006</span><span>Metres · rear axle anchor · entirely offline</span><a href="ART-LICENCE.txt">Art licence</a></footer>
+<script id="library" type="application/json">__LIBRARY__</script>
+<script>/*__VIEWER__*/</script>
+</body></html>

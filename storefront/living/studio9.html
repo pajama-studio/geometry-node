@@ -1,0 +1,13 @@
+  <div class="tools" id="repairTools">
+   <div class="field">
+    <div class="line"><label>Jump to a pose</label><a class="small" id="compare" href="Guide/States/001.jpg" target="_blank" rel="noopener">Compare</a></div>
+    <div class="segment" id="jumps"><button id="broken">Broken</button><button id="apart">Parts</button><button id="fixed">Repaired</button></div>
+   </div>
+   <div class="split"><button id="poseFile" class="mini" title="Pause and export the full prop in the current pose">Save pose</button><button id="oneWay" class="mini" title="Export one action from broken to repaired">Repair clip</button></div>
+   <div class="hint">GLB · Save a still or a single repair lasting <b id="duration9">3 s</b>. The repair always starts broken.</div>
+   <div class="field">
+    <div class="line"><label for="partSelect">Take a part</label><button class="link" id="clearPart" hidden>Show all</button></div>
+    <div class="extract"><select id="partSelect"><option value="">Whole prop</option></select><button id="partFile" class="mini" disabled>Save part</button></div>
+    <p class="hint">Single part at its pivot. See <a href="Fittings.csv" download>fitting offsets</a>.</p>
+   </div>
+  </div>

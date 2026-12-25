@@ -1,0 +1,20 @@
+from leaflet import *
+def guide(m):
+ intro,text=timing(m,
+  'The tide has carried a broken cup into the bay. A hermit crab has moved in. Choose one of the 100 moving miniatures, put six neighbours together in a pool, or start with a finished scene.',
+  'Open <b>053 Coconut cabin</b>. Set <b>Loop length</b> to 8 seconds and <b>First pose</b> to 19. Look under the lid. A curled arm holds the rim while the tenant peers out.',
+  [('Finders','Seven tenants around a stranded dinghy, on a 4.372 × 3.126 m bed. The cup is number 023 and the clay jar belongs to 051.'),
+   ('Arch','A 4.126 × 3.240 m sandy channel. Look up to find the seahorse. The blue eel belongs in the middle of the stone arch.'),
+   ('Blue','Eleven animals on a 4.616 × 3.277 m plinth. The ray has room to turn above the urchin. Gold jellyfish 096 is on the right.'),
+   ('Nursery','The Mid versions share a 3.707 × 2.934 m tray. Six separate miniatures include a feathered fan and a flatfish. Compare this arrangement with your own pool.')],
+  """<p><b>On the bed.</b> The root stays on its local datum. Set it at the top of your sand or stone. On the four example bases that height is 0.16 m. To reproduce the cup in Finders keepers, use X 0.071, Y 0.16, Z −0.347, yaw −8° around +Y and scale 1.289. Start 14 keys into the action. The dimensions above describe each bed before the wood trim.</p>
+  <p><b>In the water.</b> Numbers 055–060, 075–076, 081–090 and 096–097 already float above their roots. To keep the fins clear, add height to the root or check the lowest Y in Motion.csv. The skipper, 080, jumps clear of the bed and lands again. Others may include a small rock, cup or patch of sand. For overlapping ground, recess your terrain around that base.</p>
+  <p><b>Motion.</b> Individual actions hinge, scale and translate rigid parts. On 053, the CoconutLid, LiftArm and Tenant channels work together. Keep all three if you change the speed. To give a fish a swimming path, animate an extra parent above its root. There is no live water, skin rig, locomotion path or collision system. All sizes are toy-scale choices for composition. The collection includes tide-pool, reef and open-water subjects. Use these stylised designs for miniature scenes. Species and scale are approximate.</p>""",
+  pic('Shell','053 Coconut cabin. Three frames from one locked camera.')+
+  """<h2 id="pool">Build a pool</h2>
+  <ol><li>Choose <b>Build a pool</b>. Use the six places as shown from the opening camera, with the back row at the top. For a quick starting point choose a pool pattern. Selecting another pattern replaces the current arrangement. Use <b>Save pool</b> first to keep a copy.</li>
+  <li>Click a place or its occupant in the viewer. Pick a model in the library to replace it. <b>Direction</b> turns that creature around its own base. <b>Size</b> is a percentage of the space allowed by the model’s motion at both levels of detail. The maximum fits the chosen model inside a 0.398 m horizontal radius. A fish and a shrimp can look equally large. Use their individual files for unscaled art.</li>
+  <li>Use <b>First pose</b> or <b>Reverse action</b> on the chosen creature. <b>All loops</b> and <b>Detail</b> affect the whole pool. To make a pair, remove four neighbours. One place must stay occupied. Refill a spot by selecting it and choosing <b>Put back</b> or a new model.</li>
+  <li><b>Export pool GLB</b> saves one assembled scene with an animated clip, a painted base and the visible occupants. <b>Original GLB</b> still gives the unscaled individual creature. Save a pool as JSON and load the same file to restore the arrangement. A saved recipe contains settings only. The coloured tray can be separated from its occupants in a 3D editor.</li></ol>"""+pic('Pool','The six-place pool composer. The original miniatures can also be used individually.'))
+ return intro,text.replace('The timing editor accepts its own single-model recipes.','The editor loads its own timing or pool recipes. Use the placement JSON as a reference in your project.')
+

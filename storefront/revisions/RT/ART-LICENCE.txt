@@ -1,0 +1,17 @@
+ROOM TO TALK   /   PAJAMA MINIATURES   /   1.0.1
+
+ART ASSET LICENCE
+
+You may use the art assets in finished personal and commercial projects,
+including games, films, animations and rendered images. You may edit
+the assets for those projects.
+
+You may not resell the assets on their own or share the source assets.
+This includes redistributing the models or scenes in an asset pack.
+
+The optional software in Add-on and Builder and the script controls in
+START.html are licensed separately under GPL-3.0-or-later. Each software
+folder includes the licence text and source. Builder/Models contains
+art data governed by the art asset licence above.
+The restrictions above apply to the art assets, including models exported
+with the software. They do not restrict use or redistribution of the software.

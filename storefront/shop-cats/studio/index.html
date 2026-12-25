@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f3ed">
+<meta name="description" content="__SUMMARY__">
+<title>__TITLE__</title>
+<link rel="icon" href="Studio/mark.svg">
+<link rel="stylesheet" href="Studio/Pajama.css">
+<link rel="stylesheet" href="Studio/style.css">
+</head>
+<body class="__EDITION__">
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+<symbol viewBox="0 0 24 24" id="icon-save"><path d="M5 5H3v16h18V5h-2M12 2v13m-5-5 5 5 5-5"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-grid"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-play"><path fill="currentColor" stroke="none" d="M6.6 4.9q0-2.2 2-1.1L20 10.9q1.73 1.1 0 2.2L8.6 20.2q-2 1.1-2-1.1Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-pause"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-fit"><path d="M8.6 3H4a1 1 0 0 0-1 1v4.6M15.4 3H20a1 1 0 0 1 1 1v4.6M8.6 21H4a1 1 0 0 1-1-1v-4.6M15.4 21H20a1 1 0 0 0 1-1v-4.6"/><circle cx="12" cy="12" r="4.15"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-close"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-photo"><path d="M2 8q0-1.8 2-1.8h3l1.84-3.05h6.32L17 6.2h3q2 0 2 1.8v10q0 2-2 2H4q-2 0-2-2Z"/><circle cx="12" cy="12.8" r="4.28"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-orbit"><circle cx="12" cy="11" r="7.2"/><path d="M3.4 11.1Q-2 16.82 11.5 16.82t9.1-5.7M8 14l3.5 2.8-3 3"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-undo"><path d="m7.8 5-5 5 5 5M3 10h12.6a4.5 4.5 0 0 1 0 9H11"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-reset"><path d="M4.4 9A8 8 0 1 1 5 16.2M4.3 4.24V9h5"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-expand"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-prev"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-next"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-bag"><path d="M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-check"><path d="m4 12 5 5L20 6" stroke-width="2.6"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-book"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-help"><circle cx="12" cy="12" r="9.5"/><path d="M8.8 9a3.25 3.25 0 0 1 6.4.3c0 2.35-3.2 2.24-3.2 4.36m0 3h.01"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-die"><rect x="3" y="3" width="18" height="18" rx="4.8" transform="rotate(-10 12 12)"/><path stroke-width="3.2" d="M7 8.4h.01m4.99 3.6h.01M17 15.5h.01"/></symbol>
+<symbol viewBox="0 0 24 24" id="icon-edit"><path d="m4 15-1 6 6-1 11-11q1-1.1 0-2.1L17 4q-1-1-2 0L4 15Zm9-9 5 5"/></symbol>
+</svg>
+<header>
+ <div class="wordmark"><img src="Studio/mark.svg" width="51" height="51" alt=""><div><b>Shop Cats<span>.</span></b><small>Pajama Miniatures</small></div></div>
+ <nav aria-label="Files and help">
+ <button class="icon" id="help" title="Studio help" aria-label="Studio help"><svg><use href="#icon-help"/></svg></button>
+ __NAV__
+ </nav>
+</header>
+<main>
+ <section class="stage" aria-label="3D studio">
+  <div id="viewer">
+   <div id="ray" tabindex="0" aria-label="Interactive cat. Drag to turn, scroll to zoom or use the arrow keys to orbit.">
+    <img id="still" src="Studio/Pip.webp" alt="Pip, a little orange tabby with a green collar and a sun mug.">
+   </div>
+   <div class="caption"><span id="shopName" class="mono"></span><h1 id="catName">Pip</h1><span id="details"></span></div>
+   <div class="viewActions">
+    <button class="icon" id="recenter" title="Recenter view" aria-label="Recenter view"><svg><use href="#icon-fit"/></svg></button>
+    <button class="icon" id="snap" title="Save transparent PNG" aria-label="Save transparent PNG"><svg><use href="#icon-photo"/></svg></button>
+    <button class="icon" id="full" title="Enlarge viewer" aria-label="Enlarge viewer"><svg><use href="#icon-expand"/></svg></button>
+   </div>
+   <span class="tip" id="tip"><svg><use href="#icon-orbit"/></svg>Drag to turn</span>
+   <div role="status" id="loading">Opening Pip…</div>
+   <div id="problem" role="alert" hidden></div>
+  </div>
+  <div class="transport">
+    <button class="play" id="play" aria-label="Pause" title="Pause"><svg><use href="#icon-pause"/></svg></button>
+    <button id="moveName" title="Choose an action">Double take</button>
+    <input id="position" aria-label="Animation position" type="range" min="0" value="0" max="132" step=".05">
+    <span id="time" class="mono">0.0 / 5.5s</span>
+    <button id="speed" class="speed" title="Change playback speed">1×</button>
+  </div>
+  <div class="strip">
+    <div class="stripHead"><h2>Actions <span>12</span></h2><button id="allMoves" class="text">See all</button></div>
+    <div class="carousel">
+    <button class="icon" id="earlier" aria-label="Previous actions"><svg><use href="#icon-prev"/></svg></button>
+    <div id="takes"></div>
+    <button class="icon" id="later" aria-label="More actions"><svg><use href="#icon-next"/></svg></button>
+    </div>
+  </div>
+ </section>
+ <aside id="look">
+   <div class="lookHead"><h2>Make it yours<span>.</span></h2><div class="edits"><button id="undo" class="icon" disabled title="Undo edit" aria-label="Undo edit"><svg><use href="#icon-undo"/></svg></button><button id="redo" class="icon" disabled title="Redo edit" aria-label="Redo edit"><svg><use href="#icon-undo"/></svg></button><button id="clear" class="text" title="Reset this cat" disabled>Reset</button></div></div>
+   <div class="tabs" role="group" aria-label="Edit options"><button id="paletteTab" aria-pressed="true">Colours</button><button id="shapeTab" aria-pressed="false">Shape</button></div>
+   <div id="palette">
+     <div class="sectionTitle"><h3>Try a palette</h3><button id="surprise" class="text"><svg><use href="#icon-die"/></svg>Shuffle</button></div>
+     <div id="recipes"></div>
+     <div class="sectionTitle tune"><h3>Pick a colour</h3></div>
+     <div id="swatches"></div>
+   </div>
+   <div id="form" hidden>
+    <div class="sectionTitle"><h3>Adjust the silhouette</h3></div>
+    <div id="sliders"></div>
+    <p class="note">Small changes keep the same rig and all 12 actions. Turn the model to check its profile.</p>
+   </div>
+   <div class="export">
+    <label class="sr" for="exportChoice">Export type</label>
+    <select id="exportChoice">
+      <option value="cat">Cat only · 12 actions</option>
+      <option value="mug">Cat + mug · Double take</option>
+    </select>
+    <button class="mainCta" id="save" disabled><svg><use href="#icon-save"/></svg>Export GLB</button>
+    <p class="note" id="savedNote">Includes your edits, the rig and textures.</p>
+   </div>
+ </aside>
+</main>
+<footer><span>© Pajama Miniatures</span><div>__FOOT__<button id="terms" class="text">Licence</button></div></footer>
+<dialog id="dialog"><div class="modalTop"><h2 id="modalTitle"></h2><button class="icon" id="dismiss" aria-label="Close dialog"><svg><use href="#icon-close"/></svg></button></div><div id="modalBody"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<noscript>Enable JavaScript to use the 3D studio. You can also open the original files in the download.</noscript>
+<script src="Studio/catalogue.js"></script>
+<script src="Studio/player.js"></script>
+</body>
+</html>

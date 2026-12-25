@@ -1,0 +1,12 @@
+MARKET DAY   /   LAKESIDE PRODUCE MARKET   /   1.0.2
+ART ASSET LICENCE
+
+You may use the included art assets in finished personal and commercial
+projects, including rendered images, animation and games.
+
+You may not resell the assets on their own or share the source assets.
+This includes distributing the source models in another asset pack.
+
+The optional Market Day add-on in Add-on is separate software.
+It is licensed under GPL-3.0-or-later. Its software licence is included
+in that folder. The art asset restrictions above do not apply to the add-on.

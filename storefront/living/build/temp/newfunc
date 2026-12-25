@@ -1,0 +1,85 @@
+let poolSession=null;
+const localTiming=()=>state.beds?state.beds[slot]:state;
+function poolFrom(i){
+ return {...defaults(),...tray.initial(i),level:state.level,cycle:state.cycle}
+}
+function switchPool(enabled){
+ if(!!state.beds===enabled)return;
+ if(enabled){state=poolSession||poolFrom(0);slot=0}
+ else{
+  poolSession=state;
+  const {phase,reverse}=localTiming();
+  state={...defaults(),ids:[state.ids[slot]],cycle:state.cycle,phase,reverse,level:state.level};slot=0
+ }
+ refresh(true,true)
+}
+function selectBed(i){
+ slot=i;sync();
+ by('library').querySelector('[aria-pressed="true"]')?.scrollIntoView({block:'nearest'})
+}
+function syncPool(){
+ const yes=!!state.beds;
+ pressed(by('single'),!yes);pressed(by('wall'),yes);show('poolControls',yes);
+ txt('adjustTitle',yes?'Tide pool':'Motion editor');
+ txt('save',yes?'Save pool':'Save timing');txt('load',yes?'Load pool':'Load timing');
+ txt('cycleTitle',yes?'All loops':'Loop length');
+ if(!yes)return;
+ const r=localTiming();let grid=by('beds');
+ if(!grid.children.length)for(let [i,coords]of tray.rows.entries()){
+  let b=insert(grid,'button');b.type='button';b.onclick=()=>selectBed(i);
+  insert(b,'img').alt='';insert(b,'span')
+ }
+ state.beds.forEach((bed,i)=>{
+  const b=grid.children[i],id=state.ids[i],img=b.firstChild,q=seq(id);
+  let src='Guide/Thumbs/'+q+'.jpg';if(img.getAttribute('src')!==src)img.src=src;
+  img.hidden=bed.hidden;b.lastChild.textContent=bed.hidden?'Add':q;b.classList.toggle('active',i===slot);
+  b.title='Place '+(i+1)+' · '+(bed.hidden?'empty · ':'')+ref.get(id).title;
+  b.setAttribute('aria-label',b.title);pressed(b,i===slot)
+ });
+ txt('poolPlace',slot+1);txt('hideBed',r.hidden?'Put back':'Remove');
+ by('hideBed').disabled=!r.hidden&&state.beds.filter(t=>!t.hidden).length===1;
+ for(let k of ['turn','percent','phase','reverse'])by(k).disabled=r.hidden;
+ by('turn').value=r.turn;txt('turnLabel',r.turn+'°');by('percent').value=r.percent;
+ txt('percentLabel',r.percent+'%');
+ const seen=state.ids.filter((_,i)=>!state.beds[i].hidden);
+ txt('stats',seen.length+' in pool  ·  '+seen.reduce((v,id)=>v+ref.get(id).files[state.level].triangles,book.pool.triangles).toLocaleString('en-US')+' triangles');
+ txt('download','Export pool GLB')
+}
+function chooseByRay(ev){
+ const pt=renderer.domElement.getBoundingClientRect();
+ const ray=new T.Raycaster();
+ ray.setFromCamera(new T.Vector2(2*(ev.clientX-pt.left)/pt.width-1,1-2*(ev.clientY-pt.top)/pt.height),camera);
+ const hit=ray.intersectObject(group,true)[0];
+ let p=hit?.object;
+ while(p&&!p.userData?.slot)p=p.parent;
+ let occurrence=p?.userData?.slot;
+ if(occurrence&&p?.userData?.id!=='Base'){
+  let i=state.beds.map((s,k)=>s.hidden?-1:k).filter(k=>k>=0)[occurrence-1];
+  if(i!=null)selectBed(i)
+ }
+}
+async function poolBytes(s){
+ let plan=tray.prepare(s,ref);
+ let pieces=await Promise.all(plan.filter(p=>!p.hidden).map(async p=>{
+  const {phase,reverse,...place}=p;
+  return {...place,data:recut(await media(p.id,s.level),{cycle:s.cycle,phase,reverse})}
+ }));
+ pieces.push({id:'Base',active:false,data:await media('Pool',0)});
+ return combine(pieces,{name:'TidePool',clip:'Current'})
+}
+function bindPool(){
+ show('modes');txt('single','One model');txt('wall','Build a pool');
+ by('single').onclick=()=>switchPool(false);by('wall').onclick=()=>switchPool(true);
+ by('pattern').add(new Option('My pool','-1'));
+ tray.presets.forEach(({title},i)=>by('pattern').add(new Option(title,String(i))));
+ by('pattern').onchange=()=>{let i=+by('pattern').value;if(i<0)return;state=poolFrom(i);slot=0;refresh(true,true)};
+ by('hideBed').onclick=()=>{let item=localTiming();item.hidden=!item.hidden;by('pattern').value='-1';refresh()};
+ for(let k of ['turn','percent'])by(k).oninput=()=>updateSlider(k);
+ let down;
+ stage.addEventListener('pointerdown',e=>{down=e});
+ stage.addEventListener('pointerup',e=>{
+  if(down&&renderer&&group&&state.beds&&!animPending&&e.button===0&&Math.hypot(e.clientX-down.clientX,e.clientY-down.clientY)<4)chooseByRay(e);
+  down=null
+ })
+}
+

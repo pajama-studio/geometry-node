@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellwater Grove · Pajama Miniatures</title>
+<link rel="icon" href="Guide/seed.svg">
+<link rel="stylesheet" href="Guide/Pajama.css">
+<link rel="stylesheet" href="Guide/styles.css">
+</head>
+<body>
+<header class="mast">
+ <div class="home"><img src="Guide/seed.svg" width="39" height="39" alt=""><div><strong>Bellwater Grove<span>.</span></strong><small>PAJAMA MINIATURES</small></div></div>
+ <nav><a href="Guide/Guide.html">Field guide <span aria-hidden="true">↗</span></a><a class="optional" href="Tree-list.csv" download>Plant list <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main>
+ <aside id="library" aria-label="Choose a tree">
+  <div class="find-box">
+   <div class="librow"><h2>Tree library</h2><span id="total">100</span><button type="button" class="tiny mobile" id="close">Close</button></div>
+   <label class="search"><svg viewBox="0 0 24 24" width="20" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="Tree name or number" placeholder="Name or number" autocomplete="off" spellcheck="false"></label>
+   <label class="boxselect"><select id="family" aria-label="Filter by family"><option value="">All 10 families</option></select></label>
+  </div>
+  <div id="tiles"></div>
+  <div id="empty" hidden><strong>No trees found.</strong><p>Try a shorter name or a different family.</p><button id="clear" class="tiny">Show all trees</button></div>
+ </aside>
+ <article id="studio" aria-label="Inspect the tree">
+  <div class="specimen">
+   <div class="micro"><button id="browse" type="button" class="tiny mobile">Browse trees</button><span id="ref">013 &nbsp; / &nbsp; Orchard</span></div>
+   <h1 id="title">Red Apple<span>.</span></h1>
+   <div class="turn"><button id="prev" aria-label="Previous matching tree" title="Previous tree"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button id="next" aria-label="Next matching tree" title="Next tree"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+  </div>
+  <div id="stage">
+   <img id="still" alt="Red Apple, rendered in the supplied tree library" src="Guide/Portraits/013.webp">
+   <canvas id="viewer" aria-label="Tree preview. Drag to orbit, scroll to zoom. Use the arrow keys to turn the view and plus or minus to zoom." tabindex="0"></canvas>
+   <p id="load" role="status">Opening the tree…</p>
+   <div class="hud"><span id="nav-help">Drag to orbit · Scroll to zoom</span><button id="fit" type="button" class="text" title="Center the camera">Fit view <span aria-hidden="true">⤢</span></button></div>
+  </div>
+  <div class="toolrow">
+   <div role="group" aria-label="Detail level" class="choices" id="level"><button type="button" data-v="2" aria-pressed="true">Near</button><button type="button" data-v="1" aria-pressed="false">Mid</button><button type="button" data-v="0" aria-pressed="false">Far</button></div>
+   <button type="button" id="compare" aria-pressed="false" class="tiny"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM9 4v16m6-16v16"/></svg>Compare</button>
+  </div>
+  <div id="levels" hidden aria-live="polite"></div>
+ </article>
+ <section id="edit" aria-label="Adjust and save">
+  <div class="settings">
+   <div class="librow"><h2>Planting</h2><button type="button" class="text" id="reset">Reset</button></div>
+   <div class="sliders">
+    <label><span>Height</span><output id="heightVal" for="height"></output><input id="height" type="range" min="50" max="150" value="100" step="1"></label>
+    <label><span>Crown width</span><output id="spreadVal" for="spread"></output><input id="spread" type="range" min="50" max="150" value="100" step="1"></label>
+   </div>
+   <div class="paint">
+    <h3>Leaf finish</h3>
+    <div id="palette" role="group" aria-label="Leaf finish">
+     <button data-v="0" aria-pressed="true"><i></i>Original</button>
+     <button data-v="1" aria-pressed="false"><i></i>Fern</button>
+     <button data-v="2" aria-pressed="false"><i></i>Honey</button>
+     <button data-v="3" aria-pressed="false"><i></i>Russet</button>
+    </div>
+   </div>
+   <div class="wind"><label for="gust">Preview breeze</label><button type="button" role="switch" aria-checked="true" id="gust" aria-label="Preview breeze"><span></span></button></div>
+   <p class="hint">Wind is a preview. Exported trees keep their wind weights in a still pose.</p>
+  </div>
+  <div class="export">
+   <div class="numbers"><div><span id="triangles">—</span><small>Triangles</small></div><div><span id="blades">—</span><small>Leaf blades</small></div></div>
+   <button class="primary" type="button" id="save" disabled><span>Save Near GLB</span><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg></button>
+   <button id="set" type="button" class="secondary" disabled>Save all three levels · ZIP</button>
+   <div id="notice" role="status" aria-live="polite"></div>
+  </div>
+ </section>
+</main>
+<button id="shade" aria-label="Close tree library" hidden></button>
+<noscript>Enable JavaScript for the 3D editor. The <a href="Guide/Guide.html">illustrated field guide</a> and all original files work independently.</noscript>
+<script src="Guide/catalog.js"></script><script src="Guide/editor.js"></script>
+</body></html>

@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tidemarch · Seller preview</title><style>
+<!-- STYLE -->
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:650 16px/1.58 var(--font-sans)}
+header,nav,.meta,.gallery-nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{background:var(--bg-card);border-bottom:1px solid var(--bg-400);padding:17px 4vw}
+header strong{font-size:1.5rem;font-weight:970;letter-spacing:-.05em}
+header strong span{color:var(--accent)}
+small,.selected,header p,code{font:680 12px/1.55 var(--font-mono);letter-spacing:-.01em}
+header p{margin:0;color:var(--text-muted)}
+nav button,.gallery-nav button{background:none;border:0;color:var(--ink);cursor:pointer;font:850 15px var(--font-sans);border-radius:8px;padding:8px 14px}
+nav button[aria-pressed=true]{color:var(--bg-card);background:var(--accent)}
+nav{gap:3px}
+article{display:grid;grid-template-columns:minmax(0,1.25fr) 1fr;gap:30px;max-width:1510px;padding:32px 4vw 65px;margin:auto;align-items:start}
+.gallery{position:sticky;top:18px;min-width:0}
+.lead{display:grid;place-items:center;border-radius:14px;overflow:hidden;background:var(--bg-card);border:1px solid var(--bg-400)}
+img,video{display:block;max-width:100%;width:100%;max-height:61vh;object-fit:contain}
+.gallery-nav{justify-content:flex-start;flex-wrap:wrap;margin:15px 0 6px}
+.gallery-nav button{display:grid;place-items:center;padding:0;overflow:hidden;border:1px solid var(--bg-400);width:calc((100% - 70px)/8);aspect-ratio:1.22;background:var(--bg-card);font-size:13px}
+.gallery-nav button[aria-pressed=true]{outline:3px solid var(--accent);outline-offset:2px}
+.gallery-nav button img{height:100%;object-fit:cover}
+section,.guide{background:var(--bg-card);border:1px solid var(--bg-400);border-radius:15px;padding:24px 30px;min-width:0}
+.guide{padding:16px 20px;font-size:14px;margin-top:18px}
+.guide p{margin:0}
+code{color:var(--text-muted);overflow-wrap:anywhere;font-size:11.5px}
+a{display:inline-block;text-decoration:none;font-size:14px;font-weight:900;border-radius:8px;border:1.5px solid var(--ink);background:var(--brand-lime);color:var(--ink);padding:6px 12px;box-shadow:0 2px var(--ink)}
+h1,h2{line-height:1.12;font-weight:960;letter-spacing:-.037em}
+h1{font-size:clamp(26px,2.8vw,44px);margin:22px 0 14px}
+h2{font-size:23px;margin:28px 0 10px}
+section p{color:var(--text-muted);margin:11px 0}
+.summary{font-size:18px;color:var(--ink);font-weight:755}
+ul{padding-left:20px}li+li{margin-top:10px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:950px){article{grid-template-columns:1fr;padding:18px 16px 44px;gap:16px}.gallery{position:static}header{flex-wrap:wrap}section{padding:20px}.gallery-nav{gap:7px}.gallery-nav button{width:calc((100% - 49px)/8)}.gallery-nav button span{font-size:10px}.guide{margin-top:8px}}
+</style></head><body>
+<header><strong>Tidemarch<span>.</span></strong><nav aria-label="Select a storefront"><button aria-pressed="true">itch.io</button><button aria-pressed="false">Gumroad</button></nav><p>Private preview · Price pending</p></header>
+<!-- DRAFT -->
+<script>
+const tabs=[...document.querySelectorAll('nav button')],pages=[...document.querySelectorAll('article')];
+tabs.forEach((t,i)=>t.onclick=()=>{tabs.forEach((b,k)=>b.setAttribute('aria-pressed',i===k));pages.forEach((p,k)=>{p.hidden=k!==i;p.querySelectorAll('video').forEach(v=>v.pause())});window.scrollTo(0,0)});
+pages.forEach(p=>{
+ const items=[...p.querySelectorAll('.gallery-nav button')];
+ items.forEach((b,i)=>b.onclick=()=>{
+  const file=b.dataset.file,isVideo=file.endsWith('.mp4'),view=document.createElement(isVideo?'video':'img');
+  if(isVideo){view.controls=true;view.loop=true;view.muted=true;view.autoplay=true}else view.alt=file;
+  view.src='Media/'+file;p.querySelector('.lead').replaceChildren(view);p.querySelector('.selected').textContent=file;
+  items.forEach((x,k)=>x.setAttribute('aria-pressed',k===i));
+ })
+})
+</script></body></html>

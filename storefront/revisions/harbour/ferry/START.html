@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Ferry Stop • A Quayside miniature</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153d37;--paper:#fcf8ed;--red:#b6432e;--sea:#bfd8cb;--label:#567167;--line:#ced5c5;background:#eee9dc;color:var(--ink);font:16px/1.5 ui-sans-serif,system-ui,sans-serif}
+body{margin:0}main{width:min(1140px,94%);margin:auto;padding:24px 0 32px}header,footer,.bar,.row,.edge{display:flex;align-items:center;gap:14px;justify-content:space-between}
+header{margin:2px 0 20px}.brand{font:600 18px/1 Georgia,serif;display:flex;align-items:center;gap:10px}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:var(--red)}
+.brand svg{width:36px;height:36px}.code,small,section h2{font:600 12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.095em;text-transform:uppercase}header .code{color:var(--label)}
+article{display:grid;grid-template-columns:1.13fr 1fr;background:var(--paper);border-radius:22px;overflow:hidden;border:1px solid #133b2f12;box-shadow:0 6px 24px #473b2b08}
+figure{margin:0;position:relative;isolation:isolate;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;overflow:hidden;background:radial-gradient(ellipse at 53% 49%,#e9ebcf,transparent 60%),#a8cabb}
+figure:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(26.565deg,#163c330e 0 1px,transparent 1px 114.48px),repeating-linear-gradient(-26.565deg,#163c330e 0 1px,transparent 1px 114.48px)}
+figure.dark{background:radial-gradient(ellipse at 50% 56%,#59717b,transparent 65%),#203c49;color:#fff8e6}
+.row button, .edge button{font:600 14px/1.15 inherit}button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;min-height:38px;padding:9px 13px;border-radius:10px}button:focus-visible,a:focus-visible{outline:3px solid #e88f37;outline-offset:2px}
+.pills,.turn{display:flex;border:1px solid #153d3722;border-radius:13px;padding:3px;background:#fff7;color:var(--ink);gap:2px;font-size:14px;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:white}button:hover{box-shadow:inset 0 0 0 1px currentColor}.turn{background:var(--paper);align-items:center;padding:3px 5px;align-self:center}.turn button{font-size:22px;line-height:1;padding:6px 13px}.turn output{min-width:130px;text-align:center}
+.view{height:388px;position:relative;display:grid;place-items:center;align-self:stretch}
+#tile{position:absolute;bottom:12px;left:50%;width:256px;height:128px;transform:translateX(-50%);max-width:none;filter:drop-shadow(0 8px 6px #123d3830)}
+#sprite{position:absolute;bottom:20px;left:50%;margin-left:-112px;width:224px;height:296px;filter:drop-shadow(-4px 6px 3px #173b3826)}
+#offset{opacity:.84;letter-spacing:0}.bar{font-size:13px}.bar a{font-weight:600}
+section{padding:clamp(24px,4vw,50px)}section>.code{color:var(--red)}
+h1{margin:12px 0 13px;font:500 clamp(46px,6vw,78px)/.95 Georgia,serif;letter-spacing:-.045em}
+p{margin:0 0 18px}section p{color:#3e584f;font-size:15px}h2{margin:24px 0 4px}section h2{color:var(--ink)}
+section div+div{border-top:1px solid var(--line)}
+details{font-size:14px;padding:12px 0;border-block:1px solid var(--line);margin:20px 0 0}summary{cursor:pointer;font-weight:600}details p{font-size:14px;margin:12px 0 2px}
+footer{margin:22px 3px;flex-wrap:wrap;font-size:14px}footer a.cta{padding:12px 18px;border-radius:12px;color:white;background:var(--red);font-weight:600;text-decoration:none}footer a.cta:hover{background:var(--ink)}
+@media(max-width:790px){main{max-width:590px;padding-top:12px}article{grid-template-columns:1fr}.view{height:335px}header .code{font-size:10px}.brand{font-size:15px}.brand svg{width:28px}figure{padding:16px;gap:8px}footer{align-items:start;flex-direction:column}.bar{font-size:13px;flex-wrap:wrap}button{padding:8px 10px}.row{gap:4px}section p{font-size:16px}}
+@media(max-width:380px){header .code{display:none}.pills{font-size:12px}button{padding:7px 9px}.bar small{font-size:10px}}
+</style></head><body>
+<main>
+<header><span class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#153d37"/><path d="M19 5v20H7zM22 12v13h10z" fill="#f9edcf"/><path d="M6 27h28l-5 6H11Z" fill="#ef7952"/></svg>Pajama Miniatures</span><span class="code">Quayside &nbsp;/&nbsp; Pier 01</span></header>
+<article>
+<figure id="stage">
+<div class="row">
+<div class="pills" role="group" aria-label="Light"><button id="day" aria-pressed="true">Day</button><button id="dusk" aria-pressed="false">Dusk</button></div>
+<div class="pills" role="group" aria-label="Roof"><button id="full" aria-pressed="true">Roof on</button><button id="open" aria-pressed="false">Lift roof</button></div>
+</div>
+<div class="view">
+<svg id="tile" viewBox="0 0 256 128" aria-hidden="true"><path fill="#839a8d" d="M0 64 128 0 256 64v6L128 134 0 70Z"/><path fill="#d9d3b6" d="M0 64 128 0 256 64 128 128Z"/><path fill="none" stroke="#918e71" stroke-width=".7" d="M32 48 160 112M64 32 192 96M96 16 224 80M32 80 160 16M64 96 192 32M96 112 224 48"/></svg>
+<img id="sprite" src="Sprites/day/Ferry-Stop/0-full.png" width="224" height="296" alt="Miniature timber ferry kiosk with a red pennant">
+</div>
+<div class="turn"><button id="left" aria-label="Rotate back">↶</button><output id="view" aria-live="polite">01 / 04 · 0°</output><button id="right" aria-label="Rotate forward">↷</button></div>
+<div class="bar"><small id="offset">224 × 296 px · pivot 112, 240</small><a id="png" href="Sprites/day/Ferry-Stop/0-full.png" download>Save PNG ↓</a></div>
+</figure>
+<section><span class="code">A free model &amp; sprite set</span><h1>Ferry Stop</h1>
+<p>The brass bell rings once for a single ticket. Lift the roof to see the little desk where the last crossing of the day gets pencilled in.</p>
+<div><h2>01 &nbsp; Open in Blender</h2><p>Open <a href="Ferry-Stop.blend" download>Ferry-Stop.blend</a> in Blender 5.0.1 and press F12. Move the parent to keep the seven mesh layers and two interior lights together. Hide the Roof layer in the viewport and render for a cutaway.</p></div>
+<div><h2>02 &nbsp; Bring the model into a scene</h2><p>Import <a href="Ferry-Stop.glb" download>Ferry-Stop.glb</a> at unit scale. The origin is a corner of the 3 m square lot. This static GLB uses flat material colours and blended glass. Add your own lighting. No rig or collisions.</p></div>
+<div><h2>03 &nbsp; Build a 2D map</h2><p>Find all 16 transparent PNGs in <a href="Sprites/index.json">Sprites</a>. Each view uses the same ground anchor. Subtract (112, 240) from your cell centre to get the top left of the PNG. The paving diamond is a guide only.</p></div>
+<details><summary>Scale, rotation &amp; usage rights</summary><p>One cell spans 256 × 128 px. For each 3 m step along Blender X, move right 128 px and up 64. For Y, move left 128 px and up 64. Turns are positive 90° steps around the centre of the lot. The model is 4.123 m tall with the flag. Its seven mesh layers total 35,394 triangles.</p><p>You may use the art in finished personal and commercial projects. No resale or sharing of the source assets. Read <a href="ART-LICENCE.txt">the art licence</a>.</p></details>
+</section>
+</article>
+<footer><span>Ready for the next stop? The full block has eight furnished buildings and two layouts.</span><a class="cta" href="https://pixclay.itch.io/quayside-modular-town" target="_blank" rel="noopener noreferrer">See the town on itch.io ↗</a></footer>
+</main><script>
+const id=k=>document.getElementById(k);
+let light="day",roof="full",turn=0;
+function show(){
+ const url="Sprites/"+light+"/Ferry-Stop/"+turn+"-"+roof+".png";
+ id("sprite").src=id("png").href=url;
+ id("sprite").alt="Ferry Stop at "+(turn*90)+" degrees, "+light+", roof "+(roof==="full"?"on":"off");
+ id("view").textContent="0"+(turn+1)+" / 04 · "+(turn*90)+"°";
+ id("stage").classList.toggle("dark",light==="dusk");
+ for(let k of ["full","open","day","dusk"])id(k).setAttribute("aria-pressed",String(k===roof||k===light));
+}
+for(let k of ["day","dusk"])id(k).onclick=()=>{light=k;show()};
+for(let k of ["full","open"])id(k).onclick=()=>{roof=k;show()};
+id('left').onclick=()=>{turn=(turn+3)%4;show()};
+id('right').onclick=()=>{turn=(turn+1)%4;show()};
+document.addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==="ArrowLeft")id("left").click();if(e.key==="ArrowRight")id("right").click()});
+</script></body></html>

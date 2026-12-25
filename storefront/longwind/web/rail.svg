@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 640" width="840" height="640">
+<title>Longwind rail joints in Blender</title>
+<defs>
+<pattern id="sq" width="44" height="44" x="104" y="66" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#dedbd2" stroke-width="1.6"/></pattern>
+<g id="joint"><circle r="11" stroke="#121212" stroke-width="3" fill="#c4db22"/><circle r="3.5" fill="#121212"/></g>
+<g id="tip"><path d="M-13-6L0 0-13 6" stroke="#121212" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs>
+<rect width="840" height="640" fill="#fffef8"/>
+<rect width="840" height="640" fill="url(#sq)"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M104 506H368A264 264 0 0 0 632 242V110" stroke="#4e4b55" stroke-width="55" stroke-dasharray="9 17" stroke-linecap="butt"/>
+<path d="M104 488.4H368A246.4 246.4 0 0 0 614.4 242V110M104 523.6H368A281.6 281.6 0 0 0 649.6 242V110" stroke="#121212" stroke-width="7"/>
+<path d="M104 506H368A264 264 0 0 0 632 242V110" stroke="#6f3db4" stroke-width="5"/>
+<path d="M368 506V242H632" stroke="#6f3db4" stroke-width="2.8" stroke-dasharray="6 8"/>
+<path d="M368 242L554.67 428.67" stroke="#6f3db4" stroke-width="2.3"/>
+<path d="M119 251V153M119 251H217" stroke="#121212" stroke-width="4"/>
+<path d="M104 576H368" stroke="#121212" stroke-width="2"/>
+<path d="M104 566v20m132-20v20m132-20v20" stroke="#121212" stroke-width="3"/>
+</g>
+<use href="#tip" transform="translate(119 153) rotate(-90)"/>
+<use href="#tip" transform="translate(217 251)"/>
+<use href="#joint" x="104" y="506"/>
+<use href="#joint" x="236" y="506"/>
+<use href="#joint" x="368" y="506"/>
+<use href="#joint" x="632" y="242"/>
+<use href="#joint" x="632" y="110"/>
+<g font-family="Nunito,Arial,sans-serif" font-size="27" font-weight="750" fill="#121212">
+<text x="43" y="57">Old Railway</text>
+<text x="91" y="125">+Y</text><text x="235" y="260">+X</text>
+<text x="118" y="447">082</text><text x="265" y="447">083</text>
+<text x="680" y="187">082</text><text x="577" y="468">084</text>
+</g>
+<g font-family="Menlo,monospace" font-size="21" font-weight="650" fill="#6f3db4">
+<text x="138" y="611">3 m</text><text x="274" y="611">3 m</text>
+<text x="493" y="327" transform="rotate(45 493 327)">6 m</text>
+<text x="553" y="62">(12,9)</text><text x="671" y="250">(12,6)</text>
+<text x="47" y="394">(0,0)</text><text x="291" y="394">(6,0)</text>
+<text x="565" y="506">+90°</text>
+<text x="346" y="220">Centre</text>
+</g></svg>

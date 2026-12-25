@@ -1,0 +1,101 @@
+# Reference ID | Local title | plan gallery height foot radius neck radius daymark trim cap metal cap profile companion | photo cue
+NC3|Barber Cape|coast 25.8 3.33 1.78 Milk+Coal:curl Iron Iron dome apron|Dark spiral, octagonal two-tone plinth and high lantern.
+ME63|Cranberry Sound|coast 10.35 2.824 2.125 Poppy+Milk:11 Iron Poppy bonnet link|Narrow red courses, crimson crown and a low connection to the house.
+NC4|Kite Point|needle 24.17 3.086 1.47 Chalk+Jet:diamonds Coal Jet flat none|Full-height diamond daymark on a lean pale tower.
+ME64|Thimble Rock|course 12.75 3.184 2.015 Granite Iron Iron dome hut|Honey-grey stone courses, wide foot and black watch room.
+FL37|Twistwater|needle 23.6 3.03 1.75 Milk+Coal:reverse Cherry Iron bell gate|Reverse light spiral with a red gallery under a dark lantern.
+NC2|Black Ribbon|coast 22.14 3.08 1.81 Coal+Chalk:5 Jet Jet dome gate|Five contrasting bands and a low white entry.
+NJ2|Poppy Inlet|coast 23.42 3.19 1.71 Milk+Cherry:2 Vermilion Vermilion peak hut|A two-part tower with a deep red upper half.
+FL29|Ember Rise|needle 24.52 3.67 1.93 Brick Iron Coal bonnet none|Tall exposed red brick with small pale lintels and an iron gallery.
+ME49|Corinth Quay|column 7.56 1.954 1.742 Chalk Iron Iron bonnet none|Close-set classical brackets and a heavy white cornice.
+ME11|Rosehip Cottage|coast 9.89 2.363 1.962 Milk Coal Cherry bell hall|White round shaft and a glazed link to a red-roofed cottage.
+ME35|Oilcan Bank|can 9.1 3.001 1.481 Chalk Iron Coal tent none|Black cylindrical base and two projecting watch decks.
+MD10|Fig Pier|screw 8.82 4.25 1.108 Milk Cherry Coal bonnet none|Stilt house, red hip roof and a glazed upper lantern.
+MI35|Red Warehouse|squarehouse 9.46 1.797 1.43 Poppy Claret Iron gable none|Gabled red warehouse and its square tower.
+MI7|Two Shoals|iron 17.5 2.729 1.54 Pearl+Coal:3 Iron Coal dome link|White ironwork interrupted by a broad dark belt.
+FL1|Needle Reef|reef 18.5 4.73 1.69 Milk Coal Iron peak none|Pale skeletal piers built over a dark foot with a narrow core.
+MD22|Cherry Saucer|drum 7.12 4.537 1.19 Poppy Iron Iron flat none|A red circular keeper room lifted on spidery piles.
+MI24|Alder Channel|gabled 10.99 1.526 1.216 Sand Bottle Slate cap4 none|Boarded signal house and projecting square tower.
+NJ6|Brick Cottage|cabin 7.68 3.974 1.21 Brick Iron Poppy tent none|An iron lantern perched on a low brick gable.
+NC16|Swallow Pier|bridge 8.62 4.112 1.147 Chalk Iron Slate tent none|Cross-braced pile dwelling with an overhanging deck.
+MI10|Paper Kite|pier 9.08 1.977 1.313 Pearl Navy Coal tent none|A flared square shaft rising from a lower open frame.
+ME3|Mousecliff|gabled 8.72 1.65 1.47 Ivory Iron Iron dome none|A low lantern beside the gable of a pale keeper home.
+ME13|Plover Rock|drum 8.18 3.83 1.075 Chalk Slate Slate peak none|A low round shelter with a pronounced conical roof.
+ME17|Little Ferry|oct 5.97 1.75 1.312 Milk Coal Coal tent none|Small white octagon with a dark cap above a landing.
+ME20|Gull House|manor 10.12 4.111 1.227 Chalk Iron Slate cap4 none|Raised square watch room above a two-storey station.
+ME24|Tern Caisson|can 10.61 3.184 1.638 Chalk Pearl Slate dome none|A pale lantern and tapered white drum on a black base.
+ME28|Covered Walk|oct 7.59 1.79 1.248 Pearl Bottle Cherry peak hall|Low connecting roof and a short octagonal lantern turret.
+ME41|Outer Bar|course 16.18 2.509 1.587 Rock Coal Iron tent long|Dark granite beside a long two-storey keeper wing.
+ME45|White Apple|coast 8.55 2.119 1.446 Ivory Iron Iron dome hut|Broad white foot, a low door shed and black lantern.
+ME55|Breakwater Inn|manor 10.67 4.38 1.332 Ivory Navy Coal bonnet none|Wide roof, two storeys and a small central tower.
+ME59|Dipper|can 8.69 3.471 1.581 Milk+Iron:high Iron Iron dome none|Stepped cylinder on a caisson and a dark watch band.
+ME66|Last Mill|column 6.387 1.678 1.337 Milk Iron Coal tent yard|Short upper cylinder and round external walk.
+MD1|Shell Bank|block 10.12 4.06 1.291 Pearl Iron Slate flat none|A square pale pilot house over a broad round drum.
+MD5|Sugarloaf|coast 8.743 2.839 1.53 Chalk Iron Jet bonnet none|Steep pale limewash with a narrow dark cap.
+MD8|Liquorice|battery 7.14 3.08 1.541 Coal+Milk+Jet:3 Coal Coal cap4 none|Compact black and cream banding above a heavy apron.
+MD21|Scallop Shoal|block 9.485 4.571 1.236 Brick Coal Ivory bonnet none|Red square chamber and light roof rising from a rusty base.
+NC1|Fossil Point|oct 17.49 2.885 1.623 Pebble Slate Zinc tent none|Bare pale masonry on a tapered polygon shaft.
+NC6|Cinnamon Dune|needle 20.428 3.273 1.668 Coral Iron Coal bonnet yard|Warm brickwork beneath a thin black balcony.
+NC12|Three Horizons|shaft 22.66 1.963 1.788 Granite+Milk+Slate:3 Iron Iron flat none|Almost parallel walls with three long tonal bands.
+NC13|Heron Lawn|coast 13.781 2.987 1.357 Chalk Milk Iron tent none|A short white gallery on unusually tapered masonry.
+NC17|Front Porch|squarehouse 9.265 1.665 1.295 Ivory Cherry Coal cap4 none|Square light over a low gabled veranda.
+NJ5|Buoy Lane|frame 12.72 2.785 1.195 Milk+Poppy:5 Poppy Cherry flat none|Striped central core inside iron diagonal bracing.
+NJ8|Charcoal Range|lattice 16.61 3.353 1.172 Coal Iron Coal bonnet none|Narrow graphite lattice rising to a high lantern.
+NJ12|Red Cast|can 12.62 3.477 1.445 Poppy Claret Iron tent none|A red iron sparkplug with an outward-flaring base.
+NJ14|Robin Shoal|can 9.95 3.236 1.447 Iron+Milk:2 Iron Poppy peak none|Two contrasting cylindrical levels with a small warm cap.
+NJ16|White Hook|oct 15.303 3.024 1.826 Chalk Iron Poppy dome hall|Pale facets behind a small red-roofed wing.
+NJ18|Copper Kettle|block 11.671 3.836 1.176 Rust Coal Beam bell none|Faceted roof with tiny dormers above a deep base.
+FL4|Amber Keys|reef 20.468 5.15 1.518 Rust Rust Iron tent none|Iron piles gathered around a raised shelter in the lower third.
+FL7|Night Crossing|coast 21.484 2.791 1.665 Coal+Milk:7 Iron Iron dome hut|Seven broad courses, low vestibule and a watch above.
+FL8|Long White|needle 18.12 2.476 1.311 Chalk Coal Iron dome none|A slender white tower beneath a pronounced dark balcony.
+FL14|Oyster Rack|frame 15.82 3.561 1.08 Milk+Poppy:2 Milk Coal tent none|Split red and white ironwork, wider at the ground.
+FL18|Shrimping Ground|lattice 19.731 4.578 1.62 Sand Iron Coal peak none|Double bracing and a light shelter in the dark frame.
+FL20|Sunwire|frame 17.579 3.48 1.164 Ivory Chalk Ivory dome none|Fine pale supports taper toward a pale balcony.
+FL22|Coral Trees|coast 18.068 2.85 1.578 Brick Coal Slate tent link|A coral-painted shaft, dark top and low ancillary roof.
+FL28|Pitch Pine|needle 22.115 3.237 1.635 Ivory+Jet:low Iron Jet dome long|Short white lower segment beneath a tall black column.
+FL30|Veranda Bay|bridge 8.975 4.603 1.296 Milk Pearl Teak cap4 none|A wide shelter with a run of pale porch columns.
+FL34|Salt Wire|frame 16.25 3.267 1.347 Granite Iron Iron bell none|Central stair tube surrounded by dark tapered iron legs.
+FL35|Sunset Key|reef 17.798 4.297 1.233 Copper Rust Milk flat none|Copper-coloured frame and a pale lantern.
+FL42|Sea Oats|coast 14.78 2.463 1.322 Pearl Bottle Iron dome yard|A pale round tower close beside the keeper buildings.
+MI1|Garnet Pier|stage 9.982 2.356 1.13 Poppy Cherry Poppy peak none|A vermilion lantern over an open pier frame.
+MI6|Red Library|manor 11.586 4.842 1.75 Brick Iron Iron cap4 none|Tall square lookout over a dark red double house.
+MI14|White Freighter|battery 9.18 4.182 1.871 Milk Coal Coal flat none|Slim square watch near the centre of a broad marine platform.
+MI16|Ember Station|gabled 10.108 1.614 1.435 Brick Iron Slate dome none|Tall ochre corner turret with a charcoal cap over brick eaves.
+MI22|Apple Shed|cabin 6.354 3.277 1.196 Poppy Iron Iron gable none|Little black cap nested in the ridge of a bright boatshed.
+MI28|Sparrow Windows|manor 10.559 3.846 1.289 Chalk Iron Poppy peak none|Tall windows, shallow roof pitch and red trim over the gable.
+MI43|Shale Head|pyramid 11.123 2.862 1.359 Sand Iron Iron tent none|A stocky taper with a pronounced square foot, high dark deck.
+MI58|Copper Nail|pyramid 13.6 2.376 1.043 Rust Claret Poppy flat none|Very narrow pier marker with an angular flared base.
+MI65|Checker Ferry|battery 11.184 4.136 1.767 Coal+Milk:2 Coal Poppy tent none|Contrasting upper and lower square sections on a wide caisson.
+MI69|The Collector|squarehouse 11.253 1.85 1.544 Clay Iron Cherry bonnet none|Rust-coloured square tower with keeper rooms at its foot.
+MI76|Coal Barge|gabled 9.138 1.947 1.731 Brick Iron Slate dome none|A rectangular lantern tower rising beside a pale gable.
+MI100|Civic Torch|gothic 18.582 2.268 1.43 Ivory Iron Verdigris cap4 none|Pale upright piers frame long narrow shadows.
+CA1|Limestone Yard|oct 20.041 2.711 1.823 Sand Teak Slate peak long|Angular stone tower set beside warm two-storey buildings.
+CA14|Fluted Wharf|steps 13.15 2.964 1.956 Ivory Iron Slate flat none|Deep vertical black recesses punctuate a pale stepped tower.
+CA24|Ruby Bay|gabled 7.976 1.582 1.308 Chalk Iron Jet bonnet none|Square signal shaft tight against a red roof.
+CA5|Granite Cottage|cabin 7.78 3.79 1.172 Pebble Bottle Cherry peak none|Flagstone cottage, two stacks and red-pitched roof.
+CA27|Overlook House|manor 11.682 4.033 1.621 Ivory Navy Slate cap4 none|Veranda and high square lantern above a deep gable.
+CA33|Low Steps|squarehouse 7.317 1.586 1.372 Pearl Poppy Poppy tent none|Short tower with a bright folded cap by a store building.
+CA44|Swell Rock|battery 13.6 4.927 1.944 Pearl Coal Coal bonnet none|Deep rounded base below a blocky white upper tower.
+WA15|Portico|gabled 8.47 1.787 1.454 Ivory Iron Poppy dome none|Pale harbour house and short tower under a red hat.
+EN10|Long Legs|stage 8.879 1.784 1.419 Chalk Milk Vermilion cap4 none|Raised board daymark with a straight red vertical stripe.
+EN19|Sandstone Column|column 14.78 2.04 1.39 Clay Rock Iron tent none|Smooth sandstone shaft on a stepped base below a petite gallery.
+EN20|Bathing Pavilion|crown 9.66 2.479 1.986 Sand Teak Copper peak none|A pavilion base, a square walk and a separate raised lookout.
+EN28|Kipper Stairs|stage 10.563 3.619 1.841 Poppy Poppy Cherry cap4 none|Red square marker standing over tall splayed legs.
+EN50|Cage Point|stage 9.871 2.84 1.487 Chalk Coal Milk bonnet none|Dark open framework below a short white head.
+EN57|Orange Drop|column 6.614 1.912 1.814 Ivory Poppy Poppy bell none|A buoy-shaped white column and a vivid orange-red crown.
+EN58|Chalk Layers|course 12.693 2.769 1.924 Sand+Rust:7 Iron Rust peak none|Cream and rust masonry, narrowing in alternating courses.
+EN69|Town Clock|bell 8.676 2.15 1.706 Granite Iron Lake cap4 none|Stone time tower with a blue metal lookout.
+EN94|Storm Rack|stage 10.368 2.83 1.464 Coal Iron Ivory cap4 none|Tall black posts lifting a pale square lantern.
+EN107|Harbour Lookout|oct 14.421 2.329 1.665 Clay Beam Coal bonnet none|A pronounced waist balcony above a brown octagonal foot.
+FR5|Pink Quarry|turret 10.652 2.474 1.658 Coral Rust Iron cap4 none|Blocky pink granite corners and a castle crown.
+FR26|Pilots Square|gothic 16.933 2.42 1.747 Pearl Granite Coal bonnet none|A square white shaft with dark machicolations at its crown.
+FR32|Tide Palace|crown 23.875 4.392 2.106 Ivory Teak Verdigris bell none|Ornamental tiered stonework rising from a broad circular plinth.
+FR40|Salt Wedge|hex 20.37 2.857 1.222 Pearl Cherry Poppy flat none|A tall planar white wedge with long vertical shadow slots.
+NL4|Currant Frame|lattice 12.78 2.637 1.321 Poppy Cherry Poppy tent none|Red open steelwork under a glass lantern with a red finial.
+NL5|Old Warehouse|quay 17.952 2.929 2.67 Buff Milk Poppy tent none|A massive square tan tower with a small cap and pale band courses.
+NL17|Peppermint Strand|iron 17.64 2.864 1.89 Poppy+Milk:curl Poppy Poppy dome none|A broad red spiral, matching roof and a red gallery.
+NL18|The Belfry|turret 21.42 3.636 3.172 Sand Cherry Coal bonnet none|Square historic belfry, paired high niches and a red beacon.
+NL30|Scarlet Dune|oct 20.315 2.886 1.455 Poppy Milk Verdigris bonnet link|Red metal facets with a white gallery rim and green crown.
+CN4|Berry House|manor 10.94 4.317 1.497 Milk Cherry Poppy dome none|Striking vertical red stripes across a multi-storey house.
+CN9|Raspberry Edge|needle 12.066 2.159 1.222 Milk+Cherry:double Cherry Milk peak none|A slim striped column with a snowy cap and muted red deck.
+CN16|Rosestone|gabled 8.934 1.784 1.28 Rock Iron Coal bell none|A compact granite keeper home joined to a square watch.
